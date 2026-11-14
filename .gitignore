@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+selftest_report.json
+
+# Local scratch / probe / samples
+_scratch/
+_probe/
+samples/
+tests/_tmp/
+
+# Build outputs
+dist/
+build/pyinstaller/
+
+# Release directory: keep only the published binary and its notices
+release/*
+!release/SoundSmith.exe
+!release/preview.png
+!release/BUILD_INFO.txt
+!release/LICENSES/
+!release/LICENSES/**
+
+# Large third-party binary excluded by GitHub's 100 MB file limit
+tools/ffmpeg.exe
+
+# Old screenshots
+assets/gui_preview.png
+assets/gui_preview_files.png
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.log

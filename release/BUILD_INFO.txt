@@ -1,0 +1,11 @@
+﻿声匠 SoundSmith 构建信息
+================================
+构建时间   : 2026-11-14 16:30:22
+版本       : 1.0.0
+Python     : 3.12.9
+PyInstaller: 6.22.3
+FFmpeg     : ffmpeg version N-114212-gf5441e441f-20240316 Copyright (c) 2000-2024 the FFmpeg developers
+Rubber Band: R3 4.0.0 (tools\rubberband\rubberband-r3.exe)
+产物       : release\SoundSmith.exe
+大小       : 61434377 字节 (58.59 MB)
+SHA256     : 8841A6DD175ED8EE0353507C590AB9ED0397D7CCD5CEDDB46B81337A11EA43BF

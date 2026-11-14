@@ -1,0 +1,9 @@
+# 声匠 SoundSmith —— 构建机依赖（仅 Windows / Python 3.12 实测）
+# 运行时零第三方依赖：最终 exe 只用 Python 标准库 + tkinter + 内置 ffmpeg。
+# 安装：python -m pip install -r requirements-build.txt
+
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10
+pillow==13.0.0
+numpy==2.5.4
+pytest==9.2.0
