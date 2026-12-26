@@ -1,0 +1,25 @@
+name: Check i18n READMEs
+
+on:
+  push:
+    paths:
+      - "README.md"
+      - "docs/i18n/**"
+      - "scripts/check_i18n.py"
+  pull_request:
+    paths:
+      - "README.md"
+      - "docs/i18n/**"
+      - "scripts/check_i18n.py"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate consolidated i18n READMEs
+        run: python3 scripts/check_i18n.py
