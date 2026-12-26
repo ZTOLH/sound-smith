@@ -24,7 +24,9 @@ def main():
         print("MISSING docs/i18n/LANGUAGES.md")
         return 1
     index_text = open(INDEX, encoding="utf-8").read()
-    codes = re.findall(r"^\|\s*[^|]+\|\s*`([A-Za-z-]+)`\s*\|", index_text, re.M)
+    index_entries = re.findall(
+        r"^\s*-\s*\[[^\]]+\]\(([^)]*README\.md)\)\s*—\s*`([A-Za-z-]+)`", index_text, re.M)
+    codes = [c for _, c in index_entries]
     if not codes:
         print("No language codes found in docs/i18n/LANGUAGES.md")
         return 1
@@ -48,9 +50,12 @@ def main():
             errors.append(f"FLAT FILE {p} (move to docs/i18n/<code>/README.md)")
 
     # every language index link must exist
-    for code in codes:
-        if code != "zh-CN" and f"docs/i18n/{code}/README.md" not in all_files:
-            errors.append(f"LANGUAGES.md links to missing docs/i18n/{code}/README.md")
+    for link, code in index_entries:
+        target = os.path.normpath(os.path.join("docs/i18n", link))
+        if target not in all_files:
+            errors.append(f"LANGUAGES.md links to missing file: {link} ({code})")
+    if len(set(codes)) != len(codes):
+        errors.append("duplicate language codes in LANGUAGES.md entries")
 
     for p in sorted(expected & all_files):
         if not p.endswith("README.md"):
