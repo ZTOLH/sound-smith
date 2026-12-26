@@ -1,0 +1,37 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · [مصرى](README.ar.md) · [मराठी](README.mr.md) · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [Türkçe](README.tr.md) · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · [ગુજરાતી](README.gu.md) · [ಕನ್ನಡ](README.kn.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Suomi](README.fi.md) · [Norsk bokmål](README.nb.md) · [Ελληνικά](README.el.md) · [עברית](README.he.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · [Български](README.bg.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.tl.md) · **မြန်မာဘာသာ** · [ភាសាខ្មែរ](README.km.md) · [नेपाली](README.ne.md) · [മലയാളം](README.ml.md) · [Azərbaycan](README.az.md) · [Oʻzbekcha](README.uz.md) · [繁體中文](README.zh-TW.md)
+
+# SoundSmith — အသံပုံဖော်ရေး စားပွဲတင်စနစ်
+
+Windows အတွက် လုံးဝအော့ဖ်လိုင်း အသံပြုပြင်ရေး ကိရိယာ။ မည်သည့် အသံဖိုင် သို့မဟုတ် ဗီဒီယိုအသံလမ်းကြောင်းကိုမဆို ထည့်သွင်းပြီး slider များဖြင့် ပုံဖော်ပါ — အသံပြောင်းလဲခြင်း၊ အမြန်နှုန်း၊ အသံအနိမ့်အမြင့်၊ အသံသွင်ပြင်၊ နေရာခံစားမှု၊ အသံကျယ်မှု ညီညွတ်စေခြင်း — ပြီးနောက် အစုလိုက် တင်ပို့ပါ။ Static FFmpeg နှင့် Rubber Band R3 ပါဝင်ပြီး Python သို့မဟုတ် runtime တပ်ဆင်စရာ မလိုပါ။
+
+## အဓိက လုပ်ဆောင်ချက်များ
+
+- အသံအနိမ့်အမြင့် ±12 semitone (ထည့်သွင်းမှုဖြင့် ±24)၊ အသံသွင်ပြင်/ဇာတ်ကောင်အတွက် သီးခြား formant ထိန်းချုပ်မှု၊ အသံအနိမ့်အမြင့်မပြောင်းဘဲ အမြန်နှုန်း 0,25×–4×
+- ၃-လမ်းကြောင်း EQ၊ high/low-pass စစ်ထုတ်မှု၊ exciter၊ stereo အကျယ်၊ အသံဖိအားလျှော့ချမှု၊ echo၊ chorus၊ ပြောင်းပြန်ဖွင့်ခြင်း၊ fade in/out
+- EBU R128 အသံကျယ်မှု ညီညွတ်စေခြင်း (-16 LUFS)၊ limiter (-0,95 dBFS)၊ အဆင်သင့်ပါ ၁၃ မျိုးနှင့် ကိုယ်ပိုင်ဆက်တင်
+- အစုလိုက် တန်းစီမှု၊ ဖိုလ်ဒါ ထည့်သွင်းမှု၊ mp4/mov/mkv/webm/avi မှ အသံထုတ်ယူမှု၊ လှိုင်းပုံ ပြသမှုနှင့် 20 s အစမ်းနားထောင်မှု
+- ထွက်ရှိမှု ဖော်မတ် ၂၀+၊ ချိန်ညှိနိုင်သော bitrate/အနက်အဆင့်/နမူနာနှုန်း/လမ်းကြောင်း၊ metadata တံဆိပ်၊ အရောင်အပြင် ၆ မျိုး၊ ကွန်ရက်အသုံးပြုမှု လုံးဝမရှိ
+
+## အမြန်စတင်ရန်
+
+[release/SoundSmith.exe](release/SoundSmith.exe) ကို ဒေါင်းလိုဒ်ရယူပြီး နှစ်ခေါက်နှိပ်ပါ (58,59 MB; SHA256 ကို README.md တွင် ပါသည်)။
+ဖိုင်များ ထည့်သွင်း → ဆက်တင် ရွေးပါ သို့မဟုတ် slider များ ချိန်ညှိပါ → ▶ Preview (20 s) နှိပ်ပါ → ထွက်ရှိမှု ဖိုလ်ဒါ/ဖော်မတ် သတ်မှတ်ပါ → Start နှိပ်ပါ။
+မျက်နှာပြင်မဲ့ ကိုယ်တိုင်စမ်းသပ်မှု: `SoundSmith.exe --selftest` (အောင်မြင်ရင် exit 0; JSON အစီရင်ခံစာအတွက် `--report r.json` ထည့်ပါ)။
+
+## စနစ်လိုအပ်ချက်များ
+
+Windows 10 / 11 64-bit၊ ဒစ်နေရာ ~250 MB။ Python, FFmpeg, .NET သို့မဟုတ် VC++ runtime တပ်ဆင်စရာမလို၊ အင်တာနက်မလိုပါ။
+
+## မှတ်ချက်များ
+
+- ပထမဆုံး ဖွင့်ချိန်တွင် SmartScreen ပေါ်ပါက More info → Run anyway ကို ရွေးပါ။ သိုက်မှတ်တွင် 121 MB ရှိသော tools/ffmpeg.exe မပါဝင်ပါ။ release exe တွင် ပါဝင်သည်။
+- ဆက်တင်များကို အသုံးပြုသူ ဖိုလ်ဒါအောက်တွင်သာ ရေးသားပြီး အပလီကေးရှင်းက ကွန်ရက်တောင်းဆိုမှု မပြုပါ။
+
+## လိုင်စင်နှင့် ကျေးဇူးတင်စကား
+
+LICENSES ဖိုလ်ဒါနှင့် README.md ၏ အပိုင်း ၁၂ ကို ကြည့်ပါ။
+
+---
+
+အသေးစိတ်၊ ဖန်သားပြင်ဓာတ်ပုံနှင့် နည်းပညာမှတ်ချက်များအတွက် ကြည့်ပါ [အပြည့်အစုံ တရုတ်စာရွက်စာတမ်း](README.md)
+

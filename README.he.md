@@ -1,0 +1,37 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · [مصرى](README.ar.md) · [मराठी](README.mr.md) · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [Türkçe](README.tr.md) · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · [ગુજરાતી](README.gu.md) · [ಕನ್ನಡ](README.kn.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Suomi](README.fi.md) · [Norsk bokmål](README.nb.md) · [Ελληνικά](README.el.md) · **עברית** · [Română](README.ro.md) · [Magyar](README.hu.md) · [Български](README.bg.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.tl.md) · [မြန်မာဘာသာ](README.my.md) · [ភាសាខ្មែរ](README.km.md) · [नेपाली](README.ne.md) · [മലയാളം](README.ml.md) · [Azərbaycan](README.az.md) · [Oʻzbekcha](README.uz.md) · [繁體中文](README.zh-TW.md)
+
+# SoundSmith — ספסל עבודה מקיף לעיצוב שמע
+
+מעבד שמע לא מקוון לחלוטין עבור Windows: גררו קובץ שמע או פס קול של סרטון ועצבו באמצעות מחוונים — שינוי קול, קצב, גובה צליל, גוון, מרחב, נורמליזציית עוצמה — ואז ייצאו באצווה. כולל FFmpeg ו־Rubber Band R3 סטטיים; אין צורך ב־Python או בהתקנת סביבת ריצה.
+
+## תכונות עיקריות
+
+- גובה צליל ±12 חצי טונים (±24 בקלט), בקרת formant עצמאית לגוון/אופי קול, קצב 0,25×–4× ללא שינוי גובה
+- EQ תלת־ערוצי, מסנני מעבר גבוה/נמוך, exciter, רוחב סטריאו, דחיסת שירה, הד, chorus, היפוך, fade in/out
+- נורמליזציית עוצמה EBU R128 (-16 LUFS), מגביל (-0,95 dBFS), 13 הגדרות קבועות מובנות plus הגדרות משתמש
+- תור אצווה, ייבוא תיקייה, חילוץ שמע מ־mp4/mov/mkv/webm/avi, תצוגת צורת גל ותצוגה מקדימה של 20 שנ׳
+- 20+ פורמטי פלט, הגדרת קצב סיביות/עומק/תדירות דגימה/ערוצים, תגי מטא־נתונים, 6 ערכות נושא; ללא גישה לרשת
+
+## התחלה מהירה
+
+הורידו את [release/SoundSmith.exe](release/SoundSmith.exe) (58,59 MB; SHA256 ב־README.md) ולחצו לחיצה כפולה.
+גררו קבצים → בחרו הגדרה או כווננו מחוונים → לחצו ▶ Preview (20 שנ׳) → הגדירו תיקיית/פורמט פלט → לחצו Start.
+בדיקה עצמית ללא ממשק: `SoundSmith.exe --selftest` (קוד יציאה 0 בהצלחה; הוסיפו `--report r.json` לדוח JSON).
+
+## דרישות מערכת
+
+Windows 10 / 11 64 סיביות, ~250 MB שטח פנוי; ללא Python, FFmpeg, .NET או VC++ runtime; ללא צורך באינטרנט.
+
+## הערות
+
+- אם מופיע SmartScreen בהפעלה הראשונה, בחרו מידע נוסף → הפעל בכל זאת. המאגר אינו כולל את tools/ffmpeg.exe בגודל 121 MB; מהדורת ההפעלה כוללת אותו.
+- ההגדרות נכתבות רק תחת תיקיית המשתמש והאפליקציה אינה מבצעת בקשות רשת.
+
+## רישיון וקרדיטים
+
+ראו את תיקיית LICENSES ואת סעיף 12 ב־README.md.
+
+---
+
+לכל הפרטים, צילומי מסך והערות טכניות ראו ב [תיעוד מלא בסינית](README.md)
+
