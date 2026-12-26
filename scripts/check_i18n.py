@@ -4,7 +4,8 @@
 Checks:
   1. Root README.md and docs/i18n/LANGUAGES.md exist; no flat README.<code>.md
   2. Every language listed in LANGUAGES.md has docs/i18n/<code>/README.md
-  3. Every README has the collapsed switcher with all languages and bold current
+  3. Every README has a compact pure-Markdown switcher line with common
+     languages and a link to the complete language index (no <details>)
   4. All switcher links and body relative links resolve to existing files
   5. No unreplaced @CODE@ placeholders and balanced code fences
 """
@@ -14,6 +15,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = os.path.join(ROOT, "docs", "i18n", "LANGUAGES.md")
+COMMON = ["zh-CN", "en", "ko", "ja", "ru", "es", "fr", "de", "pt", "it"]
 
 
 def main():
@@ -45,25 +47,38 @@ def main():
         if re.fullmatch(r"README\.[A-Za-z-]+\.md", p):
             errors.append(f"FLAT FILE {p} (move to docs/i18n/<code>/README.md)")
 
+    # every language index link must exist
+    for code in codes:
+        if code != "zh-CN" and f"docs/i18n/{code}/README.md" not in all_files:
+            errors.append(f"LANGUAGES.md links to missing docs/i18n/{code}/README.md")
+
     for p in sorted(expected & all_files):
         if not p.endswith("README.md"):
             continue
         code = "zh-CN" if p == "README.md" else p.split("/")[2]
         txt = open(os.path.join(ROOT, p), encoding="utf-8").read()
         lines = txt.split("\n")
-        if f"全部 {n} 种语言 →" not in lines[0]:
-            errors.append(f"{p}: missing quick switcher in first line")
-        if "<details>" not in txt or "</details>" not in txt:
-            errors.append(f"{p}: missing collapsed switcher")
-            continue
-        detail = txt.split("<details>", 1)[1].split("</details>", 1)[0]
-        links = re.findall(r"\]\(([^)]+)\)", detail)
-        bolds = re.findall(r"\*\*([^*]+)\*\*", detail)
-        if len(links) != n - 1 or len(bolds) != 1:
-            errors.append(f"{p}: switcher has {len(links)} links / {len(bolds)} bold (expected {n - 1}/1)")
-            continue
+        first = lines[0]
+        head = txt.split("\n# ", 1)[0]
+        if "<details>" in head:
+            errors.append(f"{p}: unexpected <details> block in header (mobile rendering issue)")
+        if f"全部 {n} 种语言 →" not in first:
+            errors.append(f"{p}: missing quick switcher / index link in first line")
+        if len(first) > 600:
+            errors.append(f"{p}: switcher line too long ({len(first)} chars)")
+        links = re.findall(r"\]\(([^)]+)\)", first)
+        bolds = re.findall(r"\*\*([^*]+)\*\*", first)
+        idx_links = [x for x in links if x.endswith("LANGUAGES.md")]
+        lang_links = [x for x in links if not x.endswith("LANGUAGES.md")]
+        if len(idx_links) != 1:
+            errors.append(f"{p}: expected exactly 1 language index link, got {len(idx_links)}")
+        elif not os.path.isfile(os.path.join(ROOT, os.path.normpath(
+                os.path.join(os.path.dirname(p) or ".", idx_links[0])))):
+            errors.append(f"{p}: index link broken: {idx_links[0]}")
+        if len(lang_links) + len(bolds) != len(COMMON):
+            errors.append(f"{p}: common switcher has {len(lang_links)} links + {len(bolds)} bold (expected {len(COMMON)})")
         targets = set()
-        for link in links:
+        for link in lang_links:
             target = os.path.normpath(os.path.join(os.path.dirname(p) or ".", link))
             if target not in all_files:
                 errors.append(f"{p}: broken switcher link {link}")
@@ -73,8 +88,11 @@ def main():
                 mm = re.fullmatch(r"docs/i18n/([A-Za-z-]+)/README\.md", target)
                 if mm:
                     targets.add(mm.group(1))
-        if targets != set(codes) - {code}:
-            errors.append(f"{p}: switcher target set mismatch")
+        covered = targets | ({code} if code in COMMON else set())
+        if covered != set(COMMON):
+            errors.append(f"{p}: common switcher does not cover all 10 common languages")
+        if len(bolds) != (1 if code in COMMON else 0):
+            errors.append(f"{p}: expected {1 if code in COMMON else 0} bold current language, got {len(bolds)}")
         for m in re.finditer(r"!?\[[^\]]*\]\(([^)]+)\)", "\n".join(lines[1:])):
             part = m.group(1).partition("#")[0]
             if not part or part.startswith(("http://", "https://", "mailto:", "/")):
@@ -92,7 +110,7 @@ def main():
         for e in errors[:60]:
             print("  -", e)
         return 1
-    print(f"I18N CHECK OK ({n} languages, {len(expected)} READMEs)")
+    print(f"I18N CHECK OK ({n} languages, {len(expected)} files)")
     return 0
 
 
