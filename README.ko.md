@@ -1,0 +1,36 @@
+[简体中文](README.md) · [English](README.en.md) · **한국어** · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md)
+
+# SoundSmith — 올인원 오디오 성형 워크벤치
+
+완전 오프라인 Windows 오디오 처리 도구입니다. 오디오나 영상 음 트랙을 끌어다 슬라이더로 음성 변조, 속도, 피치, 음색, 공간감, 음압 정규화를 조절한 뒤 일괄 내보낼 수 있습니다. 정적 FFmpeg와 Rubber Band R3 내장, Python·런타임 설치 불필요.
+
+## 주요 기능
+
+- 피치 ±12반음(입력 ±24), 음색/연령·성별감을 독립 조절하는 포먼트, 음정 변화 없는 0.25×–4× 속도
+- 3밴드 EQ, 고역/저역 통과 필터, 익사이터, 스테레오 폭, 보컬 컴프, 에코, 코러스, 역재생, 페이드 인/아웃
+- EBU R128 음압 정규화(-16 LUFS), 리미터(-0.95 dBFS), 내장 프리셋 13종 + 사용자 프리셋
+- 일괄 큐, 폴더 추가, mp4/mov/mkv/webm/avi 음 트랙 추출, 파형 표시 및 20초 미리듣기
+- 20여 가지 출력 형식, 비트레이트/비트뎁스/샘플레이트/채널 설정, 메타데이터 기록, 6종 테마; 네트워크 접근 없음
+
+## 빠른 시작
+
+[release/SoundSmith.exe](release/SoundSmith.exe)(58.59 MB, SHA256은 README.md)를 받아 더블클릭합니다.
+파일 드래그 → 프리셋 선택 또는 슬라이더 조절 → 20초 미리듣기 → 출력 경로/형식 설정 → 처리 시작.
+헤드리스 자가 검사: `SoundSmith.exe --selftest`(성공 시 종료 코드 0, `--report r.json`로 보고서 출력).
+
+## 시스템 요구 사항
+
+Windows 10 / 11 64비트, 여유 디스크 약 250 MB; Python·FFmpeg·.NET·VC++ 런타임 설치 불필요, 인터넷 불필요.
+
+## 참고 사항
+
+- 첫 실행 시 SmartScreen이 뜨면 '추가 정보 → 그래도 실행'을 선택하세요. 저장소에는 121 MB tools/ffmpeg.exe가 없으며 릴리스 exe에 내장되어 있습니다.
+- 설정은 사용자 폴더에만 기록되며 네트워크 요청을 보내지 않습니다.
+
+## 라이선스 및 출처
+
+LICENSES 디렉터리 및 README.md 12절 참고.
+
+---
+
+자세한 내용, 스크린샷 및 기술 설명은 [전체 중국어 문서](README.md)
