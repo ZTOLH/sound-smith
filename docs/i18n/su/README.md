@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Sadaya-dina-hiji Audio Shaping workbench
+# SoundSmith ⁇ Sadaya-di-Hiji Audio ngawangun Workbench
 
-A pinuh offline Windows audio processor: drop dina sagala file audio atawa soundtrack video jeung bentukna kalawan sliders ⁇ robah sora, tempo, pitch, timbre, spasi, normalization loudness ⁇ lajeng batch-ekspor. Bundles statis FFmpeg na Rubber Band R3; euweuh Python atanapi runtime instalasi diperlukeun.
+Prosésor audio Windows sacara lengkep offline: lebetkeun file audio atanapi soundtrack pidéo sareng bentukna nganggo geser ⁇ parobahan sora, tempo, pitch, timbre, spasi, normalisasi loudness ⁇ teras batch-export. Bundles FFmpeg statis sareng Rubber Band R3; henteu kedah dipasang Python atanapi runtime.
 
 ## Fitur-fitur
 
-- Pitch ±12 semitones (±24 via input), kontrol formant bebas pikeun timbre / sora karakter, tempo 0,25 × ⁇ 4× tanpa parobahan pitch
-- EQ 3-band, filter high/low-pass, exciter, lebar stereo, kompresi vokal, éko, chorus, balik, fade in/out
-- EBU R128 normalitas sora (-16 LUFS), limiter (-0,95 dBFS), 13 presets diwangun-di tambah presets custom
-- antrian batch, impor folder, ékstraksi audio ti mp4/mov/mkv/webm/avi, tampilan bentuk gelombang jeung preview 20 s
-- 20+ format output, bitrate / jero / sampel laju / saluran bisa dikonfigurasi, metadata tags, 6 tema aksen; nol aksés jaringan
+- Pitch ±12 semitones (±24 via input), kontrol formant bebas pikeun timbre / karakter sora, tempo 0.25 × ⁇ 4 × tanpa parobahan pitch
+- 3-band EQ, luhur-low-pass saringan, exciter, stereo lebar, komprési vokal, echo, paduan suara, sabalikna, ngaleungitkeun di / kaluar
+- EBU R128 normalisasi sora (-16 LUFS), limiter (-0.95 dBFS), 13 preset diwangun-di ditambah preset custom
+- Antrian angkatan, impor folder, ékstraksi audio ti mp4/mov/mkv/webm/avi, tampilan bentuk gelombang jeung sawangan 20 s
+- 20+ format kaluaran, bitrate / jero / laju sampel / saluran anu tiasa dikonfigurasi, tag metadata, 6 téma aksen; aksés jaringan nol
 
 ## Mimiti Gancang
 
-Unduh [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 di README.md) jeung klik ganda.
-Drop file → pilih preset atawa atur sliders → klik ▶ Pratinjau (20 s) → set output folder / format → klik Start.
-Tés diri tanpa sirah: `SoundSmith.exe --selftest` (kaluar 0 dina kasuksésan; tambahkeun `--report r.json` pikeun laporan JSON).
+Ngundeur [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 di README.md) jeung klik dua kali.
+Drop file → pilih hiji preset atawa ngaluyukeun sliders → klik ▶ Preview (20 s) → set output folder/format → klik Start.
+Self-test tanpa sirah: `SoundSmith.exe --selftest` (kaluar 0 dina kasuksésan; tambahkeun `--report r.json` pikeun laporan JSON).
 
 ## Syarat
 
-Windows 10 / 11 64-bit, ~ 250 MB disk bébas; euweuh Python, FFmpeg,.NET atawa VC ++ runtime instalasi; teu internet diperlukeun.
+Windows 10 / 11 64-bit, ~250 MB disk bébas; euweuh Python, FFmpeg,.NET atawa VC++ runtime instalasi; euweuh internet diperlukeun.
 
 ## Catetan
 
-- Lamun SmartScreen mucunghul dina peluncuran kahiji, pilih More info → Run anyway. repo ngahapus 121 MB tools/ffmpeg.exe; release exe bundles eta.
-- Konfigurasi ditulis ngan dina diréktori pamaké jeung aplikasi teu nyieun pamundut jaringan.
+- Lamun SmartScreen nembongan dina mimiti launch, pilih More info → Run anyway. The repo excludes the 121 MB tools/ffmpeg.exe; the release exe bundles it.
+- Konfigurasi ditulis ngan dina diréktori pamaké jeung aplikasi teu nyieun requests jaringan.
 
 ## Lisénsi & Kredit
 
-Tingali di buku LISENSI jeung bagian 12 README.md.
+Tempo diréktori LICENSES jeung bagian 12 tina README.md.
 
 ---
 
