@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Ịkpụzi Workbench
+# SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-A kpamkpam offline Windows audio processor: dobe ọ bụla ọdịyo faịlụ ma ọ bụ video soundtrack na-akpụ ya na sliders ⁇ olu mgbanwe, tempo, pitch, timbre, ohere, mkpọtụ normalization ⁇ mgbe ahụ batch-export. Bundles static FFmpeg na Rubber Band R3; dịghị Python ma ọ bụ runtime echichi chọrọ.
+Onye na-arụ ọrụ nke Windows zuru ezu: dobe faịlụ ọ bụla ma ọ bụ ụda vidiyo ma mee ya ka ọ bụrụ ihe mmịfe ⁇ mgbanwe olu, tempo, pitch, timbre, space, normalization loudness ⁇ mgbe ahụ batch-export. Bundles static FFmpeg na Rubber Band R3; enweghị Python ma ọ bụ ntinye oge achọrọ.
 
 ## Ihe Ndị Dị Mkpa
 
-- Ọkwa ±12 semitones (±24 site input), njikwa onwe onye nke ihe eji emepụta maka ụda olu / ụdaolu, tempo 0,25 × ⁇ 4× na-enweghị mgbanwe ọwa
-- 3 band EQ, elu / ala-pass nzacha, exciter, stereo obosara, olu mkpakọ, echo, choir, n'azụ, fade in/out
-- EBU R128 olu normalization (-16 LUFS), limiter (-0.95 dBFS), 13 wuru na-akpaghị aka presets plus custom presets
-- Akara batch, mbubata nchekwa, nnweta ọdịyo site na mp4/mov/mkv/webm/avi, ngosipụta ụdị ebili mmiri na nyocha 20s
-- 20+ mmepụta formats, configurable bitrate/ogologo/nlele ọsọ/channels, metadata mkpado, 6 akcent themes; efu netwọk ohere
+- Ogologo ±12 semitones (±24 site na ntinye), njikwa onwe onye maka ụda olu / ụda olu, tempo 0.25 × ⁇ 4 × n'enweghị mgbanwe pitch
+- 3-band EQ, elu / ala-agafe nzacha, exciter, stereo obosara, olu mkpakọ, echo, ukwe, azụ, na-apụ n'anya
+- EBU R128 ụda olu normalization (-16 LUFS), limiter (-0.95 dBFS), 13 wuru na-presets plus omenala presets
+- Ogbe batch, mbubata nchekwa, mmịpụta ọdịyo site na mp4 / mov / mkv / webm / avi, ngosipụta waveform na nlele 20 s
+- 20+ mmepụta formats, configurable bitrate / omimi / sample ọnụego / ọwa, metadata mkpado, 6 mmetụ isiokwu; efu netwọk ohere
 
 ## Malite Ngwa ngwa
 
-Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 na README.md) ma pịa okpukpu abụọ.
-Wepu faịlụ → họrọ a preset ma ọ bụ dozie sliders → pịa ▶ Preview (20 s) → setịpụrụ mmepụta nchekwa / format → pịa Malite.
-Isi-n'onwe ule: `SoundSmith.exe --selftest` (esi 0 na ihe ịga nke ọma; tinye `--report r.json` maka a JSON akụkọ).
+Budata [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 na README.md) ma pịa ya ugboro abụọ.
+Hapụ faịlụ → họrọ preset ma ọ bụ dozie ihe mmịfe → pịa ▶ Preview (20 s) → set output folder/format → pịa Malite.
+Nnwale onwe onye na-enweghị isi: `SoundSmith.exe --selftest` (pụ 0 na ihe ịga nke ọma; gbakwunye `--report r.json` maka akụkọ JSON).
 
 ## Ihe Ndị A Chọrọ
 
-Windows 10 / 11 64-bit, ~ 250 MB free disk; enweghị Python, FFmpeg,.NET ma ọ bụ VC ++ ọsọ oge echichi; dịghị internet chọrọ.
+Windows 10 / 11 64-bit, ~ 250 MB free disk; enweghị Python, FFmpeg,.NET ma ọ bụ VC++ runtime nwụnye; ọ dịghị internet chọrọ.
 
 ## Ihe odide
 
-- Ọ bụrụ na SmartScreen pụtara na mmalite mbụ, họrọ More info → Run agbanyeghị. repo ewepu 121 MB ngwaọrụ / ffmpeg.exe; ntọhapụ exe bundles ya.
-- A na-ede nhazi naanị n'okpuru ndekọ onye ọrụ ma ngwa ahụ anaghị eme arịrịọ netwọk.
+- Ọ bụrụ na SmartScreen pụtara na mbido mbụ, họrọ More info → Run anyway. The repo ewepu 121 MB tools/ffmpeg.exe; ntọhapụ exe bundles ya.
+- A na-edezi nhazi naanị n'okpuru ndekọ onye ọrụ ma ngwa ahụ anaghị eme arịrịọ netwọk.
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 
-Lee akwụkwọ ndekọ nke LICENSE na ngalaba 12 nke README.md.
+Lee akwụkwọ ndekọ aha LICENSES na ngalaba 12 nke README.md.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Gbogbo-in-One Audio Ṣiṣeto Iṣẹ
+# SoundSmith ⁇ Gbogbo-ni-Ọkan Audio Ṣiṣeto Iṣẹ
 
-A kikun offline Windows ohun-elo agbese: gbe ninu eyikeyi faili ohùn tabi fidio soundtrack ati ki o ṣatunkọ rẹ pẹlu awọn sliders ⁇ iyipada ohùn, tempo, pitch, timbre, aaye, loudness normalization ⁇ lẹhinna batch-oke. Bundles static FFmpeg ati Rubber Band R3; ko si Python tabi runtime fifi sori ẹrọ nilo.
+Onisẹpọ ohun afetigbọ Windows ti o wa ni ita gbangba: fi eyikeyi faili ohun tabi orin fidio silẹ ki o si ṣe apẹrẹ pẹlu awọn sliders ⁇ iyipada ohùn, tempo, pitch, timbre, aaye, normalization loudness ⁇ lẹhinna batch-export. Awọn iṣakojọpọ FFmpeg iduroṣinṣin ati Rubber Band R3; ko nilo fifi sori ẹrọ Python tabi akoko ṣiṣe.
 
 ## Àwọn Àmì
 
-- Àkọsílẹ ìsọfúnni ±12 semitones (±24 nipasẹ input), iṣakoso ti o ni ominira fun timbre / ohùn ohun kikọ, tempo 0.25 × ⁇ 4× laisi iyipada àkọsílẹ
-- EQ 3-band, awọn atunkọ giga/iyẹwu, olutọju, iwọn ti stereo, fifọ ohùn, echo, kọrin, idakeji, fade in/out
-- EBU R128 ààlà ìsọfúnni (-16 LUFS), ìjápọ (-0,95 dBFS), 13 ti a fi sinu iṣeto asọtẹlẹ pẹlu awọn iṣeto asótẹlẹ ti ara ẹni
-- Ipele ẹ̀rọ, wọlé wọ́n wọ́n lọ sí àlàfo, ṣíṣàì gba ohùn láti mp4/mov/mkv/webm/avi, fífi àwòrán ìran hàn àti wíwojú ìṣàpẹẹrẹ fún ogún s
-- 20+ àwọn ìsọfúnni tó ń jáde, ìsọfún/ìjìnlẹ/ìsọfún àwòkó tí a lè ṣe àtúnṣe, àwọn àmì metadata, àwọn àkòrí 6; ìwọ̀n sí nẹ́tìwọ̀n ò ní
+- Pitch ±12 semitones (±24 nipasẹ wiwọle), iṣakoso formant ominira fun timbre / ohun kikọ ohùn, tempo 0.25 × ⁇ 4 × laisi iyipada pitch
+- 3-band EQ, gíga/ìsàlẹ̀-òfò àlẹmọ, exciter, stereo sisanra, ohùn compression, echo, akọrin, sẹyìn, tan ni / jade
+- EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
+- Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview [ì 'í ì ë°©ë2 ì í ê ̧°ì ì ¤í ¬ì§ ì ì ì 1⁄4ê'ì ì ì ì ì í ì ì ì 'í ¬ì ©í ë ¤]
+- 20+ awọn ọna kika abajade, iṣeto bitrate / ijinle / oṣuwọn ayẹwo / awọn ikanni, awọn aami metadata, awọn akori ifọrọhan 6; iraye si nẹtiwọọki odo
 
 ## Ẹsẹ̀kẹsẹ̀ Yí Iṣẹ́ Dání
 
-Ṣe ìjápá [ìdájáde/ SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 ní README.md) ki o si tẹ lẹmeji.
-Fẹ awọn faili silẹ → yan iṣeto tẹlẹ tabi ṣatunṣe awọn sliders → tẹ ▶ Ṣayẹwo ṣaaju (20 s) → ṣeto folda / ọna kika imukuro → tẹ Bẹrẹ.
-Àwárí ara ẹni láìrí: `SoundSmith.exe --selftest` (ìjáde 0 lórí àṣeyọrí; fi `--report r.json` kún ìròyìn JSON).
+Ṣe igbasilẹ [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 ni README.md) ki o tẹ lẹẹmeji.
+Yọ àwọn fáìlì sílẹ̀ → yan àtẹ̀ṣe tàbí ṣatunṣe àwọn ìyí → tẹ ▶ Preview (20 s) → set output folder/format → tẹ Start.
+Àdánwò-ara ẹni tí kò ní orí: `SoundSmith.exe --selftest` (jáde lọ 0 lórí àṣeyọrí; fi `--report r.json` kún fún ìròyìn JSON).
 
 ## Àwọn Ohun Tí A Nílò
 
-Windows 10 / 11 64-bit, ~ 250 MB free disk; ko si Python, FFmpeg,.NET tabi VC ++ runtime fifi sori ẹrọ; ko si ayelujara nilo.
+Windows 10 / 11 64-bit, ~250 MB free disk; kò sí Python, FFmpeg,.NET tàbí VC++ runtime installation; kò sí íńtánẹ́ẹ̀tì tí a nílò.
 
 ## Àwọn àlàyé
 
-- Ti SmartScreen ba han ni ifilọlẹ akọkọ, yan alaye diẹ sii → Ṣiṣẹ bi o ti jẹ.
-- Àwọn ìsọfúnni tó wà nínú ìkànnì náà ni a máa ń kọ sínú ìwé ìsọfún ọ̀rọ̀ àwọn oníṣe nìkan, kò sì sí ohun tí ètò yìí á béèrè fún láti ṣe lórí ìkànnì.
+- Ti SmartScreen ba han ni ifilọlẹ akọkọ, yan Alaye diẹ sii → Ṣiṣẹ sibẹsibẹ. Repo ko ni awọn irinṣẹ 121 MB / ffmpeg.exe; exe itusilẹ ṣajọpọ rẹ.
+- A kọ ìtòlẹ́sẹẹsẹ náà lábẹ́ ìwé atọ́ka oníṣe nìkan àti pé app kò ṣe àwọn ìbéèrè nẹtiwọọki kankan.
 
 ## Ètò àti Àǹfààní
 
-Wo ìwé ìtọ́jú LICENSE àti ìpín 12 nínú ìwé README.md.
+Wo atọ́ka LICENSES ati abala 12 ti README.md.
 
 ---
 

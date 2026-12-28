@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# I-SoundSmith ⁇ Ibhentshi Lokwakha Umsindo Ongahlanganiswayo
+# I-SoundSmith ⁇ Ibhentshi Lokusebenza Lokubumba Umsindo Elihlanganisiwe
 
-I-Windows audio processor engaxhunyiwe ku-intanethi: faka noma iyiphi ifayela le-audio noma i-video soundtrack bese uyibeka ngesilayidi ⁇ ukushintsha kwezwi, ijubane, ukuphakama, ithempulethi, isikhala, ukujwayelekile komsindo ⁇ bese uthumela ngaphandle.
+Iprosesa yomsindo ye-Windows engaxhunyiwe ku-inthanethi ngokuphelele: faka noma yiliphi ifayela lomsindo noma i-soundtrack yevidiyo bese uyibumba ngezilayida ⁇ ushintsho lwezwi, ijubane, iphimbo, ithempe, isikhala, ukujwayelekile kwevolumu ⁇ khona-ke ukuthekelisa ngamaqoqo. Izikhwama ze-FFmpeg ezimile neRubber Band R3; akukho Python noma ukufakwa kwesikhathi sokusebenza okudingekayo.
 
 ## Izici
 
-- I-pitch ± 12 semitones (± 24 nge-input), ukulawula okuzimele kwe-timbre / izwi, isilinganiso se-temp 0.25 × ⁇ 4× ngaphandle kokushintsha i-pitch
-- I-EQ yamabhendi amathathu, izihlungi eziphakeme noma ezincane, i-exciter, ububanzi bestereo, ukucindezelwa kwezwi, i-echo, ikhosi, ukubuyela emuva, ukuvuza / ukuphuma
-- EBU R128 ukuzenzakalela okukhulu (-16 LUFS), umngcele (-0,95 dBFS), 13 pre-sets ezakhelwe plus custom presets
-- Umgqa wezinqwaba, ukungenisa amafolda, ukukhipha umsindo kusuka ku-mp4/mov/mkv/webm/avi, ukubonisa ifomu lamagagasi nokubukwa kwangaphambi kwamaminithi angu-20
-- Amafomethi wokukhipha angama-20, isilinganiso se-bitrate / ukujula / isampula esingenayo / iziteshi, amathegi wemethadatha, izingqikithi ezi-6 zokugcizelela; ukufinyelela kwenethiwekhi okuphansi
+- I-pitch ±12 semitones (±24 nge-input), ukulawula okuzimele kwe-formant ye-timbre / uhlamvu lwezwi, i-tempo 0.25 × ⁇ 4 × ngaphandle kokushintsha kwephimbo
+- I-3-band EQ, izihlungi eziphakeme / eziphansi, i-exciter, ububanzi be-stereo, ukucindezelwa kwezwi, i-echo, i-chorus, ukubuyela emuva, ukufiphala ngaphakathi / ngaphandle
+- I-EBU R128 ukujwayelekile kwevolumu (-16 LUFS), i-limiter (-0.95 dBFS), ama-presets akhelwe ngaphakathi ayi-13 kanye nama-presets enziwe ngokwezifiso
+- Batch emgqeni, ifolda ukungenisa, audio isizinda kusuka mp4 / mov / mkv / webm / avi, waveform ukubonisa futhi 20 s kuqala
+- Amafomethi wokukhipha angaphezu kwama-20, isilinganiso se-bit / ukujula / isilinganiso sesampula / iziteshi, amathegi wemethadatha, izingqikithi ezi-6 zokugcizelela; akukho ukufinyelela kwenethiwekhi
 
 ## Qala Ngokushesha
 
-Landa [ukukhishwa/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 ku README.md) bese uchofoza kabili.
-Khipha amafayela → khetha isethulo sangaphambilini noma ulungise amaslayidi → chofoza ▶ Ukubuka kuqala (20 s) → setha ifolda / ifomethi yokukhipha → chofoze Qala.
-Ukuhlolwa okuzenzakalelayo okungenamehlo: `SoundSmith.exe --selftest` (ukuphuma 0 lapho kuphumelela; engeza i-`--report r.json` embikweni we-JSON).
+Landa [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 ku README.md) bese uchofoza kabili.
+Beka amafayela → khetha i-preset noma ulungise izilayida → chofoza ▶ Ukubuka kuqala (20 s) → setha ifolda / ifomethi yokukhipha → chofoze u-Start.
+Ukuzihlola ngokwakho ngaphandle kwekhanda: `SoundSmith.exe --selftest` (shiya u-0 uma uphumelele; engeza i-`--report r.json` ukuze uthole umbiko we-JSON).
 
 ## Izidingo
 
-I-Windows 10 / 11 i-64 bit, ~ 250 MB disk yamahhala; akukho ukufakwa kwePython, FFmpeg,.NET noma i-VC + + runtime; ayikho i-inthanethi edingekayo.
+Windows 10 / 11 64-bit, ~ 250 MB disk khulula; akukho Python, FFmpeg,.NET noma VC ++ runtime ukufakwa; akukho inthanethi edingekayo.
 
 ## Amanothi
 
-- Uma i-SmartScreen ivela ekuqaleni, khetha Okuningi ulwazi → Qalisa noma kunjalo. I-repo ayifaki amathuluzi we-121 MB / ffmpeg.exe; i-release exe iyibopha.
-- Ukucushwa kubhalwa kuphela ngaphansi komkhombandlela womsebenzisi futhi uhlelo lokusebenza alwenzi izicelo zenethiwekhi.
+- Uma i-SmartScreen ibonakala ekuqalisweni kokuqala, khetha Ulwazi oluningi → Qalisa noma kunjalo. I-repo ayifaki amathuluzi we-121 MB / ffmpeg.exe; ukukhululwa kwe-exe kuyayifaka.
+- Ukucushwa kubhalwa kuphela ngaphansi kwerekhodi lomsebenzisi futhi uhlelo lokusebenza alwenzi izicelo zenethiwekhi.
 
 ## Amalayisense Nezikweletu
 
-Bheka isiqondisi se-LICES kanye nesigaba 12 se- README.md.
+Bheka isiqondisi se-LICENSES nesigaba 12 se-README.md.
 
 ---
 

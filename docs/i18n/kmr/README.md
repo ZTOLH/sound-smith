@@ -2,34 +2,34 @@
 
 # SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-A processing audio Windows bi temamî offline: drop in her file audio an soundtrack video û format wê bi sliders ⁇ guhertina dengê, tempo, pitch, timbre, space, loudness normalisation ⁇ paşê batch-export. Bundles FFmpeg statîk û Rubber Band R3; no Python an runtime sazkirina pêwîst e.
+A bi temamî offline processor audio Windows: drop di tu file audio an soundtrack video û shape it bi sliders ⁇ guhertina deng, tempo, pitch, timbre, space, normalizasyonê loudness ⁇ paşê hevîrê-export.
 
 ## Taybetî
 
-- Pitch ±12 semitones (±24 bi input), kontrol formant serbixwe ji bo timbre / dengê karakter, tempo 0.25 × ⁇ 4× bê guhertina pitch
-- 3-band EQ, filterên bilind / kêm-pass, exciter, width stereo, compression dengî, echo, chorus, reverse, fade in/out
-- EBU R128 rêjîmkirina dengê bilind (-16 LUFS), limiter (-0.95 dBFS), 13 pêşî li nav çêkirin û bêtir pêşî li gorî daxwazên
-- Li ser rêza partiyê, importê peldanka, derxistina deng ji mp4/mov/mkv/webm/avi, nîşana waveform û pêşbînî 20 s
-- 20+ formatên encam, bitrate / kûrî / sample rate / kanalên configurable, tags metadata, 6 tema aksent; access network zer
+- Pitch ±12 semitones (±24 bi rêya input), kontrol formant serbixwe ji bo timbre / character deng, tempo 0.25 × ⁇ 4 × bê guhertina pitch
+- 3-band EQ, filtrên bilind / kêm-pass, exciter, width stereo, compression dengî, echo, chorus, paşverû, fade in / out
+- EBU R128 normalizasyona dengê bilind (-16 LUFS), sînordarker (-0.95 dBFS), 13 presetên avakirin û presetên xwerû
+- Batch queue, import peldanka, derxistina audio ji mp4 / MOV / MKV / WebM / AVI, waveform display û 20 seconds preview
+- 20+ formatên encam, configurable bitrate / kûrbûnê / rêjeya sample / kanalên, tags metadata, 6 themes accent; access tora zero
 
 ## Destpêkirina Zû
 
-Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 di README.md de) û du qat klike bike.
-Drop files → hilbijêre a pêşî mîhengê an jî li slideên adjustable → click ▶ Preview (20 s) → set encam folder / format → click Start.
-Headless test xwe: `SoundSmith.exe --selftest` (çûna 0 li ser serkeftinê; ji bo raporta JSONê `--report r.json` lê zêde bike).
+Download [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 li README.md) û du caran bitikîne.
+Pelên Drop → hilbijêre a preset an jî mîhengê sliders → click ▶ Preview (20 s) → set output folder / format → click Start.
+Xwe-testkirina bê serê: `SoundSmith.exe --selftest` (ji 0 derketina serkeftî; ji bo rapora JSONê `--report r.json` lê zêde bike).
 
 ## Pêdiviyên
 
-Windows 10 / 11 64-bit, ~ 250 MB disk free; no Python, FFmpeg,.NET an VC ++ runtime sazkirina; no internet pêwîst.
+Windows 10 / 11 64-bit, ~ 250 MB diskê azad; tu Python, FFmpeg,.NET an VC ++ sazkirina runtime; tu înternet pêwîst e.
 
 ## Notên
 
-- Eger SmartScreen di destpêkê de xuya bibe, hilbijêre More info → Run herwiha. repo 121 MB tools/ffmpeg.exe dernekeve; release exe bundles ew.
-- Konfigurasyon tenê di bin lîsteya bikarhêner de tê nivîsandin û app tu daxwazên tora ne.
+- Ger SmartScreen di destpêka yekemîn de xuya bibe, hilbijêre Zêdetir agahdariyan → Herweha Run. Repoyê 121 MB tools/ffmpeg.exe jê derdixe; exe serbestberdana wê têkilî dide.
+- Konfigurasyon tenê di bin navnîşana bikarhêner de tê nivîsandin û sepan ne daxwazên torê çêdike.
 
 ## License & Credits
 
-Li lîseya License û beşa 12 ya README.md binêrin.
+Li ser rêbernameya LICENSES û beşa 12 ya README.md binêrin.
 
 ---
 
