@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ I-All-in-One Audio Shaping Workbench
+# SoundSmith — Ukubantu wokuphela kweni umthunzi wokuphela
 
-Iprosesa ye-Windows audio engaxhunyiwe kwi-intanethi: faka nayiphi na ifayile yevidiyo okanye isandi sevidiyo kwaye uyibeke ngeesilayidi ⁇ utshintsho lwelizwi, i-tempo, ithoni, ithimba, indawo, ukuchaneka kwesandi ⁇ emva koko uthumele ngaphandle.
+Ukuthi bala kakhulu kweni Windows, umthunzi wokuphela: amanzi esikhetha kakhulu kweni umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuphela, ukuthi zonke umthunzi wokuph
 
 ## Iimpawu
 
-- I-pitch ± 12 semitones (± 24 nge-input), ulawulo oluzimeleyo lwefomant ye-timbre / voice character, i-tempo 0.25 × ⁇ 4× ngaphandle kokutshintsha kwe-pitch
-- I-EQ ye-3 band, iifayile eziphezulu / ezisezantsi zokudlula, isishukumisi, ububanzi bestereo, uxinzelelo lwelizwi, ukuzwakala, ikhosi, ukubuyela umva, ukungena/ukuphuma
-- EBU R128 ukuzenzekelayo kwelizwi (-16 LUFS), umda (-0.95 dBFS), 13 pre-sets ezakhelwe kunye custom presets
-- Umgca weqonga, ukungenisa iifolda, ukukhupha isandi kwi-mp4/mov/mkv/webm/avi, ukuboniswa kwefom yezahlulo kunye nokujonga kwangaphambili kwamasekhondi angama-20
-- Iifomathi zokuphuma ezingama-20, i-bitrate / ubunzulu / isampula ye-sample rate / iziteshi ezinokwenziwa, iithegi zemetadata, imixholo emi-6 yokugxininisa; ukufikelela kwinethiwekhi zero
+- Uzalwana ±12 ukwazi (±24 kweni ukwenzi), umthetho wokwazi kweni umthetho, umthetho 0.25×–4× kweni ukwenzi yokuphela
+- EQ ya-3, ukwazi/ukwazi ya-ndlela, exciter, ukwazi ya-ndlela, kompresi ya-umoya, echo, chorus, reverse, fade in/out
+- EBU R128 ukwazi wokuphela (-16 LUFS), limiter (-0.95 dBFS), 13 ukwazi wokuphela wokwenza plus ukwazi wokuphela wokwenza
+- Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview
+- 20+ izilwango, izilwango ezingeza kwenzele/umthunzi/indlela/indlela, izilwango ezilwango, 6 izilwango ezilwango; abantu abanisa ukwazi kwenzele
 
 ## Qalisa Ngokukhawuleza
 
-Khuphela [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 kwi README.md) uze ucofe kabini.
-Ukulahla iifayile → khetha iseti engaphambi okanye ulungise iisilayidi → nqakraza ▶ Preview (20s) → set output folder / format → nqhafaza Qalisa.
-Ukuzivavanya ngaphandle kwentloko: `SoundSmith.exe --selftest` (ukuphuma 0 ngempumelelo; yongeza i-`--report r.json` kwingxelo ye-JSON).
+Isipha [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 andla README.md) kwesikhathi.
+Ukuthi ukwenzela files → umthetho wokuphela ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni ukuthi ungeni
+Ukuthi wakati wokuphela: `SoundSmith.exe --selftest` (ukuthi umthetho wokuphela; wana`--report r.json` kwenza kwezokuphela kwezokuphela)
 
 ## Iimfuno
 
-Windows 10 / 11 64-bit, ~ 250 MB free disk; akukho Python, FFmpeg,.NET okanye VC ++ runtime ufakelo; akukho intanethi efunekayo.
+Windows 10 / 11 64-bit, ~250 MB izilwango ezilungisa; abantu abanisa Python, FFmpeg,.NET, eVC++ ezilungisa; abantu abanisa internet.
 
 ## Amanqaku
 
-- Ukuba i-SmartScreen ibonakala ekuqaleni kokuthunyelwa, khetha Olunye ulwazi → Qalisa kunjalo.
-- Ukucwangcisa kubhaliwe kuphela phantsi kwesikhokelo somsebenzisi kwaye isicelo asifaki zicelo zenethiwekhi.
+- Kukhulu kweni kwa mabopela, amalisa "More info" → "Run anyway". Ukuphela kakhulu, ukwazi kwenzelela 121 MB tools/ffmpeg.exe; isikhathi ekulwazi kwenzelela ekulwazi.
+- Ukwenza kakhulu kweni umthetho wokwazi, amalisa kakhulu kwenzelela ukuba amabopela.
 
 ## Iilayisensi & iikhredithi
 
-Bona isalathiso se-LICESES kunye necandelo 12 le- README.md.
+Ukuphela kakhulu kweni LICENSES ukwenza, kwesikhathi 12 kweni README.md.
 
 ---
 
