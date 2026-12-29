@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Ҳамаи дар як аудио шакл додани мизи корӣ
+# SoundSmith — Барои барои барои аудио шакл дар ҳама қисм
 
-Протсессори аудиои пурра офлайн Windows: ҳар гуна файли аудио ё садои видеоро ба поён гузоред ва онро бо слайдерҳо шакл диҳед ⁇ тағйир додани овоз, темпо, баландӣ, тағирёбӣ, фазо, муқаррар кардани садо ⁇ пас бача-экспорт кунед.
+Ташкил карда шудаи аудиои винтаги Windows: аудиои файли ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудиои видеои таъсир қилиш, ҳамчун қисм аудио
 
 ## Хусусиятҳо
 
-- Нисфи миқдори ±12 (±24 тавассути вуруд), назорати мустақили шаклгузори барои аломати тимбр / овоз, тарозуи 0,25 × ⁇ 4× бе тағйирёбии миқдор
-- 3-банди EQ, филтрҳои баланд / паст-пасс, ҳавасмандкунанда, васеъшавии стерео, фишори овозӣ, эхо, хор, барқарор, ба таври хомӯш / берун
-- EBU R128 муқарраркунии баландӣ (-16 LUFS), маҳдудкунанда (-0,95 dBFS), 13 пешакӣ сохташуда илова бар пешакӣ фармоиш
-- Сипарӣ, воридоти папкаҳо, истихроҷи аудио аз mp4/mov/mkv/webm/avi, намоиш додани шакли мавҷ ва пешнамоии 20 сония
-- 20+ формати баромад, битрот/дарозии конфигуратсияшаванда/суръати намуна/каналҳо, метаматбаҳои маълумотӣ, 6 мавзӯи акцент; нуфли дастрасии шабака
+- Иловаи 12 се́митон (±24 барои кушти) ва каср мутаҳассиси ҷони ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати ҳаракати
+- 3-банди EQ, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и ҳаҷм, ҳаҷм-и
+- Normalizatsiya dasturiy EBU R128 (–16 LUFS), chekari (–0.95 dBFS), 13 dasturiy nashr va nashr kashf qilinadgan
+- Боштани куриш, импорт фолдери, аудиои аз mp4/mov/mkv/webm/avi, навбати таврии таврии ва 20 санади таъсир
+- 20+ формати, нафар қадар/гахт/самои қуриш/канал, метадан тагҳо, 6 темаи қуриш; номаҳои таъсирӣ номаи қуриш
 
 ## Оғози зуд
 
-[release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 дар README.md) ва дучанд клик кунед.
-Файлҳоро рег → интихоб кунед пешакӣ гузошташуда ё танзим кардани слайдерҳо → клик кунед ▶ Пешнамоиш (20 с) → муқаррар кардани папка / формати баромад → клик кардан оғоз.
-Озмоиши худӣ бе сар: `SoundSmith.exe --selftest` (ба даст омадани натиҷаи 0; барои ҳисоботи JSON `--report r.json` илова кунед).
+[Рафсози] [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 дар README.md) ва барои ҷои ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳамаи ҳама
+Фаилҳои дар аз ҷониб аз ҷониб ҳаракат қилиш → ҳаракати ҳаракати қилиш → клаик ▶ Preview (20 с) → қисм аз ҳаракати нав → клаик Старт.
+Само тест: `SoundSmith.exe --selftest` (намоидаи 0 барои мумкин; `--report r.json` номи манзили JSON ро бори амал)
 
 ## Талаботҳо
 
-Windows 10 / 11 64-бит, ~ 250 MB диск озод; ҳеҷ Python, FFmpeg,.NET ё VC ++ насби вақти идоракунии; ягон интернет лозим нест.
+Windows 10 / 11 64-бит, ~250 MB диск; Python, FFmpeg,.NET ҳаёти ҳаёти, VC++ runtime нишон дода намоян; интернет номуҳам.
 
 ## Номҳо
 
-- Агар SmartScreen дар аввалин оғоз пайдо шавад, интихоб кунед More info → Run anyway. repo 121 MB tools/ffmpeg.exe-ро истисно мекунад; exe-и рақам онро баста мекунад.
-- Танҳо конфигуратсия дар феҳристи корбар навишта мешавад ва барнома ягон талаботи шабакаро намекунад.
+- Agar SmartScreen be avvali kuchayi, "Tashkis" → "Bajar" ra vohad. Repo 121 MB tools/ffmpeg.exe niyafte; versiya barcha kuchayi ba'zir ra bekar mikonad.
+- Konfiguratsiya to'g'risi faqat foydalanuvchining direktoriyasida yoziladi va dastur internetga kuch neshon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon nashon n
 
 ## Иҷозатнома ва қарзҳо
 
-Дар феҳристи LICENSE ва қисми 12 README.md нигаред.
+Иловаи LICENSES дастгоҳи ва бунафш 12 аз README.md.
 
 ---
 
