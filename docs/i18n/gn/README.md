@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Opaite mba'e peteĩme, tembiapo ñemboguata audio-pe g̃uarã
+# SoundSmith — Mba’apoha Ñe’ẽpu Ñembohekorã Opa mba’e peteĩme
 
-Procesador de audio Windows-pe g̃uarã: eikutu oimeraẽ audio térã video ha emohenda umi slider rupive ⁇ ñe'ẽ ñemoambue, tempo, pitch, timbre, espacio, pu'aka ñemohenda ⁇ upéi embojuehe heta hendáicha.
+Peteĩ procesador audio Windows-pegua osẽva línea-pe: emoinge oimeraẽva archivo audio térã banda sonora video rehegua ha emohenda deslizador rupive — ñeꞌe ñemoambue, tempo, tono, timbre, espacio, normalización hatã rehegua — upéi eguerahauka lote-pe. Ombojoaju FFmpeg estático ha Banda de Goma R3; noñeikotevẽi Python térã ñemboguatarã ñemboguapy.
 
 ## Mba'eporã
 
-- Pitch ±12 semitones (±24 vía entrada), control formant independiente timbre/caracter vocal, tempo 0.25× ⁇ 4× sin cambio de pitch
+- Pitch ±12 semitones (±24 vía entrada), control formant independiente timbre/caracter vocal, tempo 0.25× 4× sin cambio de pitch
 - EQ 3 banda, filtro alto/bajo paso, excitador, estereo tuichakue, vocal compresión, eco, coro, reverso, omboguejy ha omboyke
 - EBU R128 pu'ae mbarete ñemohenda (-16 LUFS), limitador (-0.95 dBFS), 13 preset oñemohendáva ha avei umi preset ojeiporúva
 - Batch queue, carpeta importación, audio extracción mp4/mov/mkv/webm/avi-gui, waveform jehechauka ha 20 s ñema'ẽ

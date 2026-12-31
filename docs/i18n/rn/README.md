@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Icompa c'Igikorwa co Gutunganya Amajwi
+# SoundSmith — Intebe y'Ibikorwa yo Guhingura Amajwi yose muri Kimwe
 
-Umuyagankuba utari ku murongo w'imashini (Windows audio processor): gushiraho amajwi yose canke amasanamu y'amajwi hanyuma ukayashira mu buryo bw'ibinyuguti ⁇ guhindura ijwi, umuvuduko, ingano, umwanya, ubunini bw'ijwi ⁇ hanyuma ugatanga.
+Igikoresho co gukoresha amajwi ca Windows kitari ku murongo: ushiremwo dosiye iyo ari yo yose y’amajwi canke ijwi ry’amasanamu maze uyihindure ukoresheje ibimenyetso — uguhindura ijwi, ijwi, ijwi, ijwi, ikibanza, gusanura ijwi — hanyuma uyirungike hanze. Ivyuma bitagira aho bigarukira FFmpeg n’Igipande c’Imipira R3; nta Python canke gushiramwo igihe co gukora bikenewe.
 
 ## Ibimenyetso
 
-- Ingano y'amajwi: ±12 (±24 biciye mu kwinjiza), igenzura ryigenga ry'indirimbo ku mpimba/ijwi, umuvuduko 0.25× ⁇ 4× ata guhinduka kw'ingano
+- Ijwi ±12 semitones (±24 biciye ku kwinjiza), ubugenzuzi bwigenga bw'ijwi/ijwi, igihe 0.25×–4× ata mpinduka y'ijwi
 - 3-band EQ, filtres de haute/basse-passe, exciter, largeur stéréo, compression vocale, écho, chorus, reverse, fade in/out
 - EBU R128 gusesengura ijwi (-16 LUFS), kugabanya (-0.95 dBFS), 13 mu bubatse imbere hamwe n'inyuma y'igihe
 - Urutonde rw'ibice, kwinjiza amakarito, gukuramo amajwi muri mp4/mov/mkv/webm/avi, kwerekana imbonerakure n'isubiramwo y'amasegonda 20

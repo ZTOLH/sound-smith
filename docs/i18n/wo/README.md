@@ -1,8 +1,8 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith — Banc de travail de forme audio
 
-Jëfandikukat bu Windows bu nekk ci lu dul internet: dalal benn xët wuy am baat walla ab wideo, def ko ak ay sàrti-sàmbal ⁇ soppi baat, tempo, taal, tay, àll, normalizing volume ⁇ ba noppi di ko tàggat.
+Processeur audio Windows bu amul lëkkaloo: dugal ci bépp fichier audio wala bande son wideo nga forme ko ak ay gliiseur - coppite baat, tempo, ton, timbre, espace, normalisasioŋ bu dëgër - ba noppi génne ko ci batch. FFmpeg static ak bande caoutchouc R3; amul soxla instalaasioŋ Python wala runtime.
 
 ## Xët yi ci wàll gi
 
@@ -14,7 +14,7 @@ Jëfandikukat bu Windows bu nekk ci lu dul internet: dalal benn xët wuy am baat
 
 ## Jëfandikukat bu mucc
 
-Jëfandikukat:T_R_D_N_S_C_L_E_G_A_F_M_D_E_N_C_N_A_N_E_L_A_P_D_F_E_Y
+Daal [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 ci README.md) te dugal-klikeen.
 Jëfandikukat yi → tànnal ab preset walla jubal ay slideer → klik ▶ Preview (20s) → def folder/format bu ñu génne → klik Start.
 Xëti bopp bu amul bopp: `SoundSmith.exe --selftest` (bu mu am njariñ, génne ko 0; boole ci `--report r.json` ngir am ab wàll JSON).
 

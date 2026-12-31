@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# I-SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# I-SoundSmith-Yonke-kwi-One Audio Shaping Workbench
 
-Iprosesa ye-Windows yomculo engaxhunyiwe kwi-intanethi ngokupheleleyo: faka nayiphi na ifayile yomsindo okanye ividiyo yesandi kwaye uyilungise ngesilayidi ⁇ utshintsho lwelizwi, i-tempo, i-pitch, i-timbre, isithuba, ukuzinza kwesandi ⁇ emva koko ukuthumela ngaphandle kwebhetshi.
+Iprosesa yeaudio yeWindows engaxhunyiwe kwi-intanethi ngokupheleleyo: yehlisa kuyo nayiphi na ifayile yeaudio okanye isandi sevidiyo kwaye uyilolonge ngezilayidi - utshintsho lwelizwi, itempo, isandi, i-timbre, indawo, ukuvakala kwesandi esiqhelekileyo - emva koko ukuthunyelwa kwebhetshi. Ii-Bundles FFmpeg ezimileyo kunye ne-Rubber Band R3; akukho Python okanye ufakelo lwexesha lokusebenza olufunekayo.
 
 ## Iimpawu
 
-- I-pitch ±12 semitones (±24 ngegalelo), ulawulo oluzimeleyo lwefomant ye-timbre / uphawu lwelizwi, i-tempo 0.25 × ⁇ 4 × ngaphandle kokutshintsha kwe-pitch
+- I-Pitch ± 12 semitones (±24 ngegalelo), ulawulo oluzimeleyo lwefomati ye-timbre/uphawu lwelizwi, i-tempo 0.25×–4× ngaphandle kokutshintsha kwesandi
 - 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
 - I-EBU R128 yokumiswa komgangatho wesandi (-16 LUFS), umda (-0.95 dBFS), iisetingi ezili-13 ezakhelwe ngaphakathi kunye neeseti zangaphambili zesiko
 - I-batch queue, ifolda yokungenisa, ukukhupha i-audio kwi-mp4/mov/mkv/webm/avi, ukuboniswa kwefomu ye-wave kunye ne-20 s preview

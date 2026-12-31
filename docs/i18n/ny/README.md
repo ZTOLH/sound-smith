@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Zonse-mu-munthu Audio Shaping Workbench
+# SoundSmith - All-in-One Audio Shaping Workbench
 
-A kwathunthu olumikizidwa ku makina Mawindo Audio purosesa: dontho mu aliyense zomvetsera kapena kanema nyimbo ndi mawonekedwe ndi sliders ⁇ mawu kusintha, tempo, pitch, timbre, danga, loudness normalization ⁇ ndiye mtanda-katundu.
+Purosesa yomvera ya Windows yopanda intaneti: tsitsani fayilo iliyonse yomvera kapena nyimbo ya kanema ndikuyikonza ndi masiladi - kusintha kwamawu, tempo, phula, timbre, danga, kukhazikika kwamphamvu - kenako kutumiza kunja. Mitolo yokhazikika FFmpeg ndi Rubber Band R3; palibe Python kapena kukhazikitsa nthawi yothamanga kofunikira.
 
 ## Zinthu Zake
 
-- Pitch ±12 semitones (±24 kudzera muzowonjezera), kulamulira kwapadera kwa timbre / mawu, tempo 0.25 × ⁇ 4 × popanda kusintha kwa pitch
+- Pitch ± 12 semitones (± 24 kudzera pakulowetsa), kuwongolera kwa mawonekedwe odziyimira pawokha amtundu wa timbre/mawu, tempo 0.25×–4× popanda kusintha kwa mawu.
 - 3-band EQ, mkulu / otsika-adutsa Zosefera, exciter, sitiriyo m'lifupi, mawu psinjika, echo, kwayala, n'zosiyana, kuzimiririka mu / kunja
 - EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 anamanga-mu presets kuphatikiza makonda presets
 - Mzere mtanda, chikwatu katundu, Audio yopezera kuchokera mp4 / MOV / MKV / WebM / avi, mawonekedwe yoweyula anasonyeza ndi 20 masekondi chithunzithunzi

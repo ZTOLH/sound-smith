@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Bɛɛ ye kelen ye Audio Shaping Workbench
+# SoundSmith — Baarakɛminɛn min bɛ fɔlifɛnw cogoya bɛɛ lajɛlen kɛ
 
-A bɛ kɛ ni Windows ka mankan dilani ye min tɛ bɔ yɔrɔ wɛrɛ la: i bɛ se ka dɔnkilida dɔ bila a kɔnɔ ani ka o dilan ni lamagajiw ye ⁇ kan yɛlɛma, tempo, pitch, timbre, space, loudness normalisation ⁇ o kɔ ka a labɛn.
+Windows audio processeur min tɛ ɛntɛrinɛti kan pewu: i ka odio file walima video mankan suguya o suguya bila a kɔnɔ k’a cogoya ni sliders ye — kan caman cili, tempo, pitch, timbre, space, loudness normalization — o kɔfɛ batch-export. Bundles statiques FFmpeg ani Lastikuw R3; Python walima runtime sigili si mago tɛ.
 
 ## Fɛɛrɛw
 
-- Pitch ±12 semitones (±24 via input), independent formant control for timbre/voice character, tempo 0.25× ⁇ 4× bila pitch yɛlɛma
+- Fanga bɛ bɔ yɔrɔ min na, o ye a ka fanga dɔgɔya.
 - 3-band EQ, sanfɛ/dɔgɔfɛmɛn filɛriw, exciter, stereo bonya, kumakan sumayali, echou, chorus, kɔmafɛ, fade in/out
 - EBU R128 mankan ka bonya normalisation (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
 - Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview (Kɔnti ɲɛnɛbɔli), ani ka kunnafoniw ta ni kanw ye

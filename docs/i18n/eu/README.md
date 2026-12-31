@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Guztia-in-bat Audio moldeatzeko lantokia
+# SoundSmith — Guztiak-bateko audioa moldatzeko lantokia
 
-Windows audio prozesadore guztiz deskonektatua: edozein audio fitxategi edo bideo soinu banda sartu eta forma eman irristatzaileekin ⁇ ahots aldaketa, tempoa, tonua, timbrea, espazioa, altuera normalizazioa ⁇ ondoren batch-export.
+Erabat lineaz kanpo dagoen Windows audio-prozesadorea: sartu edozein audio-fitxategi edo bideo-soinu-banda eta moldatu graduatzaileen bidez (ahots aldaketa, tempoa, tonua, tinbrea, espazioa, ozentasunaren normalizazioa) eta gero esportatu multzoka. FFmpeg estatikoa eta Rubber Band R3 biltzen ditu; ez da Python edo exekuzio denborako instalaziorik behar.
 
 ## Berezitasunak
 
-- Tonu-erdiak: ±12 (±24 sarreraren bidez), timbre/ahots-karakterraren kontrol independentea, 0,25× ⁇ 4× tempoa tonu aldaketarik gabe
-- 3 banda EQ, goi / behe-pasa filtroak, exciter, estereo zabalera, ahots konpresioa, oihartzuna, abesbatza, atzerako, desagertzeko
-- EBU R128 altuera normalizazioa (-16 LUFS), mugatzailea (-0.95 dBFS), 13 aurrez ezarritakoak eta aurrez ezarriak
-- Sorta ilara, karpeta inportatzea, audioaren erauzketa mp4 / mov / mkv / webm / avi-tik, uhinen forma erakustea eta 20 segundoko aurrerapena
-- 20 irteera-formatu baino gehiago, bit-tasa / sakonera / lagin-tasa konfiguratzeko modukoak / kanalak, metadatuen etiketak, 6 azentu gaiak; sarerako sarbidea zero
+- Altuera ±12 semitono (±24 sarrera bidez), tinbre/ahots karakterearen formante kontrola independentea, tempo 0,25×–4× tonu aldaketarik gabe
+- 3 bandako EQ, goi/behe-iragazkiak, kitzikatzailea, estereo zabalera, ahots-konpresioa, oihartzuna, korua, alderantzizkoa, fade in/out
+- EBU R128 ozenaren normalizazioa (-16 LUFS), mugatzailea (-0,95 dBFS), 13 aurrezarpen integratu gehi aurrezarpen pertsonalizatuak
+- Batch-ilara, karpeta inportatzea, audio-erauzketa mp4/mov/mkv/webm/avi-tik, uhin forma bistaratzea eta 20 segundoko aurrebista
+- 20+ irteera formatu, bit-tasa/sakonera/lagin-abiadura/kanal konfiguragarriak, metadatuen etiketak, 6 azentu-gai; zero sarerako sarbidea
 
 ## Azkar hasi
 
-Deskargatu [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 README.md-n) eta egin bi klik.
-Fitxategiak jaitsi → aurrez ezarritako bat aukeratu edo irristagailuak doitzen → sakatu ▶ Aurrestreinaldia (20 s) → sorrerako karpeta/formatua ezarri → sakatu Hasi.
-Buru gabeko autotesta: `SoundSmith.exe --selftest` (irteera 0 arrakasta izanez gero; gehitu `--report r.json` JSON txostena egiteko).
+Deskargatu [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58,59 MB; SHA256 README.md) eta egin klik bikoitza.
+Jaregin fitxategiak → aukeratu aurrezarpen bat edo egokitu graduatzaileak → egin klik ▶ Aurrebista (20 s) → ezarri irteera karpeta/formatua → sakatu Hasi.
+Bururik gabeko auto-proba: `SoundSmith.exe --selftest` (irten 0 arrakasta izanez gero; gehitu `--report r.json` JSON txosten baterako).
 
 ## Beharrezkoak
 
-Windows 10 / 11 64-bit, ~ 250 MB disko librea; ez Python, FFmpeg,.NET edo VC++ runtime instalazioa; Internet beharrik ez.
+Windows 10 / 11 64 biteko, ~ 250 MB disko librea; Python, FFmpeg,.NET edo VC++ exekuzio-denboraren instalaziorik ez; ez da internet behar.
 
 ## Oharrak
 
-- SmartScreen-a lehen abian jartzean agertzen bada, aukeratu Informazio gehiago → Hala ere exekutatu.
-- Konfigurazioa erabiltzailearen direktoriora bakarrik idazten da eta aplikazioak ez du sareko eskaerarik egiten.
+- SmartScreen abiaraztean agertzen bada, aukeratu Informazio gehiago → Exekutatu hala ere. Repo-k 121 MB tools/ffmpeg.exe baztertzen ditu; oharra exe-k lotzen du.
+- Konfigurazioa erabiltzailearen direktoriopean bakarrik idazten da eta aplikazioak ez du sareko eskaerarik egiten.
 
 ## Lizentzia eta kredituak
 
-Ikus LIZENZIAK katalogoa eta README.md 12. atala.
+Ikus LIZENTZIAK direktorioa eta README.md-ko 12. atala.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# Шаблон:Спорттуң янзы-бүрү хевирлери
 
- ⁇ Voice change, tempo, pitch, timbre, space, loudness normalization ⁇ then batch-export. Bundles static FFmpeg and Rubber Band R3; no Python or runtime installation needed.
+Тода-ла offline Windows аудио процессору: ылгавыр аудио файлнарны азы видео үннерни кииргеш, слайдерлер-биле хевирлээр — чугааны өскертир, темпини, тону, тимбрензи, орунун, шынарлыг үннү – соңга дараазында баттыг экспорт. Статиктиг FFmpeg болгаш Rubber Band R3-тен тургустунган; Python азы runtime негелделери чок
 
 ## Функциялар
 
--  ⁇ 12 semitones (±24 via input), control formante independiente para timbre/caracter de voz, tempo 0.25× ⁇ 4× sin cambio de tono
--  ⁇ 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
--  ⁇ EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
--  ⁇ Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ ♂️ ⁇ ♀️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ ♂️ ⁇ ♀️
--  ⁇ 20+ output formats, configurable bitrate/depth/sample rate/channels, metadata tags, 6 accent themes; zero network access
+- 1986 чылдан бээр, «Спутник» деп радиостанцияны (0-24 часка) болгаш «Вести FM» радиостанциясын (0.5—3 ч), амгы үеде «Россия 24» телеканалын (07:00—22:05) организастап чоруур.
+- 3-бандылыг EQ, улуг/кичээн-кадык чигирлер, эмиттер, stereo width, үннерни сыыртыр, эхо, хор, арткы, каттыжар
+- EBU R128 чаңчылчаан үннү (-16 LUFS), чидигни (-0.95 dBFS), 13 каасталгаларны база бодунуң чыындызын
+- Бачыктыг кезек, папка импорттары, аудиону mp4/mov/mkv/webm/avi-ден үнүп алыры, waveform көргүзери болгаш 20 сек үнгенни көөрү
+- 20+ үнген форматтар, конфигурациялаар битрате/чуруму/самплинг ылаңгыя/каналдар, метадеректер теглери, 6 акцент темалары; торгаалга чеде бээр
 
 ## Шынжыры-биле эгелей бээр
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
- ⁇ ️ Drop files → choose a preset or adjust sliders → click ▶ Preview (20 s) → set output folder/format → click Start.
- ⁇ `SoundSmith.exe --selftest` (exit 0 on success; add `--report r.json` for a JSON report)
+2014 чылдың январь 3-те «Спутник» телеканалының release/SoundSmith.exe (59,8 Мб; 67.5% аудитория) база «Россия 24» каналының (10,5 Мб) эфиринге үнген.
+2014 чылдың январь 3-те, «Спутник» телеканалы база «Россия 1» каналы «Кванториум» деп программаны эгелеп каан.
+1980 чылдан ту `SoundSmith.exe --selftest` ра, «Спутник» деп ат- `--report r.json` биле ажылдап эгелээн.
 
 ## Негелделер
 
- ⁇ Windows 10 / 11 64-bit, ~ 250 MB free disk; no Python, FFmpeg,.NET or VC++ runtime installation; no internet required.
+Windows 10 / 11 64-бит, ~250 MB чамдык диск; Python, FFmpeg,.NET азы VC++ Runtime немей; Интернетке кирбес.
 
 ## _Чаа
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♂️ ⁇ 🇪 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
--  ⁇ Configuration is written only under the user directory and the app makes no network requests. ⁇ Configurations are written only under user directory, and the app does not make any network requests
+- Эгерде SmartScreen 1-ги катап ажытканда көстүп келзе, Болгаан медээ → Бодумчаар чоруптар деп чижекти чыып алыңар. Репозитории 121 MB tools/ffmpeg.exe деп файлны киирбес; exe версиязы ону база киирген.
+- Конфигурацияны чүгле ажыглалче кирген каталогка бижиир болгаш, аппликация желекке дилегни кылбас.
 
 ## Лицензия
 
- ⁇ See the LICENSES directory and section 12 of README.md.
+Бодуңну 12-ги дугаарында номчуп көрем.
 
 ---
 

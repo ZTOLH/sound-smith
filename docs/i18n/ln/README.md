@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Esika ya mosala oyo ezali na biloko nyonso mpo na kobongisa miziki
+# SoundSmith — Banc de travail ya kosala ba mongongo nionso na moko
 
-Processor audio ya Windows oyo eza na offline: kotia ba fichier audio to video soundtrack mpe ko balisa yango na ba slider ⁇ mbongwana ya mongongo, tempo, pitch, timbre, espace, normalisation ya volume ⁇ bongo batch-export.
+Processeur audio Windows oyo ezali entièrement hors ligne: bwaka fichier audio nionso to bande sonore ya vidéo pe bo shape yango na ba curseurs — changement ya mongongo, tempo, ton, timbre, espace, normalisation ya loudness — sima batch-export. Ba paquets FFmpeg statique na Bande de Caoutchouc R3; installation ya Python to ya tango ya kosala esengeli te.
 
 ## Bizaleli
 
-- Pitch ±12 semitones (±24 via input), control indépendant ya formant mpo na timbre/caractère ya mongongo, tempo 0.25× ⁇ 4× sans changement de pitch
+- Ton ±12 semitones (±24 via entrée), contrôle indépendant ya formant mpo na timbre/personnage ya mongongo, tempo 0.25×–4× sans changement ya ton
 - EQ ya bituluku misato, filtres ya koleka na likoló mpe na nse, excitateur, stereo, compression vocal, écho, chorus, reverse, fade in/out
 - EBU R128 normalisation ya makelele (-16 LUFS), limiter (-0.95 dBFS), 13 presets oyo etongami na kati mpe ba presets oyo esalemi na moto
 - Molongo ya molɔngɔ, importation ya ba dossiers, extraction audio mp4/mov/mkv/webm/avi, affichage na forme d'onde mpe prévisualisation ya 20 s

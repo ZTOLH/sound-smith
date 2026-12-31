@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Gbogbo-ni-Ọkan Audio Ṣiṣeto Iṣẹ
+# SoundSmith — Gbogbo-ni-One Audio Ṣiṣatunṣe Workbench
 
-Onisẹpọ ohun afetigbọ Windows ti o wa ni ita gbangba: fi eyikeyi faili ohun tabi orin fidio silẹ ki o si ṣe apẹrẹ pẹlu awọn sliders ⁇ iyipada ohùn, tempo, pitch, timbre, aaye, normalization loudness ⁇ lẹhinna batch-export. Awọn iṣakojọpọ FFmpeg iduroṣinṣin ati Rubber Band R3; ko nilo fifi sori ẹrọ Python tabi akoko ṣiṣe.
+Ẹrọ ohun afetigbọ Windows ti aisinipo ni kikun: silẹ sinu eyikeyi faili ohun tabi ohun orin fidio ki o ṣe apẹrẹ rẹ pẹlu awọn agbelera - iyipada ohun, tẹmpo, ipolowo, timbre, aaye, iwọntunwọnsi ariwo - lẹhinna ipele-okeere. Awọn edidi aimi FFmpeg ati Rubber Band R3; ko si Python tabi fifi sori akoko asiko nilo.
 
 ## Àwọn Àmì
 
-- Pitch ±12 semitones (±24 nipasẹ wiwọle), iṣakoso formant ominira fun timbre / ohun kikọ ohùn, tempo 0.25 × ⁇ 4 × laisi iyipada pitch
+- Pitch ± 12 semitones (± 24 nipasẹ titẹ sii), iṣakoso ọna kika ominira fun timbre/ohun kikọ, tẹmpo 0.25×–4× laisi iyipada ipolowo
 - 3-band EQ, gíga/ìsàlẹ̀-òfò àlẹmọ, exciter, stereo sisanra, ohùn compression, echo, akọrin, sẹyìn, tan ni / jade
 - EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
 - Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview [ì 'í ì ë°©ë2 ì í ê ̧°ì ì ¤í ¬ì§ ì ì ì 1⁄4ê'ì ì ì ì ì í ì ì ì 'í ¬ì ©í ë ¤]

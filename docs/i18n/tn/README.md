@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith — Tafole ya Tiro ya go Bopa Modumo ya Tsotlhe mo go e le Nngwe
 
-Motshwaraditlhopho wa modumo wa Windows o sa golaganang gotlhelele: tsenya faele ya modumo kgotsa molodi wa bidio mme o e fetole ka di-slider ⁇ phetogo ya lentswe, lebelo, pitch, timbre, sebaka, tlwaelo ya modumo ⁇ morago ga moo o romele kwa ntle.
+A ka ho feletseng offline Windows mamelwang processor: lerotholi ka leha e le efe mamelwang faele kapa video e pina le sebopeho eona le di-slider - lentsoe phetoho, tempo, pitch, timbre, sebaka, lentsoe tlwaelehileng - ebe batch-thomelontle. Diphuthelwana FFmpeg e sa fetoheng le Sehlopha sa Rabara R3; ga go tlhokege go tsenngwa ga Python kgotsa nako ya go dira.
 
 ## Dikarolo
 
-- Pitch ±12 semitones (±24 ka input), ikemetseng formant taolo ya timbre / lentswe tlhamiwa, tempo 0.25× ⁇ 4× ntle pitch phetoho
+- Segalo ±12 semitone (±24 ka go tsenya), taolo e e ikemetseng ya fomante ya timbre/tlhaka ya lentswe, tempo 0.25×–4× kwantle ga phetogo ya segalo
 - 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
 - EBU R128 modumo wa tlwaelo (-16 LUFS), selekanyetsi (-0.95 dBFS), 13 e e ageletsweng mo go yone le di-preset tse di itiretsweng
 - Go nna mo moleng wa go emela, go tsenya difaele, go ntsha modumo go tswa go mp4/mov/mkv/webm/avi, go bontsha ka tsela ya makhubu le ponelopele ya metsotswana e le 20

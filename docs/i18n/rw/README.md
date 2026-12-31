@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Icyuma gikora byose mu buryo bumwe bwo gukora amajwi
+# IjwiSmith - Byose-muri-Imwe Ihinduranya Amajwi
 
-Igikorwa cyamajwi ya Windows idakora neza: gusiga dosiye iyo ari yo yose cyangwa amashusho y'amajwi hanyuma uyashushanya ukoresheje ibinyuguti ⁇ guhindura ijwi, umuvuduko, umurongo, timbre, umwanya, kumenyereza ingufu ⁇ noneho kohereza muburyo bwikora.
+Gutunganya amajwi ya Windows yuzuye kuri interineti: guta muri dosiye iyo ari yo yose y'amajwi cyangwa amashusho yerekana amashusho hanyuma ukayashushanya hamwe na slide - guhindura amajwi, umuvuduko, ikibuga, timbre, umwanya, ijwi risanzwe - hanyuma ibicuruzwa-byohereza hanze. Bundles static FFmpeg na Rubber Band R3; nta Python cyangwa igihe cyo gukora gikenewe.
 
 ## Imirimo
 
-- Pitch ±12 semitones (±24 binyuze mubitanga), igenzura ryigenga ryubwoko bwa timbre / ijwi, tempo 0.25 × ⁇ 4 × nta mpinduka y'uburebure
+- Ibitekerezo by'ijwi ry'umunyamakuru (binyuze ku buryo bw'ijwi)
 - 3-band EQ, ibipimo byo hejuru / hasi, byatera amatsiko, ubugari bwa stereo, guhuza amajwi, echo, chorus, gusubiza inyuma, guhenda
 - EBU R128 gusesengura ijwi (-16 LUFS), kugabanya (-0.95 dBFS), 13 byinjijwe muburyo bwashyizweho hamwe na porogaramu zisanzwe
 - Urutonde rw'ibice, kwinjiza dosiye, gukuramo amajwi muri mp4/mov/mkv/webm/avi, kwerekana imiterere y'umuraba n'isanamu ya mbere

@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ katoa-i roto i-kotahi Audio Hangaia Workbench
+# SoundSmith katoa-i roto i-kotahi Audio Hangaia Workbench
 
-He pūtukatuka oro Windows ā-tuwhera: tukua mai tētahi kōnae ororongo, waiata ataata rānei, ka whakatakotoria mā ngā nekeneke ⁇ te huri i te reo, te tere, te pitch, te timbre, te wāhi, te whakanoho i te nui o te tangi ⁇ kātahi ka kaweake.
+He pūtukatuka oro Windows ā-tuwhera: tukua mai tētahi kōnae ororongo, waiata ataata rānei, ka whakatakotoria mā ngā nekeneke te huri i te reo, te tere, te pitch, te timbre, te wāhi, te whakanoho i te nui o te tangi kātahi ka kaweake.
 
 ## Ngā āhuatanga
 
-- Pitch ±12 semitones (±24 mā te tāuru), mana formant motuhake mō te timbre / pūāhua reo, tempo 0.25 × ⁇ 4 × kahore huringa pitch
+- Pitch ±12 semitones (±24 mā te tāuru), mana formant motuhake mō te timbre / pūāhua reo, tempo 0.25 × 4 × kahore huringa pitch
 - 3-band EQ, whāriki teitei / iti-haere, whakaongaonga, whanui stereo, te kōpeketanga reo, echo, waiata, whakamuri, whakapohehe i roto / atu
 - EBU R128 te whakawātea nui (-16 LUFS), te whāiti (-0.95 dBFS), 13 nga tautuhinga whakauru me nga tautuhanga ritenga
 - Rārangi puranga, kōpaki kawemai, tangohanga oro i mp4 / mov / mkv / webm / avi, whakaatu āhua ngaru me te 20 s arokite

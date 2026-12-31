@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith - All-in-One Audio Shaping Workbench
 
-A ka ho feletseng, offline Windows mamelwang lab: lerotholi a leha e le efe mamelwang faele kapa video soundtrack le sebopeho sa eona le sliders ⁇ lentsoe phetoho, lebelo, pitch, timbre, sebaka, loudness normalization ⁇ ebe methaka-ke diyantle.
+Prosesa ea audio ea Windows e sa sebetseng ka botlalo: lahlela faele efe kapa efe ea molumo kapa pina ea molumo oa video 'me u e bōpe ka li-slider - phetoho ea lentsoe, tempo, molumo, timbre, sebaka, ho tloaeleha ha molumo o phahameng - ebe o romella kantle ho naha. Liphutheloana tse tsitsitseng FFmpeg le Rubber Band R3; ha ho na Python kapa ho kenya nako ea ho sebetsa e hlokahalang.
 
 ## Likarolo
 
-- Pitch ±12 semitones (±24 ka input), ikemetseng formant taolo bakeng sa timbre / lentsoe le litlhaku, tempo 0.25× ⁇ 4× ntle pitch phetoho
+- Pitch ± 12 semitones (± 24 ka ho kenya letsoho), taolo e ikemetseng ea sebopeho bakeng sa sebopeho sa timbre / lentsoe, tempo 0.25×–4× ntle le phetoho ea molumo
 - 3-band EQ, li-filters tse phahameng / tse tlase, tse hlasimollang, bophara ba stereo, khatello ea lentsoe, echo, chorus, reverse, fade in / out
 - EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
 - Batch queue, foldara import, audio extraction ho tloha mp4/mov/mkv/webm/avi, waveform display le 20 s preview

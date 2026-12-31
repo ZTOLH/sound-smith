@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith — All-in-One Audio Shaping Workbench
 
-ໂປເຊດເຊີສຽງ Windows ທີ່ບໍ່ມີການເຊື່ອມຕໍ່ທັງ ຫມົດ: ປ່ອຍເອກະສານສຽງຫຼືວິດີໂອສຽງແລະສ້າງຮູບຮ່າງດ້ວຍລາກເລື່ອນ ⁇ ການປ່ຽນແປງສຽງ, tempo, pitch, timbre, space, loudness normalization ⁇ ຫຼັງຈາກນັ້ນສົ່ງອອກເປັນຊຸດ. Bundles static FFmpeg ແລະ Rubber Band R3; ບໍ່ ຈໍາ ເປັນຕ້ອງຕິດຕັ້ງ Python ຫຼື runtime.
+ໂປເຊດເຊີສຽງ Windows ແບບອອບໄລນ໌ແບບເຕັມຮູບແບບ: ວາງໄຟລ໌ສຽງ ຫຼືເພງສຽງວິດີໂອ ແລະຈັດຮູບມັນດ້ວຍຕົວເລື່ອນ — ການປ່ຽນແປງສຽງ, tempo, pitch, timbre, space, loudness normalization — ຈາກນັ້ນ batch-export. Bundles static FFmpeg ແລະແຖບຢາງ R3; ບໍ່ຈໍາເປັນຕ້ອງຕິດຕັ້ງ Python ຫຼື runtime.
 
 ## ຄຸນລັກສະນະ
 
-- Pitch ±12 semitones (±24 ຜ່ານການປ້ອນຂໍ້ມູນ), ການຄວບຄຸມແບບອິດສະຫຼະ ສໍາ ລັບລັກສະນະສຽງ / ສຽງ, tempo 0.25 × ⁇ 4 × ໂດຍບໍ່ມີການປ່ຽນແປງ pitch
+- Pitch ±12 semitones (±24 ຜ່ານ​ການ​ປ້ອນ​ຂໍ້​ມູນ​)​, ການ​ຄວບ​ຄຸມ​ຮູບ​ແບບ​ເອ​ກະ​ລາດ​ສໍາ​ລັບ​ຕົວ​ອັກ​ສອນ timbre / ສຽງ​, tempo 0.25×–4× ໂດຍ​ບໍ່​ມີ​ການ​ປ່ຽນ​ແປງ pitch
 - 3-band EQ, ການກັ່ນຕອງສູງ / ຕ່ໍາຜ່ານ, exciter, width stereo, compression vocal, echo, chorus, reverse, fade in/out
 - EBU R128 ການປົກກະຕິສຽງດັງ (-16 LUFS), ຜູ້ຈໍາກັດ (-0.95 dBFS), 13 ຊຸດທີ່ຕັ້ງໄວ້ລ່ວງ ຫນ້າ ແລະຊຸດທີ່ຕັ້ງຄ່າເອງ
 - ແຖວຊຸດ, ການນໍາເຂົ້າໂຟນເດີ, ການສະກັດເອົາສຽງຈາກ mp4/mov/mkv/webm/avi, ການສະແດງຮູບແບບຄື້ນແລະການເບິ່ງລ່ວງ ຫນ້າ 20 ວິນາທີ

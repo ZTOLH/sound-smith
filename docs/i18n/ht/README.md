@@ -1,31 +1,31 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Tout-an-yon sèl odyo fòme Workbench
+# SoundSmith — Tout-an-yon odyo fòm Workbench
 
-Yon processeur odyo Windows konplètman offline: lage nan nenpòt ki dosye odyo oswa videyo soundtrack ak fòm li ak glisad ⁇ chanjman vwa, tan, ton, timbre, espas, nòmalizasyon lou ⁇ Lè sa a, pakèt-ekspòtasyon. pake FFmpeg estatik ak Rubber Band R3; pa gen python oswa enstalasyon kouri nesesè.
+Yon processeur odyo Windows konplètman offline: mete nenpòt fichye odyo oswa band videyo epi fòme li ak koulis - chanjman vwa, tèmpo, ton, timbre, espas, nòmalizasyon loudness - Lè sa a, ekspòte pakèt. Bundles estatik FFmpeg ak Rubber Band R3; pa gen okenn enstalasyon Python oswa ègzekutabl ki nesesè.
 
 ## Karakteristik
 
-- Pitch ±12 semitones (±24 via opinyon), endepandan kontwòl forman pou timbre / karaktè vwa, tan 0.25 × ⁇ 4 × san chanjman nan pitch
-- 3-band EQ, segondè/ba pas filtè, eksiteur, stereo lajè, konpresyon vokal, eko, kour, ranvèse, fennen nan/soti
-- EBU R128 sonorite normalisation (-16 LUFS), limiter (-0.95 dBFS), 13 bati-an presets plis personnalisé presets
-- Batch ke, importation dossiers, extraction odyo de mp4/mov/mkv/webm/avi, montre vag fòm ak 20 s preview
-- 20+ fòma pwodiksyon, configurable bitrate/pwofondè/champling rate/chanèl, meta done Tags, 6 tèm aksan; zewo rezo aksè
+- Ton ±12 semitons (±24 atravè opinyon), kontwòl fòma endepandan pou karaktè timbre/vwa, tèmpo 0.25×–4× san chanjman ton.
+- 3-band EQ, filtè segondè/ba, eksitasyon, lajè stereo, konpresyon vokal, eko, koral, ranvèse, fennen nan / soti
+- EBU R128 nòmalizasyon loudness (-16 LUFS), limiteur (-0.95 dBFS), 13 prereglaj entegre plis prereglaj koutim
+- Pakèt keu, enpòte katab, ekstraksyon odyo soti nan mp4/mov/mkv/webm/avi, ekspozisyon fòm ond ak aperçu 20 s
+- 20+ fòma pwodiksyon, konfigirasyon bitrate / pwofondè / pousantaj echantiyon / chanèl, tags metadata, 6 tèm aksan; zewo aksè rezo
 
 ## Kòmanse rapid
 
-Téléchargez [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 nan README.md) epi double-klike sou li.
-Drop dosye → chwazi yon preset oswa ajiste glisadè → klike ▶ Preview (20 s) → mete pwodiksyon katab / fòma → klike kòmanse.
-Oto-tès san tèt: `SoundSmith.exe --selftest` ( sòti 0 sou siksè; ajoute `--report r.json` pou yon rapò JSON).
+Telechaje [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 nan README.md) epi klike doub.
+Depoze dosye → chwazi yon prereglaj oswa ajiste koulis → klike sou ▶ Aperçu (20 s) → mete katab pwodiksyon / fòma → klike sou Kòmanse.
+Tès tèt san tèt: `SoundSmith.exe --selftest` (sòti 0 sou siksè; ajoute `--report r.json` pou yon rapò JSON).
 
 ## Rechèch
 
-Windows 10 / 11 64-bit, ~ 250 MB gratis disk; pa gen python, FFmpeg,.NET oswa VC ++ enstalasyon kouri tan; pa gen okenn entènèt ki nesesè.
+Windows 10 / 11 64-bit, ~ 250 MB gratis disk; pa gen okenn enstalasyon Python, FFmpeg,.NET oswa VC++; pa gen okenn entènèt obligatwa.
 
 ## Nòt
 
-- Si SmartScreen parèt sou premye lansman, chwazi plis enfòmasyon → Kouri kanmenm. repo a eskli 121 MB tools/ffmpeg.exe; lage exe pake li.
-- Se konfigirasyon ekri sèlman anba anyè itilizatè a ak app a fè pa gen okenn demann rezo.
+- Si SmartScreen parèt sou premye lansman, chwazi Plis enfòmasyon → Kouri kanmenm. Repo a ekskli 121 MB tools/ffmpeg.exe; exe lage a bay li.
+- Konfigirasyon ekri sèlman anba anyè itilizatè a epi aplikasyon an pa fè okenn demann rezo.
 
 ## Lisans & Kredi
 

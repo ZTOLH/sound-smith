@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Taqpachani Audio Jisk'a Wakichäwi
+# SoundSmith — Audio Shaping Workbench
 
-Mä procesador de audio Windows ukax janiw línea ukjamakiti: mä archivo de audio jan ukax video uka jayllintaña ukatx formá-lo con deslizadores ⁇ cambio de voz, tempo, tono, timbre, espacio, normalización de volumen ⁇ ukatxa exportación por lotes.
+Un audio procesador de Windows completamente desconectado: apasi wali suma archivo audio o video sonido ukata, ukat jawsa'ayi uka sliders-anakx wal ch'amachatäni, tempo, pitch, timbre, espacio, loudness normalización - ukatakix exportación por lotes.
 
 ## Características
 
-- Pitch ±12 semitones (±24 input), control independiente para el timbre/carácter de la voz, tempo 0.25× ⁇ 4× sin cambio de pitch
+- Pitch ±12 semitones (±24 input-ax), formant control independiente timbre/voice character, tempo 0.25×–4× pitch change ukanx
 - 3-band EQ, filtros de alto/bajo paso, excitador, anchor estéreo, compresión vocal, eco, coro, reverso, ch'usaqäña / chhaqäña
 - EBU R128 jach'a arux normalización (-16 LUFS), limitador (-0.95 dBFS), 13 presets integrados ukatx presets personalizados
 - Qutu wakichaña, carpeta apaqaña, audio apsusiña mp4/mov/mkv/webm/avi, waveform uñachayaña ukatx 20 s nayrar uñtaña

@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Dhammaan-in-One Audio qaabeynta Workbench
+# SoundSmith - Wax-ku-hal-hal-hal ah ee Maqalka Qaabaynta Shaqada
 
-Macmiilka maqalka ee Windows oo gebi ahaanba offline ah: ku rid fayl kasta oo maqal ah ama muuqaal fiidiyoow ah oo u qaabee si tartiib ah ⁇ isbeddelka codka, xawaaraha, dhawaaqa, timbre, booska, heerka caadiga ah ee codka ⁇ ka dibna dhoofinta dufcadda.
+Macmiilka maqalka ee Windows oo gebi ahaanba offline ah: ku rid fayl kasta oo maqal ah ama muuqaal fiidiyoow ah oo u qaabee si tartiib ah isbeddelka codka, xawaaraha, dhawaaqa, timbre, booska, heerka caadiga ah ee codka ka dibna dhoofinta dufcadda.
 
 ## Muuqaalada
 
-- Pitch ±12 semitones (±24 iyada oo loo marayo soo-gelinta), xakameyn madaxbannaan oo loogu talagalay dabeecadda timbre / codka, 0.25 × ⁇ 4 × tempo aan lahayn isbeddel heer sare ah
+- Pitch ±12 semitones (±24 iyada oo loo marayo soo-gelinta), xakameyn madaxbannaan oo loogu talagalay dabeecadda timbre / codka, 0.25 × 4 × tempo aan lahayn isbeddel heer sare ah
 - 3-band EQ, filtarrada sare/hoose ee hooseeya, kiciyaha, ballaca stereo, cadaadiska codka, echo, heesaha, dib u noqoshada, gudaha/banaanka
 - EBU R128 heerka caadiga ah ee codka (-16 LUFS), xaddidayaasha (-0.95 dBFS), 13 horudhac oo la dhisay iyo horudhacyo gaar ah
 - Sawirka safka, soo dejinta faylka, ka soo saarida codka mp4/mov/mkv/webm/avi, bandhigga qaabka hirarka iyo horudhaca 20 s

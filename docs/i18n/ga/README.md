@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Workbench Cruthaithe Fuaime
+# SoundSmith — Binse Oibre Múnlú Fuaime Uile-i-Aon
 
-Próiseálaí fuaime Windows go hiomlán lasmuigh den líne: aon chomhad fuaime nó fuaimfhéilire físe a tharchur isteach agus cruth a thabhairt air le sleamhnáin ⁇ athrú guth, luas, teimp, timbre, spás, gnáthú ardmhéide ⁇ ansin bailiúchán-onnmhairiú.
+Próiseálaí fuaime Windows atá go hiomlán as líne: buail isteach aon chomhad fuaime nó fuaimrian físeáin agus cruthaigh é le barraí sleamhnáin - athrú gutha, luas, tuinairde, tonnadóir, spás, normalú treise - ansin baisc-onnmhairiú. Bundles FFmpeg statach agus Banda Rubair R3; níl gá le suiteáil Python nó runtime.
 
 ## Features
 
-- Pitch ± 12 leathtonna (± 24 trí ionchur), rialú neamhspleách formant do charachtar timbre / guth, 0.25 × ⁇ 4 × temp gan athrú pitch
-- EQ 3-bhanda, scagairí ard-/ísealphas, exciter, leithead steirió, comhbhrú guth, echó, corus, aisghabháil, fading isteach / amach
-- EAB R128 normálú ardleibhéil (-16 LUFS), teorainneoir (-0.95 dBFS), 13 réamhshocraithe tógtha agus réamhshocraíochtaí saincheaptha
-- Cuardach baisc, allmhairiú fillteán, eisiúint fuaime ó mp4/mov/mkv/webm/avi, taispeáint tonnfhoirme agus réamhamharc 20 s
-- 20+ formáid aschuir, ráta bita / doimhneacht / ráta samplaithe / cainéil inchoigeartaithe, lipéid meitéadáil, 6 théamaí béime; rochtain líonra nialasach
+- Leathtones pitch ±12 (±24 trí ionchur), rialú foirmithe neamhspleách le haghaidh torainn / carachtar gutha, luas 0.25×–4× gan athrú tuinairde
+- EQ 3-bhanna, scagairí ard/pas íseal, sceithire, leithead steirió, comhbhrú gutha, macalla, curfá, droim ar ais, céimnithe isteach / amach
+- normalú treise EBU R128 (-16 LUFS), teorannóir (-0.95 dBFS), 13 réamhshocruithe ionsuite móide réamhshocruithe saincheaptha
+- scuaine baisc, iompórtáil fillteán, eastóscadh fuaime ó mp4/mov/mkv/webm/avi, taispeáint tonnchruth agus réamhamharc 20 s
+- 20+ formáid aschuir, ráta giotán inchumraithe/doimhneacht/ráta/cainéal samplach, clibeanna meiteashonraí, 6 théama accent; rochtain líonra nialasach
 
 ## Tosaíocht Ceart
 
-Íoslódáil [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 in README.md) agus cliceáil dúbailte air.
-Cliceáil ar ▶ Preview (20 s) → set output folder/format → click Start.
-Féin-thástáil gan cheann: `SoundSmith.exe --selftest` (fág 0 má éiríonn leis; cuir `--report r.json` le haghaidh tuarascála JSON).
+Íoslódáil [scaoileadh/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 i README.md) agus cliceáil faoi dhó.
+Buail comhaid → roghnaigh réamhshocrú nó coigeartaigh Barraí Sleamhnáin → cliceáil ▶ Réamhamhairc (20 s) → socraigh fillteán / formáid aschuir → cliceáil Tosaigh.
+Féintástáil gan cheann: `SoundSmith.exe --selftest` (scoir 0 ar rath; cuir `--report r.json` le haghaidh tuarascála JSON).
 
 ## Requirements
 
-Windows 10 / 11 64-giotán, ~ 250 MB diosca saor in aisce; gan aon suiteáil Python, FFmpeg,.NET nó VC ++ runtime; níl gá le hidirlíon.
+Windows 10 / 11 64-giotán, ~ 250 MB diosca saor in aisce; níl suiteáil ama rite Python, FFmpeg,.NET nó VC++; níl gá leis an idirlíon.
 
 ## Nótaí
 
-- Má tá SmartScreen le feiceáil ar an gcéad seoladh, roghnaigh Níos mó eolais → Rith in aon chor.
-- Ní scríobhtar cumraíocht ach faoi thaifid an úsáideora agus ní dhéanann an aip aon iarratais líonra.
+- Má tá SmartScreen le feiceáil ar an gcéad seoladh, roghnaigh Tuilleadh eolais → Rith ar aon nós. Ní áirítear leis an repo na huirlisí 121 MB/ffmpeg.exe; déanann an exe scaoileadh cuachta é.
+- Ní scríobhtar an chumraíocht ach faoin eolaire úsáideoirí agus ní dhéanann an aip aon iarratais líonra.
 
 ## Ceadúnas & Creidtí
 
-Féach an t-ordú LICEANSAÍ agus alt 12 de README.md.
+Féach ar an eolaire CEADÚNAIS agus cuid 12 de README.md.
 
 ---
 

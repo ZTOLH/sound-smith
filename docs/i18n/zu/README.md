@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# I-SoundSmith ⁇ Ibhentshi Lokusebenza Lokubumba Umsindo Elihlanganisiwe
+# I-SoundSmith - Ibhentshi Lokusebenza Lokubumba Umsindo Konke-ku-One
 
-Iprosesa yomsindo ye-Windows engaxhunyiwe ku-inthanethi ngokuphelele: faka noma yiliphi ifayela lomsindo noma i-soundtrack yevidiyo bese uyibumba ngezilayida ⁇ ushintsho lwezwi, ijubane, iphimbo, ithempe, isikhala, ukujwayelekile kwevolumu ⁇ khona-ke ukuthekelisa ngamaqoqo. Izikhwama ze-FFmpeg ezimile neRubber Band R3; akukho Python noma ukufakwa kwesikhathi sokusebenza okudingekayo.
+Iphrosesa yomsindo ye-Windows engaxhunyiwe ku-inthanethi ngokugcwele: phonsa noma yiliphi ifayela lomsindo noma ithrekhi yomsindo wevidiyo futhi uyilolonge ngezilayidi — ukushintsha kwezwi, i-tempo, iphimbo, i-timbre, isikhala, ukwenziwa kwezwi okujwayelekile - bese uthumela inqwaba. Ihlanganisa i-FFmpeg emile ne-Rubber Band engu-R3; akukho ukufakwa kwePython noma isikhathi sokusebenza okudingekayo.
 
 ## Izici
 
-- I-pitch ±12 semitones (±24 nge-input), ukulawula okuzimele kwe-formant ye-timbre / uhlamvu lwezwi, i-tempo 0.25 × ⁇ 4 × ngaphandle kokushintsha kwephimbo
+- Iphimbo ±12 semitones (±24 ngokokufaka), isilawuli sefomethi esizimele se-timbre/uhlamvu lwezwi, i-tempo 0.25×–4× ngaphandle kokushintsha kwephimbo
 - I-3-band EQ, izihlungi eziphakeme / eziphansi, i-exciter, ububanzi be-stereo, ukucindezelwa kwezwi, i-echo, i-chorus, ukubuyela emuva, ukufiphala ngaphakathi / ngaphandle
 - I-EBU R128 ukujwayelekile kwevolumu (-16 LUFS), i-limiter (-0.95 dBFS), ama-presets akhelwe ngaphakathi ayi-13 kanye nama-presets enziwe ngokwezifiso
 - Batch emgqeni, ifolda ukungenisa, audio isizinda kusuka mp4 / mov / mkv / webm / avi, waveform ukubonisa futhi 20 s kuqala

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio kujundamise töölaud
+# SoundSmith – kõik-ühes heli kujundamise töölaud
 
-Täiesti offline Windows audio protsessori: langetada mis tahes helifaili või video soundtrack ja kujundada see libistajatega ⁇ hääl muutmine, tempo, kõrgus, timbre, ruum, kõlarikkuse normaliseerimine ⁇ siis partii-ekspordi.
+Täielikult võrguühenduseta Windowsi heliprotsessor: sisestage mis tahes helifail või video heliriba ja kujundage see liuguritega – hääle muutmine, tempo, helikõrgus, tämber, ruum, helitugevuse normaliseerimine – ja seejärel partii eksportimine. Komplektid staatilised FFmpeg ja Rubber Band R3; pole vaja Pythoni ega käitusaja installimist.
 
 ## Eesmärgid
 
-- Kõrgus ±12 pooltooni (±24 sisendite kaudu), sõltumatu vormandi juhtimine kõla/hääle iseloomuks, tempo 0,25× ⁇ 4× ilma kõrguse muutmata
-- 3-bändi EQ, kõrg- ja madalaläbifiltrid, eksiteerija, stereo laius, häälekompressioon, kaevandus, refrang, tagurpidi, sisse/välja kadumine
-- EBU R128 valgusnormalisatsioon (-16 LUFS), piiritus (-0,95 dBFS), 13 sisseehitatud eelmääratust pluss kohandatud eelmäärad
-- partii järjekord, kausta importimine, audio ekstraheerimine mp4/mov/mkv/webm/avi-st, lainepikkuse kuvamine ja 20 sekundi eelsevaade
-- Üle 20 väljundvormi, konfigureeritav bitrate/depth/sample rate/channels, metadata märgid, 6 aktsentteema; null võrgu juurdepääs
+- Kõrgus ±12 pooltooni (±24 sisendi kaudu), sõltumatu formandi juhtimine tämbri/hääle iseloomu jaoks, tempo 0,25×–4× ilma helikõrguse muutmiseta
+- 3-ribaline ekvalaiser, kõrg-/madalpääsfiltrid, ergastaja, stereolaius, hääle tihendamine, kaja, koor, tagurpidi, sisse-/väljapimendamine
+- EBU R128 helitugevuse normaliseerimine (-16 LUFS), piiraja (-0,95 dBFS), 13 sisseehitatud eelseadistust pluss kohandatud eelseadistused
+- Partii järjekord, kausta import, heli ekstraheerimine failist mp4/mov/mkv/webm/avi, lainekuju ja 20-sekundiline eelvaade
+- 20+ väljundvormingut, konfigureeritav bitikiirus / sügavus / diskreetimissagedus / kanalid, metaandmete sildid, 6 rõhuasetusega teemat; null juurdepääsu võrgule
 
 ## Kiire algus
 
-Laadige alla [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 in README.md) ja klõpsake kaks korda.
-File'id visata → eelmääratud valik valida või liikujaid kohandada → klõpsata ▶ Esivaade (20 sekundit) → väljundmappi/formaati määrata → klõpsa Start.
-Peata enesekatsetus: `SoundSmith.exe --selftest` (tulemuse korral väljumine 0; JSON-aruande saamiseks lisage `--report r.json`).
+Laadige alla [release/SoundSmith.exe] (release/SoundSmith.exe) (58,59 MB; SHA256 failis README.md) ja topeltklõpsake.
+Lohistage failid → valige eelseadistus või reguleerige liugureid → klõpsake ▶ Eelvaade (20 s) → määrake väljundkaust/vorming → klõpsake nuppu Start.
+Peata enesetest: `SoundSmith.exe --selftest` (edu korral väljuge 0-st; JSON-aruande jaoks lisage `--report r.json`).
 
 ## Nõuded
 
-Windows 10 / 11 64-bitine, ~ 250 MB vaba ketas; ei ole Python, FFmpeg,.NET ega VC++ käivitusaja installatsiooni; internet pole vajalik.
+Windows 10 / 11 64-bitine, ~250 MB vaba ketas; Pythoni, FFmpegi,.NET-i või VC++ käitusaja installimine puudub; internetti pole vaja.
 
 ## Märkused
 
-- Kui SmartScreen ilmub esimesel käivitamisel, vali More info → Run anyway. Repo välistab 121 MB tools/ffmpeg.exe; väljaande exe pakendab seda.
-- Konfigureerimine on kirjutatud ainult kasutaja kataloogi alla ja rakendus ei tee võrgu taotlusi.
+- Kui SmartScreen kuvatakse esmakordsel käivitamisel, valige Lisateave → Käivita ikkagi. Repo välistab 121 MB tööriistad/ffmpeg.exe; väljalaske exe komplekteerib selle.
+- Konfiguratsioon kirjutatakse ainult kasutajakataloogi ja rakendus ei tee võrgupäringuid.
 
 ## Litsents ja krediidid
 
-Vt LICENSES'i kataloogi ja README.md 12. jagu.
+Vaadake kataloogi LITSENTSID ja README.md jaotist 12.
 
 ---
 

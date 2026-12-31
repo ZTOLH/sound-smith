@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Wokben
+# SoundSmith All-in-One Audio Shaping Wokben
 
-Wanpela komplein autno Windows audio processor: putim wanpela odiu fail o vidio soundtrack na wokim long ol slide ⁇ senis bilong maus, tempo, pitch, timbre, space, loudness normalisation ⁇ then batch-export. Bundles static FFmpeg and Rubber Band R3; no gat Python or runtime installation needed.
+Ol i save yusim ol samting olsem: tok bilong ol man i no laik harim, rit bilong toktok, rit bilong tok, rit bilong maus, ples bilong toktok, na ples bilong toktok.
 
 ## Ol samting
 
-- Pitch ±12 semitones (±24 long input), independent formant control for timbre/voice character, tempo 0.25× ⁇ 4× no pitch senis
+- Longpela tok bilong ol hap pipol i stap long en, em inap olsem 12 semitons (±24 taim ol i putim insait), na ol i no save bosim ol samting bilong mekim wok long en.
 - 3-band EQ, ol filters bilong mekim ol samting i go antap o daun, eksitera, stereo width, wok bilong daunim nek, ekos, revers, fade in/out
 - EBU R128 loudness normalisation (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
 - Batch queue, folda import, audio extraction from mp4/mov/mkv/webm/avi, waveform display na 20 s preview

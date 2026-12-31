@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith — Banc'h-labour stummañ kleweled holl-en-unan
 
- ⁇ Voice change, tempo, pitch, timbre, space, loudness normalization ⁇ then batch-export. Bundles static FFmpeg and Rubber Band R3; no Python or runtime installation needed.
+Ur proseser kleweled Windows ezlinenn penn-da-benn: lakait ne vern peseurt restr kleweled pe sonerezh video ha stummit anezhañ gant gliserioù — kemm mouezh, tempo, ton, timbre, egor, normalizadur kreñvder — ha goude-se ezporzhiañ dre lodenn. Stagañ a ra FFmpeg stabil ha Rubber Band R3; n'eus ket ezhomm eus staliadur Python pe runtime.
 
 ## Perzhioù
 
--  ⁇ 12 semitones (±24 via input), control formante independiente para timbre/caracter de voz, tempo 0.25× ⁇ 4× sin cambio de tono
--  ⁇ 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
--  ⁇ EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
--  ⁇ Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ ♂️ ⁇ ♀️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ ♂️ ⁇ ♀️
--  ⁇ 20+ output formats, configurable bitrate/depth/sample rate/channels, metadata tags, 6 accent themes; zero network access
+- Tonenn ±12 hanterton (±24 dre enporzhiañ), kontroll furmant dizalc'h evit an arouezenn timbre/mouezh, tempo 0,25×–4× hep cheñch ton
+- EQ 3 bandenn, siloù tremen uhel/izel, ec'honder, ledander stereo, gwaskadur mouezh, echo, laz-kanañ, en-dro, diverkañ e-barzh/e-maez
+- EBU R128 normalizadur kreñvder (-16 LUFS), bevenn (-0.95 dBFS), 13 raklakaat enkorfet mui raklakaat personelaet
+- Koulzad dre lodenn, enporzhiañ teuliad, tennañ kleweled diwar mp4/mov/mkv/webm/avi, diskouezadur stumm gwagenn ha rakweledenn 20 eilenn
+- 20+ furmad ezporzhiañ, feur bit/donder/feur skoueriekaat/chanolioù kefluniañ, balizennoù metaroadennoù, 6 tem pouez-mouezh; mont e darempred ebet war ar rouedad
 
 ## Loc' hañ buan
 
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
- ⁇ ️ Drop files → choose a preset or adjust sliders → click ▶ Preview (20 s) → set output folder/format → click Start.
- ⁇ `SoundSmith.exe --selftest` (exit 0 on success; add `--report r.json` for a JSON report)
+Pellgargit [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 e README.md) ha klikit div wech.
+Dilezel ar restroù → dibab ur raktres pe reizhañ ar gliserioù → klikit war ▶ Rakwelet (20 s) → termeniñ an teuliad/furmad ezporzhiañ → klikit war Kregiñ.
+Emprouiñ hep penn: `SoundSmith.exe --selftest` (mont kuit 0 pa vez berzh; ouzhpennañ `--report r.json` evit un danevell JSON).
 
 ## Reoù ret
 
- ⁇ Windows 10 / 11 64-bit, ~ 250 MB free disk; no Python, FFmpeg,.NET or VC++ runtime installation; no internet required.
+Windows 10 / 11 64-bit, ~250 MB pladenn digoust; staliadur Python, FFmpeg,.NET pe VC++ ebet; n'eus ket ezhomm eus internet.
 
 ## Notenn
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♂️ ⁇ 🇪 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
--  ⁇ Configuration is written only under the user directory and the app makes no network requests. ⁇ Configurations are written only under user directory, and the app does not make any network requests
+- Ma teu SmartScreen war wel d'ar c'hentañ lañs, dibabit Muioc'h a ditouroù → Lakaat da vont en-dro koulskoude. An diazlec'h a zistaol an ostilhoù 121 MB/ffmpeg.exe; an exe embann a zastum anezhañ.
+- N'eo skrivet ar c'hefluniadur dindan ar c'havlec'h implijer hepken ha ne ra ket an arload goulenn rouedad ebet.
 
 ## Aotre & titouroù
 
- ⁇ See the LICENSES directory and section 12 of README.md.
+Gwelet ar renkell LICENSES hag ar rann 12 eus README.md.
 
 ---
 

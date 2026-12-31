@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Kabeh-ing-siji Audio mbentuk Workbench
+# SoundSmith - Kabeh-ing-siji Audio Shaping Workbench
 
-Prosesor audio Windows kanthi offline: nyelehake file audio utawa soundtrack video lan bentuk nganggo geser ⁇ pangowahan swara, tempo, pitch, timbre, ruang, normalisasi volume ⁇ banjur ekspor batch. Bundel FFmpeg statis lan Rubber Band R3; ora dibutuhake instalasi Python utawa runtime.
+Prosesor audio Windows kanthi offline: nyelehake file audio utawa soundtrack video lan bentuk nganggo slider - owah-owahan swara, tempo, pitch, timbre, spasi, normalisasi swara - banjur ekspor batch. Bundel FFmpeg statis lan Karet Gelang R3; ora mbutuhake instalasi Python utawa runtime.
 
 ## Fitur
 
-- Pitch ±12 semitone (±24 liwat input), kontrol formant independen kanggo karakter timbre / swara, tempo 0.25 × ⁇ 4 × tanpa owah-owahan pitch
+- Pitch ±12 semitone (±24 liwat input), kontrol formant independen kanggo karakter timbre / swara, tempo 0.25 × 4 × tanpa owah-owahan pitch
 - 3-band EQ, dhuwur / kurang-pass filter, exciter, jembaré stereo, komprèsi vokal, echo, paduan suara, mbalikke, fade in / out
 - EBU R128 normalisasi swara (-16 LUFS), limiter (-0.95 dBFS), 13 prasetel internal plus prasetel khusus
 - Antrian batch, ngimpor folder, ekstraksi audio saka mp4/mov/mkv/webm/avi, tampilan bentuk gelombang lan pratinjau 20 s

@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith - Tev-di-Yek Karkera Teşekirina Dengê
 
-A bi temamî offline processor audio Windows: drop di tu file audio an soundtrack video û shape it bi sliders ⁇ guhertina deng, tempo, pitch, timbre, space, normalizasyonê loudness ⁇ paşê hevîrê-export.
+Prosesorek bihîstwerî ya Windows-ê ya bi tevahî negirêdayî: davêjin pelê dengek an dengbêja vîdyoyê û wê bi slideran şekil bikin - guheztina deng, tempo, pitik, tembûr, cîh, normalîzekirina bilindbûnê - dûv re hevîng derxînin. Bundles statîk FFmpeg û Rubber Band R3; sazkirina Python an dema xebitandinê hewce nake.
 
 ## Taybetî
 
-- Pitch ±12 semitones (±24 bi rêya input), kontrol formant serbixwe ji bo timbre / character deng, tempo 0.25 × ⁇ 4 × bê guhertina pitch
+- Pitch ± 12 nîvton (± 24 bi têketinê), kontrola formantê ya serbixwe ji bo karaktera tembûr/deng, tempo 0,25×–4× bêyî guhertina deng
 - 3-band EQ, filtrên bilind / kêm-pass, exciter, width stereo, compression dengî, echo, chorus, paşverû, fade in / out
 - EBU R128 normalizasyona dengê bilind (-16 LUFS), sînordarker (-0.95 dBFS), 13 presetên avakirin û presetên xwerû
 - Batch queue, import peldanka, derxistina audio ji mp4 / MOV / MKV / WebM / AVI, waveform display û 20 seconds preview

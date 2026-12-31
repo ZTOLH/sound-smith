@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Sadaya-di-Hiji Audio ngawangun Workbench
+# SoundSmith - All-in-One Audio Shaping Workbench
 
-Prosésor audio Windows sacara lengkep offline: lebetkeun file audio atanapi soundtrack pidéo sareng bentukna nganggo geser ⁇ parobahan sora, tempo, pitch, timbre, spasi, normalisasi loudness ⁇ teras batch-export. Bundles FFmpeg statis sareng Rubber Band R3; henteu kedah dipasang Python atanapi runtime.
+Prosesor audio Windows lengkep offline: leupaskeun file audio atanapi soundtrack pidéo sareng bentukna nganggo geseran - parobahan sora, témpo, pitch, timbre, spasi, normalisasi loudness - teras ékspor angkatan. Bundles statik FFmpeg jeung Karét Band R3; euweuh Python atawa instalasi runtime diperlukeun.
 
 ## Fitur-fitur
 
-- Pitch ±12 semitones (±24 via input), kontrol formant bebas pikeun timbre / karakter sora, tempo 0.25 × ⁇ 4 × tanpa parobahan pitch
+- Pitch ± 12 semitones (± 24 via input), kontrol forman bebas pikeun timbre/karakter sora, tempo 0,25×–4× tanpa parobahan pitch
 - 3-band EQ, luhur-low-pass saringan, exciter, stereo lebar, komprési vokal, echo, paduan suara, sabalikna, ngaleungitkeun di / kaluar
 - EBU R128 normalisasi sora (-16 LUFS), limiter (-0.95 dBFS), 13 preset diwangun-di ditambah preset custom
 - Antrian angkatan, impor folder, ékstraksi audio ti mp4/mov/mkv/webm/avi, tampilan bentuk gelombang jeung sawangan 20 s

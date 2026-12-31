@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith All-in-One Audio Shaping Workbench
 
-Unu processadore de àudio Windows offline: inserta unu documentu audio o una banda sonora e dat forma cun is sliders ⁇ càmbiu de boghe, tempus, tonu, timbre, ispàtziu, normalizatzione de sa durada ⁇ tando esportatzione batch.
+Unu processadore de àudio Windows offline: inserta unu documentu audio o una banda sonora e dat forma cun is sliders càmbiu de boghe, tempus, tonu, timbre, ispàtziu, normalizatzione de sa durada tando esportatzione batch.
 
 ## Caraterìsticas
 
-- Pitch ±12 semitones (±24 pro mèdiu de s'intrada), controllu indipendente de sa formant pro su timbre/caraterìsticu vocale, tempos 0.25× ⁇ 4× sena càmbiu de pitch
+- Pitch ±12 semitones (±24 pro mèdiu de s'intrada), controllu indipendente de sa formant pro su timbre/caraterìsticu vocale, tempos 0.25× 4× sena càmbiu de pitch
 - 3-banda EQ, filtros a passos artos/bajos, excitadore, larghezza stereo, cumpressione vocale, eco, coro, contrasegundu, fade in/out
 - EBU R128 normalizatzione de su sonu (-16 LUFS), limitadore (-0,95 dBFS), 13 presets integrados prus presets personalizados
 - Carriga de partidas, importatzione de carpetas, estratzione de àudio dae mp4/mov/mkv/webm/avi, visualizatzione in forma de undada e anteprima de 20 segundos

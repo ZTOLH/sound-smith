@@ -1,12 +1,12 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith — Nusianu le Ðeka me Odio ƒe Nɔnɔmewɔwɔ Dɔwɔƒe
 
-Windows audio processor si le offline blibo: de audio file alo video soundtrack ɖe afi sia eye nàtsɔ sliders ⁇ gbea ƒe tɔtrɔ, tempo, pitch, timbre, space, loudness normalization ⁇ emegbe nàtsɔ wo ado goe.
+Windows odio processor si mele internet dzi bliboe: tsɔ odio faɛl alo video ƒe gbeɖiɖi ɖesiaɖe da ɖe eme eye nàtsɔ sliders awɔe — gbe ƒe tɔtrɔ, tempo, gbeɖiɖi, gbeɖiɖi ƒe sesẽme, teƒe, gbeɖiɖi ƒe sesẽme ƒe ɖoɖowɔwɔ ɖe ɖoɖo nu — emegbe batch-export. Bundles static FFmpeg kple Goma Band R3; Python alo runtime installation aɖeke mehiã o.
 
 ## Nɔnɔmeawo
 
-- Gbeɖiɖi ƒe toƒe: ±12 (±24 to gbeɖeɖe dzi), ameɖokui ƒe ŋusẽkpɔɖeamedzi le gbeɖiɖi/gbeɖiɖi ŋu, tempo 0.25× ⁇ 4× si me gbeɖiɖi metrɔna o
+- Gbeɖiɖi ƒe sesẽme ±12 afã kple afã (±24 to nyawo tsɔtsɔ de eme dzi), formant dziɖuɖu le eɖokui si na timbre/gbe ƒe nɔnɔme, tempo 0.25×–4× gbeɖiɖi ƒe tɔtrɔ manɔmee
 - 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
 - EBU R128 gbeɖiɖi ƒe ɖoɖo (-16 LUFS), nuxexlẽ (-0.95 dBFS), 13 si woɖo ɖe wo me kple esiwo woɖo na ame ŋutɔ
 - Batch queue, folder import, audio extraction tso mp4/mov/mkv/webm/avi, waveform display kple 20 s preview

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One Audio Shaping Workbench
+# SoundSmith — Sve-u-jednom Audio Shaping Workbench
 
-Potpuno offline Windows audio procesor: ubaci bilo koju audio datoteku ili video soundtrack i oblikovati ga sa gliserima ⁇ promjena glasa, tempo, ton, timbre, prostor, normalizacija glasnosti ⁇ zatim serijski izvoz.
+Potpuno oflajn Windows audio procesor: ubacite bilo koju audio datoteku ili video zvučnu podlogu i oblikujte je klizačima — promjena glasa, tempo, visina, tembra, prostor, normalizacija glasnoće — a zatim grupni izvoz. Paketi statički FFmpeg i Rubber Band R3; nije potrebna instalacija Pythona ili vremena izvršavanja.
 
 ## Karakteristike
 
-- Visina tonova ±12 polutona (±24 putem ulaza), nezavisna kontrola formanta za karakter tona/glas, tempo 0,25× ⁇ 4× bez promjene tonova
-- 3-band EQ, visoki/nizi prolazni filteri, eksciter, stereo širina, kompresija glasa, odjek, refren, obrnuto, utonuće
-- EBU R128 normalizacija jačine zvuka (-16 LUFS), limiter (-0.95 dBFS), 13 ugrađenih podešavanja plus prilagođena podešavanja
-- Batch red, uvoz fascikle, audio ekstrakcija iz mp4/mov/mkv/webm/avi, prikaz valnog oblika i 20 s pregled
-- 20+ izlaznih formata, konfigurabilni bitrate/dubina/brzina uzorkovanja/kanali, oznake metapodataka, 6 tema akcenta; nulti pristup mreži
+- Visina tona ±12 polutonova (±24 preko ulaza), nezavisna kontrola formanta za tembar/glasovni karakter, tempo 0,25×–4× bez promjene visine tona
+- 3-pojasni EQ, visoko/niskopropusni filteri, eksciter, stereo širina, vokalna kompresija, eho, refren, revers, fade in/out
+- EBU R128 normalizacija glasnoće (-16 LUFS), limiter (-0,95 dBFS), 13 ugrađenih predefinisa plus prilagođena podešavanja
+- Skupni red, uvoz foldera, ekstrakcija zvuka iz mp4/mov/mkv/webm/avi, prikaz valnog oblika i 20 s pregled
+- 20+ izlaznih formata, podesivi bitrate/dubina/brzina uzorkovanja/kanali, oznake metapodataka, 6 akcentnih tema; nulti pristup mreži
 
 ## Brz početak
 
-Preuzmite [release/SoundSmith.exe]{\ release/SoundSmith.exe} (58.59 MB; SHA256 u README.md) i kliknite dvostruko.
-Odbaci datoteke → odabere predodređenu postavku ili prilagodi klizače → kliknite ▶ Preview (20 s) → postavi izlazni folder/format → kliknite Start.
-Samo-test bez glave: `SoundSmith.exe --selftest` (izlaz 0 ako je uspješan; dodajte `--report r.json` za JSON izveštaj).
+Preuzmite [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58,59 MB; SHA256 u README.md) i dvaput kliknite.
+Ispustite fajlove → izaberite unapred podešeno ili podesite klizače → kliknite ▶ Pregled (20 s) → postavite izlaznu fasciklu/format → kliknite na Start.
+Bezglavo samotestiranje: `SoundSmith.exe --selftest` (izlaz 0 po uspjehu; dodajte `--report r.json` za JSON izvještaj).
 
 ## Zahtjevi
 
-Windows 10 / 11 64-bit, ~ 250 MB slobodnog diska; nema instalacije Python, FFmpeg,.NET ili VC++ runtimea; ne zahtijeva internet.
+Windows 10 / 11 64-bit, ~250 MB slobodnog diska; nema instalacije za Python, FFmpeg,.NET ili VC++; nije potreban internet.
 
 ## Uznake
 
-- Ako se SmartScreen pojavi pri prvom pokretanju, izaberite Više informacija → Pokrenite svejedno.
-- Konfiguracija je zapisana samo u korisničkom direktorijumu, a aplikacija ne zahteva mrežne zahtjeve.
+- Ako se SmartScreen pojavi pri prvom pokretanju, odaberite Više informacija → Pokreni svejedno. Repo isključuje 121 MB tools/ffmpeg.exe; izdanje exe ga povezuje.
+- Konfiguracija se piše samo u korisničkom direktoriju i aplikacija ne postavlja mrežne zahtjeve.
 
 ## Licencje i krediti
 
-Čitajte direktorij LICENSIJE i odjeljak 12 README.md.
+Pogledajte direktorij LICENCE i odjeljak 12 README.md.
 
 ---
 
