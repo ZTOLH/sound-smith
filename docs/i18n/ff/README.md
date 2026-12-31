@@ -2,34 +2,34 @@
 
 # SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Winndannde yeesoWinndoowo Audio Windows: ƴetti fayl audio koo fiidiyooji soundtrack e wayla ɗum bee sliders ⁇ beddugo wolde, tempo, pitch, timbre, nokkuure, loudness normalization ⁇ nden ɓe njaara.
+Waddamji Windows je ɗon wala gal internet: wurtin doodowol mala videoji be jaawal e wangina ndu bee ɓoggi ⁇ waylugo wolde, tempo, pitch, timbre, space, loudness normalization ⁇ nden boo batch-export.
 
 ## Feddeeji
 
-- Pitch ±12 semitones (±24 via input), control forming independent for timbre/voice character, tempo 0.25× ⁇ 4× without pitch change
-- 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
-- EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 nder nder nder faade e faade faade
-- Lillaaji ɓesngu, importugo folder, jaɓɓorgo audio diga mp4/mov/mkv/webm/avi, hollaade waawde e 20 s preview
-- 20+ formatji output, bitrate/depth/sample rate/channels je ɗon haandi, tag metadata, 6 themes accent; zero network access
+- Pitch ±12 semitones (±24 be input), independent formant control for timbre/voice character, tempo 0.25× ⁇ 4× bila pitch waylaaki
+- 3-band EQ, filters je ɗon mari/je ɗon mari les, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
+- EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
+- Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview (Njaɓɓol be laral)
+- 20+ dabareji wurtol, bitrate/depth/sample rate/channels je footi darnaama, metadata tags, 6 themes accent; wala networka
 
 ## Fedde fuɗɗam
 
-Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 e README.md) nden klikki ɗiɗi.
-Foli fayl → suɓii fijirde ko waɗetee koo jonta slide → klik ▶ Preview (20 s) → set output folder/format → click Start.
-hoore hoore test: `SoundSmith.exe --selftest` (gootol 0 dow heɓuki; ɓeydani `--report r.json` ngam jaabawol JSON).
+Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 ha README.md) e double-click.
+Drop files → suɓo preset mala wayla sliders → klik ▶ Preview (20 s) → set output folder/format → klik Start.
+Njaɓɓorgal hoore-jaango bilaa hoore: `SoundSmith.exe --selftest` (waɗugo 0 to o heɓi; ɓesda `--report r.json` ngam jaangirde JSON).
 
 ## Kootol
 
-Windows 10 / 11 64-bit, ~ 250 MB disk free; walaa Python, FFmpeg,.NET ko VC++ runtime installation; walaa internet warata.
+Windows 10 / 11 64-bit, ~250 MB diski je wala kujeji; walaa Python, FFmpeg,.NET mala VC++ runtime installation; wala internet je ɗon mari haaje.
 
 ## Nootaaji
 
-- To SmartScreen waŋgini nder fuɗɗam, suɓee More info → Run anyway. repo hawti e 121 MB tools/ffmpeg.exe; release exe haɓɓii ɗum.
-- Fedde nde windi tan nder deftere huutortooɓe nden app ngal waɗaay ko noddaade network.
+- To SmartScreen ɗon wangina ha arande fuɗɗam, suɓu More info → Run anyway. Repo man wala 121 MB tools/ffmpeg.exe; release exe ɗon hawta ɗum.
+- Wattindirol ɗon winnda ha les jahol jaɓoowo tan e app waɗaay ɗaɓɓitaji je network.
 
 ## License & Credits
 
-Ndaa list of LICENSEES e fannu 12 nder README.md.
+Njaɓu ko haani nder deftere LICENSES be babal 12 nder README.md.
 
 ---
 
