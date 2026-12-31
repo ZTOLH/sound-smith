@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith — ГIаммаб-анцIго аудио гIуцIиялъул хIалтIи
+#  ⁇ SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Windows-алъул цо хIалтIи гьечIеб аудиопроцессор: ккечIого яги видеозвуковой трек ва гьеб форма босизе - рагIа хисизабизе, темпо, пиктограмма, тембр, бакь, цIикIкIунлъи нормализировать - хадуб партиялъул экспорт. Статический FFmpeg ва Rubber Band R3; Python ёки executable-ги юкаб жо гьечIо
+ ⁇ Voice change, tempo, pitch, timbre, space, loudness normalization ⁇ then batch-export. Bundles static FFmpeg and Rubber Band R3; no Python or runtime installation needed.
 
 ## ФункцIиял
 
-- ±12 семитонов (±24 инпуталъ), автономный формантовый контроль для тимбра/голоса, темпо 0.25×–4× без изменения высоты тона
-- 3-бандалъулаб эквалайзер, хIаял/гIимал гIадин рачине бегьулел фильтрал, экситатор, стерео ширина, вокалъ цIунизе рес бугеб бакI, эхо, хор, реверс, тIаде жубани/тIекъчонев
-- EBU R128 кIваралъул нормализация (- 16 LUFS), лимитатор (-0.95 dBFS), 13 гIуцIараб ва хасал кIваридал
-- Пакетияб гIур, папка инпорт гьаби, аудио яги видео тIибит'и mp4/mov/mkv/webm/avi-ялдасан, кванкалъул формаялъул х1алтIи ва 20 с-балъехь
-- 20+ бахъараб форматал, конфигурируебал битрейт/гIемерлъи/самплинг-рационалность/каналал, метаданиял тегби, 6 акценталъул тема; нуцIаяб сетьалде рачIин
+-  ⁇ 12 semitones (±24 via input), control formante independiente para timbre/caracter de voz, tempo 0.25× ⁇ 4× sin cambio de tono
+-  ⁇ 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
+-  ⁇ EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
+-  ⁇ Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ ♂️ ⁇ ♀️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ ♂️ ⁇ ♀️
+-  ⁇ 20+ output formats, configurable bitrate/depth/sample rate/channels, metadata tags, 6 accent themes; zero network access
 
 ## ЦIикIкIун байбихьи
 
-ТIаде босизе [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 МБ; SHA256 README.md-алда) ва кколев унти.
-Файлазул унтиги → босизе кIвар бугеб бутIа, ялъуни гIуцIун чIезе кIоларел тIагIинал → цIикIкIине ▶ Преображение (20 с) → установить выходной каталог/формат → нажать Начать.
-ХIалтIисеб тест: `SoundSmith.exe --selftest` (колеб 0 х1асилалда; цо-цо JSON отчеталъе хасго `--report r.json`).
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+ ⁇ ️ Drop files → choose a preset or adjust sliders → click ▶ Preview (20 s) → set output folder/format → click Start.
+ ⁇ `SoundSmith.exe --selftest` (exit 0 on success; add `--report r.json` for a JSON report)
 
 ## Требования
 
-Windows 10 / 11 64-бит, ~250 МБ чIезабизе квалквалеб диск; Python, FFmpeg,.NET ёки VC++ тIаде босизе рес гьечIо; интернетги къваригIун гьечIи
+ ⁇ Windows 10 / 11 64-bit, ~ 250 MB free disk; no Python, FFmpeg,.NET or VC++ runtime installation; no internet required.
 
 ## Нужные заметки
 
-- ГIицIго цо нухалъ рагьараб мехалда, SmartScreen бачун бугони, тIалаб гьабизе ккола Кинабниги баянал → Хваразе. Репозиторийалда 121 МБ tools/ffmpeg.exe гьечIо; exe-релизалъ гьеб батила.
-- Конфигурация хъвана гIадамазе къваригIун букIараб бусурманалъул каталогалда ва программаялъ чIечIого хIалтIизабулеб буго.
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♂️ ⁇ 🇪 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+-  ⁇ Configuration is written only under the user directory and the app makes no network requests. ⁇ Configurations are written only under user directory, and the app does not make any network requests
 
 ## Лицензиял ва сертификациял
 
-ГIемераб информация бук1уна ЛИЦЕНЗИЯБИ каталогалда ва README.md сайталъул бут1а 12-ялда.
+ ⁇ See the LICENSES directory and section 12 of README.md.
 
 ---
 

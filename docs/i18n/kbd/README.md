@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith — IэщIагъэлIхэр я ужькIэ
+#  ⁇ SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-IэщIагъэлIхэр
+ ⁇ Voice change, tempo, pitch, timbre, space, loudness normalization ⁇ then batch-export. Bundles static FFmpeg and Rubber Band R3; no Python or runtime installation needed.
 
 ## Iэмалхэр
 
-- ±12 semitones (±24 via input), independent formant control for timbre/voice character, tempo 0.25×–4× without pitch change
-- 3-band EQ, IэщIагъэлI/low-pass фильтрхэр, экситер, стерио щIыIэ, вокальнэ кIуам, ехо, хор, реверс, фэд ин/аут
-- EBU R128 loudness normalization (- 16 LUFS), limiter (-0.95 dBFS), 13 built- in presets plus custom presets
-- Бач-куэ, папкэ инпортыр, аудио изыжыр mp4/mov/mkv/webm/avi-м, IуэрыIуатэр щыхьэт техъуэрэ и 20 с плейбэк
-- 20+ IэщIагъэлI форматхэр, къызэрагъэпэща битрэтт/щIыпIэ/сэмплэ фракцэр/каналхэр, метадатэ тегхэр, 6 акцент темэхэр; нэтыным и зы доступ
+-  ⁇ 12 semitones (±24 via input), control formante independiente para timbre/caracter de voz, tempo 0.25× ⁇ 4× sin cambio de tono
+-  ⁇ 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
+-  ⁇ EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
+-  ⁇ Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ ♂️ ⁇ ♀️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ ♂️ ⁇ ♀️
+-  ⁇ 20+ output formats, configurable bitrate/depth/sample rate/channels, metadata tags, 6 accent themes; zero network access
 
 ## ПIалъэ кIэщIым и щыхьэт
 
-IуэрыIуатэм и ужькIэ, абы и щыхьэт тхылъыр (1958) (PDF; 2.0 MB) къызэрагъэпэщащ икIи ар дунейм къытехьащ.
-Файлхэр щIэупщIэн → тщIы preset-р е дгъэкIыжыну слайдерхэм → кIэщI ▶ Прэвью (20 с) → пхагъэкI файлым и IэфIыр/формат → кlуэц1 БлэкIар.
-IэщIагъэлI сызэрелъхьэ: `SoundSmith.exe --selftest` (иджы 0-м ипэ, хэтщ `--report r.json` JSON-рэ).
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+ ⁇ ️ Drop files → choose a preset or adjust sliders → click ▶ Preview (20 s) → set output folder/format → click Start.
+ ⁇ `SoundSmith.exe --selftest` (exit 0 on success; add `--report r.json` for a JSON report)
 
 ## Iэмалхэр
 
-Windows 10 / 11 64-бит, ~250 MB фIэщхъуныгъэ диск; Python, FFmpeg,.NET or VC++ Iуащхьэмахуэ и дежкIэ щылажьэртэкъым; интернетыр емылъытауэ.
+ ⁇ Windows 10 / 11 64-bit, ~ 250 MB free disk; no Python, FFmpeg,.NET or VC++ runtime installation; no internet required.
 
 ## НэхъыщIэ
 
-- Iэмал имыIэу, 121 MB tools/ffmpeg.exe-р репо-м ипкъ иткIэ къищтакъым; а файлыр егъэкIуэкIащ exe-м я лъабжьэу.
-- Конфигурациер тхыпхъэщIыIум и пIалъэм къриубыдэу щытын хуейщ икIи программэр зы IэупщIэ нэтхьэбзэ гуэри щыжиIэн хуейкъым.
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♂️ ⁇ 🇪 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+-  ⁇ Configuration is written only under the user directory and the app makes no network requests. ⁇ Configurations are written only under user directory, and the app does not make any network requests
 
 ## Лицензэ & Iуэхутхьэбзэхэр
 
-ЩIылъагъу ЛИЦЕНЗЭ-хэр и каталогыр икIи Iыхьэ 12-р README.md-м.
+ ⁇ See the LICENSES directory and section 12 of README.md.
 
 ---
 

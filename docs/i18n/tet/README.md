@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith — Workbench Formasaun Áudio Tuir-Iha
+#  ⁇ SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Prosesadór áudio Windows offline tomak: soe iha fali filár audio ka banda sonora vídeo no forma ho slider — mudansa votu, tempu, todan, timbre, espasu, normalizasaun lian boot— hafoin-eksporta. Kombina FFmpeg estática no Rubber Band R3; la presiza instalasaun Python ka runtime.
+ ⁇ Voice change, tempo, pitch, timbre, space, loudness normalization ⁇ then batch-export. Bundles static FFmpeg and Rubber Band R3; no Python or runtime installation needed.
 
 ## Karakterístika
 
-- Pitch ±12 semitone (±24 via input), formant control independente ba timbre/voice character, tempo 0.25×–4× la'ós muda pitch
-- EQ ho banda-3, filtru pasa-aas/pasa-baixa, excitador, largura estéreo, kompresiaun vokáliku, ekó, korus, inversa, fade in/out
-- Normalizasaun lian EBU R128 (-16 LUFS), limitadór (-0.95 dBFS), 13 presetu integradu plus presetu customizada
-- Fila batuk, importasaun pasta, extrasaun áudio husi mp4/mov/mkv/webm/avi, pozisaun forma onda no previzu 20 s
-- 20+ formatu saída, bitrate/profundidade/sample rate/kanal konfigável, tags metadadus, tema acento 6; zero acesso rede
+-  ⁇ 12 semitones (±24 via input), control formante independiente para timbre/caracter de voz, tempo 0.25× ⁇ 4× sin cambio de tono
+-  ⁇ 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
+-  ⁇ EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
+-  ⁇ Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🏻 ⁇ ♂️ ⁇ ♀️ ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ ♂️ ⁇ ♀️
+-  ⁇ 20+ output formats, configurable bitrate/depth/sample rate/channels, metadata tags, 6 accent themes; zero network access
 
 ## Inísiu Rápidu
 
-Hahú download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 iha README.md) no dupla-klik.
-Hatún arquivu → hili preset ka ajusta sliders → klean ▶ Previzualiza (20 s) → estabelese pasta/formatu saída → kleen Start.
-Teste-an la'ós ho kaben: `SoundSmith.exe --selftest` (sai 0 se susesu; adiciona `--report r.json` ba relatóriu JSON).
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+ ⁇ ️ Drop files → choose a preset or adjust sliders → click ▶ Preview (20 s) → set output folder/format → click Start.
+ ⁇ `SoundSmith.exe --selftest` (exit 0 on success; add `--report r.json` for a JSON report)
 
 ## Requirements
 
-Windows 10 / 11 64-bit, ~250 MB disk libera; no Python, FFmpeg,.NET or VC++ runtime installation; no internet required.
+ ⁇ Windows 10 / 11 64-bit, ~ 250 MB free disk; no Python, FFmpeg,.NET or VC++ runtime installation; no internet required.
 
 ## Nota
 
-- Se SmartScreen mosu iha lansamentu dahuluk, hili Tan infromasaun → Executa nafatin. Repo la inklui 121 MB tools/ffmpeg.exe; release exe halo nia parte hosi bundle.
-- Konfigurasaun hakerek de'it iha diretór utilizadór no aplikasaun la halo pedidu rede.
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♂️ ⁇ 🇪 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+-  ⁇ Configuration is written only under the user directory and the app makes no network requests. ⁇ Configurations are written only under user directory, and the app does not make any network requests
 
 ## Lisensiamentu & Kreditu
 
-Haree diretór LICENSES no sesaun 12 hosi README.md.
+ ⁇ See the LICENSES directory and section 12 of README.md.
 
 ---
 
