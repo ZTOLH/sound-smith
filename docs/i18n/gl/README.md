@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Todo en un Audio de Formación de escritorio
+# SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Un procesador de audio totalmente offline Windows: descarga calquera ficheiro de audio ou banda sonora de vídeo e forma-lo con deslizadores ⁇ cambio de voz, tempo, pitch, timbre, espazo, normalización da ruído ⁇ entón lote-export.
+Un procesador de audio Windows totalmente fóra de liña: soltar calquera arquivo de audio ou banda sonora de vídeo e moldealo con deslizadores ⁇ cambio de voz, tempo, ton, timbre, espazo, normalización do volume ⁇ entón batch-export.
 
 ## Características
 
-- Pitch ±12 semitones (±24 por entrada), control independente de formación para o carácter timbre/voz, tempo 0,25× ⁇ 4× sen cambios de pitch
-- 3 banda EQ, filtros de alto/baixo paso, excitador, ancho estéreo, compresión vocal, eco, coro, inverso, desvanecemento
-- Normalización de ruído EBU R128 (-16 LUFS), limitador (-0,95 dBFS), 13 predefinidos incorporados máis predefinidos personalizados
-- Coa de lote, importación de carpetas, extracción de audio de mp4/mov/mkv/webm/avi, visualización de forma de onda e vista previa de 20 segundos
-- 20+ formatos de saída, bitrate/profundidade/taxa de mostra configurable/canais, etiquetas de metadatos, 6 temas de acento; acceso a rede cero
+- Pitch ±12 semitonos (±24 a través de entrada), control independente do formant para timbre/carácter da voz, tempo 0.25× ⁇ 4× sen cambio de pitch
+- 3-band EQ, filtros de paso alto/baixo, excitador, ancho estéreo, compresión vocal, eco, coro, reverso, desvanecerse
+- EBU R128 normalización de volume (-16 LUFS), limitador (-0.95 dBFS), 13 presets incorporados máis presets personalizados
+- Batch queue, importación de carpetas, extracción de audio a partir de mp4/mov/mkv/webm/avi, visualización en forma de onda e vista previa de 20 s
+- 20+ formatos de saída, bitrate/profundidade/taxa de mostraxe/canais configurábeis, etiquetas de metadatos, 6 temas de acento; acceso a rede cero
 
 ## Comezo rápido
 
-Descargar [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 en README.md) e facer un dobre clic.
-Deixar os arquivos → elixir un predefinido ou axustar os deslizadores → facer clic ▶ Preview (20 s) → establecer a pasta de saída / formato → facer clic en Inicio.
-Auto-teste sen cabeza: `SoundSmith.exe --selftest` (salida 0 en éxito; engade `--report r.json` para un informe JSON).
+Descarga [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 en README.md) e fai dobre clic.
+Deixar caer arquivos → elixir un predefinido ou axustar os deslizadores → facer clic en ▶ Vista previa (20 s) → establecer a carpeta/formato de saída → fai clic en Inicio.
+Autoverificación sen cabeza: `SoundSmith.exe --selftest` (saída 0 en caso de éxito; engadir `--report r.json` para un informe JSON).
 
 ## Requisitos
 
-Windows 10 / 11 64 bits, ~ 250 MB disco libre; non Python, FFmpeg,.NET ou VC ++ instalación de tempo de execución; non se necesita internet.
+Windows 10 / 11 de 64 bits, ~ 250 MB de disco libre; sen instalación en tempo de execución de Python, FFmpeg,.NET ou VC ++, sen necesidade de Internet.
 
 ## Notas
 
-- Se aparece SmartScreen no primeiro lanzamento, seleccione Máis información → Executa de calquera xeito.
-- A configuración só se escribe no directorio de usuarios e a aplicación non realiza solicitudes de rede.
+- Se aparece SmartScreen no primeiro lanzamento, seleccione Máis información → Executar de todos os xeitos.
+- A configuración só se escribe baixo o directorio do usuario e a aplicación non fai solicitudes de rede.
 
 ## Licencias e créditos
 
-Consulte o directorio LICENZAS e a sección 12 do README.md.
+Ver o directorio de LICENSES e a sección 12 de README.md.
 
 ---
 

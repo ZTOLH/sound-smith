@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Fëpp ci benn Audio Shaping Workbench
+# SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Processeur audio Windows bu tollu ci fonk: daal fayl yi di wax walla ay téereb vidéo te sàmm ko ak gànnaaw ⁇ làq, kàllaama, kàllaam, wàll, yàqu, dëkku-gànnaay ⁇ ba noppi tàmbalee.
+Jëfandikukat bu Windows bu nekk ci lu dul internet: dalal benn xët wuy am baat walla ab wideo, def ko ak ay sàrti-sàmbal ⁇ soppi baat, tempo, taal, tay, àll, normalizing volume ⁇ ba noppi di ko tàggat.
 
 ## Xët yi ci wàll gi
 
-- Tànnaayu °Sàmm (±24 ci input), jëmbat bu nekk ci wàll bi ngir jëfandikoo xët yi, tempo 0,25× ⁇ 4×
-- 3 bande EQ, filtres àdduna/àdduna, excitateur, largeur stéréo, compression vocale, echo, chorus, reverse, fade in/out
-- EBU R128 di dëkkuy kàllaama (-16 LUFS), di koñal (-0.95 dBFS), 13 di set yu ñu tëj ci biir ak di set yu ñuy sàkk
-- Jëfandikukat yi, import bu folda, jëllu aw wér ci mp4/mov/mkv/webm/avi, xët wuy wàllu woote ak 20 s preview
-- 20+ formats de sortie, bitrate / profondeur / sample rate / canaux configurables, metadata tags, 6 themes accents; zero network access
+- Tànn: ±12 (±24 ci biir) ak ay tànn yu nekk ci kanam, di ko jiite ngir xam ni mu mel
+- EQ ci 3 band, filté yu kawe/yu néew-dëkkalekat, exciter, yaatu stereo, compression vocal, echo, chorus, reverse, fade in/out
+- EBU R128 normalisation de volume (-16 LUFS), limiter (-0.95 dBFS), 13 presets intégrés plus des presets personnalisés
+- Jëfandikukat:Tvm_1_2_3_4_5_6_7
+- 20+ format yu génne, bitrate/deepu/sampal rate/kanaal yi ñu mën a samp, ay màndargaay metadata, 6 tema yu am solo; benn dugg ci àdduna bi
 
 ## Jëfandikukat bu mucc
 
-Daal [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 ci README.md) te dugal-klikeen.
-Jëfandikoo fayl → tànn ay téereb walla soppi slide yi → làq ▶ Preview (20 s) → sàkku folder / format génne bi → làq Start.
-Àññëj-ji-ñëm: `SoundSmith.exe --selftest` (sërf 0 ci njariñu; teg `--report r.json` ngir raporte JSON).
+Jëfandikukat:T_R_D_N_S_C_L_E_G_A_F_M_D_E_N_C_N_A_N_E_L_A_P_D_F_E_Y
+Jëfandikukat yi → tànnal ab preset walla jubal ay slideer → klik ▶ Preview (20s) → def folder/format bu ñu génne → klik Start.
+Xëti bopp bu amul bopp: `SoundSmith.exe --selftest` (bu mu am njariñ, génne ko 0; boole ci `--report r.json` ngir am ab wàll JSON).
 
 ## Yëfandikukat yi
 
-Windows 10 / 11 64 bit, ~ 250 MB free disk; amul Python, FFmpeg,.NET walla VC++ lu ñu koy jëfandikoo; amul internet.
+Windows 10 / 11 64 bit, ~250 MB disk bu ñuul; amul Python, FFmpeg,.NET wala VC++ installation; amul internet.
 
 ## Xët yi ci wàll gi
 
-- Su SmartScreen feeñ ci su jëkk bi, tànn More info → Run. Repo yi di tëj tool yi /ffmpeg.exe yi; release exe moo ko bind.
-- Konfigure bi dafa bind rekk ci wàllukaay bu jëfandikukat yi te app bi amul laaj ci biir xëtu.
+- Su fekkee SmartScreen feeñ na ci tàmbalee, tànn More info → Run anyway. Repobër bi du boole 121 MB tools/ffmpeg.exe; exe bu ñu génne da koo boole.
+- Jëfandikukat bi dafay bind rekk ci biir téereb jëfandikukat bi te app bi du laaj benn jàll.
 
 ## Lisans ak cox-cox
 
-Xët yi ci lislaam yi ak section 12 ci README.md
+Xoolal bindukaayu LICENSES ak wàll 12 ci README.md.
 
 ---
 

@@ -2,34 +2,34 @@
 
 # SoundSmith ⁇ All-in-One Audio Forméierungs Workbench
 
-E komplett offline Windows Audioprozessor: drop an all Audiodatei oder Video Soundtrack a forméiert et mat Sliders ⁇ Stëmm Verännerung, Tempo, Pitch, Timbre, Raum, Lautstärk Normalizéierung ⁇ da Batch-Export. Bundles statesch FFmpeg a Rubber Band R3; keng Python oder Runtime Installatioun néideg.
+E komplett Offline Windows Audio Prozessor: Drop an all Audio Datei oder Video Soundtrack a formt et mat Schieber ⁇ Stëmm Ännerung, Tempo, Pitch, Timbre, Raum, Lautstärke Normaliséierung ⁇ dann Batch-Export. Bundelen statesch FFmpeg an Rubber Band R3; keng Python oder Runtime Installatioun gebraucht.
 
 ## Features
 
-- Pitch ±12 Semitones (±24 via Input), onofhängeg Forman Kontroll fir Timbre/Voice Charakter, Tempo 0,25× ⁇ 4× ouni Pitch Verännerung
-- 3-Band EQ, High/Low-Pass Filter, Exciter, Stereo Breet, Stëmmkompressioun, Echo, Chor, Réckgängegkeet, Verblendung an/aus
-- EBU R128 Lautstärknormaliséierung (-16 LUFS), Limitéierter (-0,95 dBFS), 13 eigebaut Präisätzungen plus personaliséiert Präisätzunge
-- Batch Reihenfolge, Ordner Import, Audio Extraktioun aus mp4/mov/mkv/webm/avi, Waffform Display an 20 s Preview
-- 20+ Ausgangsformate, konfiguréierbar Bitrate/Déift/Versamlungsquote/Kanäl, Metadaten-Tags, 6 Akzentthemen; Null Netzwierk Zougang
+- Pitch ±12 Halbtöne (±24 via Input), onofhängeg Formant Kontroll fir Timbre / Stëmm Charakter, Tempo 0.25 × ⁇ 4 × ouni Pitch Ännerung
+- 3-Band EQ, High/Low-Pass Filteren, Exciter, Stereo Breet, Stëmmkompressioun, Echo, Refrain, Réckgänger, Fade In/Out
+- EBU R128 Lautstärk Normaliséierung (-16 LUFS), Limiter (-0.95 dBFS), 13 agebaute Presets plus personaliséiert Presets
+- Batch Queue, Folder Import, Audio Extraktioun aus mp4/mov/mkv/webm/avi, Waveform Display an 20 s Virschau
+- 20+ Ausgabformate, konfiguréierbar Bitrate/Déift/Sample-Rate/Kanäl, Metadaten-Tags, 6 Akzentthemen; Null Netzwierk Zougang
 
 ## Schnell Start
 
-Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 an README.md) a dréckt op d'Doppelklick.
-Drop Fichieren → wielt eng virbereet oder riicht Sliders → klickt ▶ Virausgespréich (20 s) → setzt Ausgang Fold / Format → klickt Start.
-Headless Self-Test: `SoundSmith.exe --selftest` (Exit 0 op Erfolleg; add `--report r.json` fir e JSON Bericht).
+Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 am README.md) an duebel klickt.
+Dateien drop → wielt e Preset oder ajustéiert Schieberegler → klickt op ▶ Preview (20 s) → Set output folder/format → klickt Start.
+Selbsttest ouni Kapp: `SoundSmith.exe --selftest` (Ausgang 0 bei Erfolleg; add `--report r.json` fir e JSON-Bericht).
 
 ## D'Erfuerderunge
 
-Windows 10 / 11 64-Bit, ~ 250 MB gratis Disk; keng Python, FFmpeg,.NET oder VC ++ Laafzäit Installatioun; kee Internet néideg.
+Windows 10 / 11 64-Bit, ~ 250 MB fräi Disk; keng Python, FFmpeg,.NET oder VC++ Runtime Installatioun; keen Internet erfuerderlech.
 
 ## Notzen
 
-- Wann SmartScreen beim éischte Start erschéngt, wielt méi Informatiounen → Run trotzdem.
-- Konfiguratioun gëtt nëmmen ënner dem Benotzerverzeichnis geschriwwen an d'App mécht keng Netzwierk Ufroen.
+- Wann de SmartScreen beim éischte Start erschéngt, wielt More info → Run anyway. De Repo schléisst d'121 MB tools/ffmpeg.exe aus; de Release exe bundelt et.
+- D'Konfiguratioun gëtt nëmmen ënnert dem Benotzerverzeechnes geschriwwen an d'App mécht keng Netzwierk Ufroen.
 
 ## Lizenz & Kreditt
 
-Kuckt de LICESEN-Verzeechnes an den Abschnitt 12 vun README.md.
+Kuckt de LICENSES Verzeechnes an d'Sektioun 12 vu README.md.
 
 ---
 

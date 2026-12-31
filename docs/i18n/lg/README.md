@@ -2,34 +2,34 @@
 
 # SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Enkola ya Windows ey'okuvvuunula eddoboozi erimu enkola yonna: ggyayo fayiro yonna ey'eddoboozi oba ekitundu ky'ennyimba y'oku vidiyo era ogikate nga okozesa ebikoola ⁇ okukyusa eddoboozi, sipiidi, bbugumu, obudde, obuwanvu bw'omuzannyo ⁇ oluvannyuma otambuze-ggye.
+Enkola ya Windows ey'okuwuliza eya Offline: Yingiza fayiro yonna oba vidiyo n'ogibumba nga okozesa ebiveera ⁇ okukyusa amaloboozi, tempo, pitch, timbre, space, loudness normalization ⁇ olwo ne weeyambisa batch-export.
 
 ## Ebintu
 
-- Ennyimba ±12 semiitones (±24 nga bayita mu nnyimba), obuyinza obw'enjawulo ku kizimbe ky'ekimu/eky'eddoboozi, tempo 0,25× ⁇ 4× awatali nkyukakyuka ya nnyimba
-- EQ ey'ebitundu bisatu, ebifaala eby'okuyitamu ebikulu oba ebitono, ekikuuma, obunene bw'essuuti, okukendeeza ku ddoboozi, okuwulira, okuyimba, okudda ennyuma, okuggwamu
-- EBU R128 obugombe obwenkanankana (-16 LUFS), limiter (-0.95 dBFS), 13 ez'okuteeka mu nkola awamu n'ez'okukyusibwa
-- Ekimu ku bintu ebikwatagana n'ebiwandiiko ebyakolebwa mu mp4 oba mu mp4
-- 20+ ebitundu eby'okukyusa, bitrate/obunnya/ekika kya samples/channels ebiyinza okuteekebwamu, metadata tags, 6 accent themes; zero network access
+- Okuyimba ±12 semitones (±24 okuyita mu input), okwefuga okw'obwetwaze ku ttemu/olulimi, tempo 0.25× ⁇ 4× awatali kukyusa buyambi
+- 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
+- EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
+- Batch queue, folder import, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview (Okulonda ebirungo, okuggya amaloboozi mu mp4/mov /mkv/ webm/avi), n'okulaba ebifaananyi bya fayiro mu ddakiika 20
+- Enkola z'okufulumya ezisukka mu 20, bitrate/obunyonyi/ebiseera eby'okukozesa ebifaananyi/emigogo, metadata tags, 6 emboozi ez'enjawulo; okuyingira ku mukutu okutono
 
 ## Okutandika Amangu
 
-Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 mu README.md) era kkiriza emirundi ebiri.
-Drop files → pick a preset or adjust sliders → click ▶ Preview (20 s) → set output folder/format → click Start.
-Okwegezaako nga tokulina mutwe: `SoundSmith.exe --selftest` (okufuluma 0 ku buwanguzi; gattako `--report r.json` ku alipoota ya JSON).
+Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 mu README.md) era okikubeko emirundi ebiri.
+Okuggya fayiro → okulondawo ekiragiddwa oba okukyusa obugubi obusazibwamu → okukaaba ▶ Preview (20 s) → set output folder/format → okukaabya Start.
+Okugezesa kw'obutemu nga tewali mutwe: `SoundSmith.exe --selftest` (va ku 0 ng'ofunye obuwanguzi; yongeza `--report r.json` okufuna lipoota ya JSON).
 
 ## Ebisaanyizo
 
-Windows 10 / 11 64-bit, ~ 250 MB free disk; tewali Python, FFmpeg,.NET oba VC++ runtime installation; tewali internet esaanyiddwa.
+Windows 10 / 11 64-bit, ~250 MB free disk; tewali Python, FFmpeg,.NET oba VC++ runtime installation; tewali internet yeetaagisa.
 
 ## Ebimu ku byo
 
-- Bwe kiba nti SmartScreen ekirabika ku mulundi ogusooka, sooka osale More info → Run anyway.
-- Enkola ey'okuteekawo ku kompyuta yandikiddwa mu katabo k'abakoresha kyokka era programu teyeetaaga bantu kuyita ku mukutu gwa Intaneeti.
+- Singa SmartScreen erangawo ku ntandikwa, londa More info → Run anyway. Repo tegibaddemu 121 MB tools/ffmpeg.exe; ekitundu ekifulumya exe kijjamu.
+- Enkola ya configuration yawandiikibwa wansi wa user directory era app teyebuuza ku network.
 
 ## License & Credits
 
-Laba ekitabo kya LICENSEES n'ekitundu 12 eky'ekitabo README.md.
+Laba ekitabo kya LICENSES era n'ekitundu 12 ekya README.md.
 
 ---
 

@@ -2,34 +2,34 @@
 
 # SoundSmith ⁇ All-in-One Audio Kuumba Workbench
 
-A zvizere offline Windows Audio processor: kudonhedza chero odhiyo faira kana vhidhiyo soundtrack uye kuigadzira ne sliders ⁇ izwi kuchinja, tempo, pitch, timbre, nzvimbo, ruzha normalization ⁇ ipapo batch-export. Bundles static FFmpeg uye Rubber Band R3; hapana Python kana runtime installation inodiwa.
+A zvachose offline Windows Audio processor: donhedza chero faira reaudio kana vhidhiyo soundtrack uye uigadzire nemaslide ⁇ inzwi shanduko, tempo, pitch, timbre, nzvimbo, loudness normalization ⁇ ipapo batch-export.
 
 ## Zvinhu
 
-- Pitch ±12 semitones (±24 kuburikidza nekuisa), yakazvimiririra formant control ye timbre / izwi chiratidzo, tempo 0.25× ⁇ 4× pasina pitch shanduko
-- 3-band EQ, yakakwirira / yakaderera-kupfuura mafirita, exciter, stereo upamhi, inzwi compression, echo, chorus, reverse, fade mu / kubuda
-- EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 yakavakirwa-mukati presets plus custom presets
-- Batch queue, foldari import, odhiyo kubviswa kubva mp4/mov/mkv/webm/avi, waveform kuratidza uye 20s preview
-- 20+ mapurogiramu ekubuda, configurable bitrate/depth/sample rate/channels, metadata tags, 6 accent themes; zero network access
+- Pitch ±12 semitones (±24 Via chiyamuro), akazvimirira formant kuzvidzora nokuda timbre / inzwi hunhu, nguva 0.25 × ⁇ 4 × pasina pitch kuchinja
+- 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
+- EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 yakavakirwa-mukati presets pamwe neakagadziriswa presets
+- Batch mutsara, maforodha kupinza, Audio dzokubudisa kubva mp4 / MOV / MKV / WebM / AVI, waveform kuratidza uye 20 s kufanoratidzwa
+- 20+ goho Formats, configurable bitrate / udzamu / mharidzo mwero / migero, metadata Tags, 6 kutaura misoro; razero samambure kuwana
 
 ## Kutanga Nokukurumidza
 
-Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 mu README.md) uye tinya kaviri.
-Drop mafaira → sarudza preset kana kugadzirisa sliders → tinya ▶ Preview (20 s) → set Output forodha / format → tinya Start.
-Headless self-test: `SoundSmith.exe --selftest` (kusvika 0 pakubudirira; wedzera `--report r.json` kune JSON mushumo).
+Dhawunirodha [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 muREADME.md) uye tinya kaviri.
+Drop mafaira → sarudza preset kana kugadzirisa sliders → tinya ▶ Preview (20 s) → set output folder/format → tinya Start.
+Kuzviongorora pasina musoro: `SoundSmith.exe --selftest` (buda 0 kana uchibudirira; wedzera `--report r.json` kumushumo weJSON).
 
 ## Zvinodikanwa
 
-Windows 10 / 11 64-bit, ~ 250 MB yemahara dhisiki; hapana Python, FFmpeg,.NET kana VC ++ kumhanya nguva yekumisikidza; hapana internet inodiwa.
+Windows 10 / 11 64-bit, ~250 MB free disk; hapana Python, FFmpeg,.NET kana VC++ runtime installation; hapana internet inodiwa.
 
 ## Mashoko
 
-- Kana SmartScreen ichionekwa pakutanga kuvhurwa, sarudza More info → Run zvakadaro. repo inosiya 121 MB zvishandiso / ffmpeg.exe; kusunungurwa exe kunosunga iyo.
-- Kugadziriswa kunonyorwa chete pasi pemharidzo yevashandisi uye app haina zvikumbiro zve network.
+- Kana SmartScreen ichioneka pakutanga, sarudza More info → Run anyway. The repo haibatanidzi 121 MB tools/ffmpeg.exe; the release exe bundles it.
+- Kugadziridza kunonyorwa bedzi pasi pebhuku romushandisi uye purogiramu yacho haisi kuita zvikumbiro zvebasa.
 
 ## Zviremera & Credits
 
-Ona bhuku reLICESES uye chikamu 12 che README.md.
+Ona gwaro reLICENCES uye chikamu 12 cheREADME.md.
 
 ---
 
