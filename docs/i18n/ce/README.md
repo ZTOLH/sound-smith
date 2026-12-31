@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith — Аука үзенә үзенә тәкъдим итә торган күрсәтмә
+# SoundSmith — All-in-One Audio Shaping Workbench
 
-Аука үзенә үзенә тәкъдим итә торган Windows аука өйләнеше: бирелгән аука файлы һәм видео сафта үзенә җылы, үзенә җылы, темп, тимбре, үзенә җылы, күләк үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзенә җылы — һәм башка үзенә җылы, һәм башка үзенә җылы, һәм башка үзен
+A Windows audio processor: drop in any audio file or video soundtrack and shape it with sliders — voice change, tempo, pitch, timbre, space, loudness normalization — then batch-export.Bundles static FFmpeg and Rubber Band R3; no Python or runtime installation needed.
 
 ## Функции
 
-- Илч 12 симитон (±24 иб арал), илч тимбре/вокал арал, темп 0.25×–4× без илч кути
-- 3-банд EQ, уйллар өйрәт, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк үзәк, үзәк ү
-- EBU R128 күләк үзгәртмә (-16 LUFS), үзгәртмә (-0.95 dBFS), 13 күләк үзгәртмә һәм үзгәртмәләр
-- Батч куэй, фолдер импорт, аудио изъятие из mp4/mov/mkv/webm/avi, волны куэй и 20 с превью
-- 20+ ялгач үлс, үзүүлэлт үлс, үзүүлэлт үлс/дәүл/үлс/үлс, метадата таглары, 6 акцент тема; үлс үлс үлс үлс
+- ±12 semitones (±24 via input), independent formant control for timbre/voice character, tempo 0.25×–4× without pitch change
+- 3-band EQ, high/low pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
+- EBU R128 loudness normalization (-16 LUFS), limiter (-0.95 dBFS), 13 built-in presets plus custom presets
+- Batch queue, import folder, audio extraction from mp4/mov/mkv/webm/avi, waveform display and 20 s preview - Aplicaciones de Videojuegos Gratis
+- 20 + output formats, configurable bitrate/depth/sample rate/channels, metadata tags, 6 accent themes; zero network access
 
 ## Quick Start
 
-Download [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 in README.md) әгәр күбәт күтәрәләй.
-Доп кайллар → илтәр кайт күтәр күрсәт → ▶ Тәләш (20 с) → күтәр кайт күтәр күрсәт → күтәр кайт күтәр күрсәт.
-ЗТП0З: кайллаш өйрәтмәләр (сәләт 0 көнәккә өйрәтмәләр; ЗТП1З көнәккә JSON өйрәтмәләр үзәк)
+Тхехе [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58,59 MB; SHA256 in README.md) и двойной-клик.
+Drop files → choose a preset or adjust sliders → click ▶ Preview (20 s) → set output folder/format → click Start.
+Headless self-test: `SoundSmith.exe --selftest` (exit 0 on success; add `--report r.json` for a JSON report).
 
 ## Рекомендации
 
-Windows 10 / 11 64-бит, ~250 MB тафын кири; Python, FFmpeg,.NET яки VC++ кирины инсталляция; интернет кири.
+Windows 10 / 11 64-bit, ~250 MB free disk; no Python, FFmpeg,.NET or VC++ runtime installation; no internet required.
 
 ## Ноты
 
-- Н: Иллар 1-й шулуь аркын, "Би кайт" → "Аркын кайт" та. Репо 121 МБ туллар/ffmpeg.exe аркын үзә; релиз exe-ны үзән бар.
-- Н: Күрәт үз үзгәрт үзгәрт кайт, һәм үзгәрт кайт үзгәрт кайт үзгәрт.
+- If SmartScreen appears on first launch, choose More info → Run anyway.The repo excludes the 121 MB tools/ffmpeg.exe; the release exe bundles it.
+- Konfigurasi ditulis hanya di bawah direktori pengguna dan aplikasi tidak membuat permintaan jaringan.
 
 ## Licence & Credits
 
-Н: LICENSES аркын һәм README.md-ны 12-й секция.
+See the LICENSES directory and section 12 of README.md (en)
 
 ---
 

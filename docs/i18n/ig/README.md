@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith — Iwe na-eme na-eme ya Audio Workbench
+# SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Eze ebe aha na Windows, ebe eze na audio, ebe eze na video, ebe eze na slider, ebe eze na voice, tempo, pitch, timbre, space, loudness normalization — ebe eze na batch-export. Ebe eze na FFmpeg na Rubber Band R3, ebe eze na Python na runtime.
+Onye na-arụ ọrụ nke Windows zuru ezu: dobe faịlụ ọ bụla ma ọ bụ ụda vidiyo ma mee ya ka ọ bụrụ ihe mmịfe ⁇ mgbanwe olu, tempo, pitch, timbre, space, normalization loudness ⁇ mgbe ahụ batch-export. Bundles static FFmpeg na Rubber Band R3; enweghị Python ma ọ bụ ntinye oge achọrọ.
 
 ## Ihe Ndị Dị Mkpa
 
-- Ezi ebe 12 semitones (12 via input), ezi ebe ebe na 24, ezi ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na ebe na e
-- 3-band EQ, high/low-pass filters, exciter, stereo width, vocal compression, echo, chorus, reverse, fade in/out
-- EBU R128 ụwa ọmụrụ (-16 LUFS), ụwa ọmụrụ (-0.95 dBFS), 13 ụwa ọmụrụ ọrụ na ụwa ọmụrụ ọrụ
-- Eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme, eze na-eme,
-- 20+ ebe ezi, ebe ezi ebe ezi, ebe ezi ezi, ebe ezi ezi, ebe ezi ezi; ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi ezi e
+- Ogologo ±12 semitones (±24 site na ntinye), njikwa onwe onye maka ụda olu / ụda olu, tempo 0.25 × ⁇ 4 × n'enweghị mgbanwe pitch
+- 3-band EQ, elu / ala-agafe nzacha, exciter, stereo obosara, olu mkpakọ, echo, ukwe, azụ, na-apụ n'anya
+- EBU R128 ụda olu normalization (-16 LUFS), limiter (-0.95 dBFS), 13 wuru na-presets plus omenala presets
+- Ogbe batch, mbubata nchekwa, mmịpụta ọdịyo site na mp4 / mov / mkv / webm / avi, ngosipụta waveform na nlele 20 s
+- 20+ mmepụta formats, configurable bitrate / omimi / sample ọnụego / ọwa, metadata mkpado, 6 mmetụ isiokwu; efu netwọk ohere
 
 ## Malite Ngwa ngwa
 
-Ezi-ebi [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 na README.md) na ebele.
-Ezi ezi → ebe ezi ezi na ebe ezi → ebe ▶ Ezi ezi (20 s) → ebe ezi ezi na ebe ezi → ebe Start
-Ezi ezi ebele na-eme: `SoundSmith.exe --selftest` (ebe 0 na-eme na-eme; ebe `--report r.json` na-eme ezi ezi ebele na-eme)
+Budata [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 na README.md) ma pịa ya ugboro abụọ.
+Hapụ faịlụ → họrọ preset ma ọ bụ dozie ihe mmịfe → pịa ▶ Preview (20 s) → set output folder/format → pịa Malite.
+Nnwale onwe onye na-enweghị isi: `SoundSmith.exe --selftest` (pụ 0 na ihe ịga nke ọma; gbakwunye `--report r.json` maka akụkọ JSON).
 
 ## Ihe Ndị A Chọrọ
 
-Windows 10 / 11 64-bit, ~250 MB free disk; no Python, FFmpeg,.NET or VC++ runtime installation; no internet required.
+Windows 10 / 11 64-bit, ~ 250 MB free disk; enweghị Python, FFmpeg,.NET ma ọ bụ VC++ runtime nwụnye; ọ dịghị internet chọrọ.
 
 ## Ihe odide
 
-- Iri SmartScreen ebe ọmụ, ọ bụla "More info" → "Run anyway". Ezi na 121 MB tools/ffmpeg.exe; ezi ebe ọmụ na ọrịkwe ebe ọmụ.
-- Ezi na ọmụ na ọrịkwe ebe ọmụ, na ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ.
+- Ọ bụrụ na SmartScreen pụtara na mbido mbụ, họrọ More info → Run anyway. The repo ewepu 121 MB tools/ffmpeg.exe; ntọhapụ exe bundles ya.
+- A na-edezi nhazi naanị n'okpuru ndekọ onye ọrụ ma ngwa ahụ anaghị eme arịrịọ netwọk.
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 
-Iri LICENSES ebe ọmụ na ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ.
+Lee akwụkwọ ndekọ aha LICENSES na ngalaba 12 nke README.md.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith — Al-in-One Audio Shaping Workbench
+# SoundSmith ⁇ All-in-One klank vorming werkbank
 
-'n Volledig offline Windows audio verwerkingsprogramma: stel enige audio of videotoon in en vorm dit met skale — stemverandering, tempo, toon, timbre, ruimte, volume normalisering — dan eksport in groep. Bevat statiese FFmpeg en Rubber Band R3; geen Python of runtime-installasie nodig.
+'n Volledige aflyn Windows klank verwerker: drop in enige klank lêer of video klankbaan en vorm dit met skuifblaaie ⁇ stem verandering, tempo, toonhoogte, timbre, ruimte, hardheid normalisering ⁇ dan bondel-uitvoer.
 
 ## Kenmerke
 
-- Toon ±12 semitones (±24 via invoer), onafhanklike vormantbeheer vir timbre/stemkarakter, tempo 0.25×–4× sonder toonverandering
-- 3-band EQ, hoog/low-pas filters, exciter, stereobreedte, stemkompressie, echo, chorus, omker, in- en uitvouing
-- EBU R128 volume normalisering (-16 LUFS), limiter (-0.95 dBFS), 13 ingeboude voorstellinge plus aangepaste voorstellinge
-- Grote wachtrig, mappes invoer, audio-uitkragting uit mp4/mov/mkv/webm/avi, gelyke weergawe en 20 s voorbeeld
-- 20+ uitvoerformate, konfigureerbare bitrate/diepte/steekproeffrequensie/kanale, meta-gegevens, 6 accentthema's; geen netwerktoegang
+- Pitch ±12 halftones (±24 via insette), onafhanklike vormbeheer vir timbre / stemkarakter, tempo 0.25 × ⁇ 4 × sonder toonhoogteverandering
+- 3-band EQ, hoë/lae-pass filters, opwinder, stereo breedte, vokale kompressie, eggo, koor, omgekeerde, vervaag in/uit
+- EBU R128 luidheid normalisering (-16 LUFS), beperker (-0.95 dBFS), 13 ingeboude presets plus persoonlike presets
+- Batch queue, lêer invoer, klank uittreksel van mp4 / mov / mkv / webm / avi, golfvorm vertoon en 20 s voorskou
+- 20+ uitset formate, konfigureerbare bitrate/diepte/sample rate/kanale, metadata tags, 6 aksent temas; nul netwerk toegang
 
 ## Vinnige begin
 
-Laai [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 in README.md) en dubbelklik.
-Vee bestelle in → kies 'n voorstelling of pas skale aan → kliek ▶ Voorbeeld (20 s) → stel uitvoermap/formaat in → kliek Begin.
-Headless self-test: `SoundSmith.exe --selftest` (uitgang 0 op sukses; voeg `--report r.json` by vir 'n JSON-rapport).
+Aflaai [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 in README.md) en dubbelkliek.
+Drop lêers → kies 'n vooraf ingestelde of aan te pas skuifblaaie → klik ▶ Voorskou (20 s) → stel uitvoer gids / formaat → klik Start.
+Hooflose selftoets: `SoundSmith.exe --selftest` (uitgang 0 op sukses; voeg `--report r.json` by vir 'n JSON-verslag).
 
 ## Vereistes
 
-Windows 10 / 11 64-bit, ~250 MB vrye sked; geen Python, FFmpeg,.NET of VC++ runtime-installasie nodig; geen internet vereist.
+Windows 10 / 11 64-bit, ~250 MB vrye skyf; geen Python, FFmpeg,.NET of VC++ runtime installasie nie; geen internet nodig nie.
 
 ## Notas
 
-- As SmartScreen verskyn tydens die eerste opstart, kies More info → Loop sowel. Die repos ekskludeer die 121 MB tools/ffmpeg.exe; die versien exe bind dit by.
-- Konfigurasie word alleen onder die gebruikersdirektorium geskrif en die toepassing maak geen netwerkvertoninge nie.
+- As SmartScreen verskyn op die eerste bekendstelling, kies Meer inligting → Loop in elk geval. Die repo sluit die 121 MB tools/ffmpeg.exe; die vrylating exe bundels dit.
+- Konfigurasie is geskryf net onder die gebruiker gids en die app maak geen netwerk versoeke.
 
 ## Lisensie en krediete
 
-Sien die LICENSES map en deel 12 van README.md.
+Sien die LICENSE gids en afdeling 12 van README.md.
 
 ---
 
