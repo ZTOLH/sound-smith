@@ -2,34 +2,34 @@
 
 # SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Úplne offline Windows audio procesor: položte akýkoľvek zvukový súbor alebo video zvukový spás a tvarujte ho s prezerateľmi ⁇ zmenou hlasu, tempo, výstup, timbre, priestor, normalisácia hlasitosti ⁇ potom export.
+Plne offline Windows audio procesor: vložte akýkoľvek zvukový súbor alebo video soundtrack a formovať ho pomocou posuvníkov ⁇ zmeny hlasu, tempo, výška, tón, priestor, normalizácia hlasitosti ⁇ potom hromadný export.
 
 ## Vytváranie
 
-- Hladina ± 12 poltónov (± 24 prostredníctvom vstupného) nezávislá kontrola formantov pre znak timbre/hlasu, tempo 0,25× ⁇ 4× bez zmeny hladu
-- 3 pásma EQ, filtri s vysokým/ nízkým prechodom, exciter, šírka stereo, hlasové stlačenie, echo, kóre, odbočovanie, vyblednutie
-- EBU R128 normalizácia hlasnosti (-16 LUFS), limitér (-0,95 dBFS), 13 vstavané nastavenia a prispôsobené nastavenia
-- V prípade, že sa tento údaj nevykoná v súlade s článkom 1 ods. 2 písm. a) alebo b), je potrebné vykonať posúdenie, či sú uvedené údaje z tohto článku.
-- 20+ výstupných formátov, konfigurovateľná bitová frekvencia/hĺbka/hodnosť vzorky/kanály, metaúdaje, 6 akcentových tém; nulový prístup k sieti
+- Vstupný tón ±12 poltonov (±24 cez vstup), nezávislá kontrola formantu pre tón/hlasový znak, tempo 0,25× ⁇ 4× bez zmeny výstupu
+- 3-pásmové EQ, vysokopásmové/nízkopásmovo filtrovanie, exciter, stereo šírka, hlasová kompresia, echo, refrén, reverz, fade in/out
+- EBU R128 normalizácia hlasitosti (-16 LUFS), limitér (-0.95 dBFS), 13 vstavaných predvolení plus vlastných predvolení
+- Poradie, import priečinkov, extrahovanie zvuku z mp4/mov/mkv/webm/avi, zobrazenie vlnovej formy a 20-sekundový náhľad
+- 20+ výstupných formátov, konfigurovateľná bitová rýchlosť/hĺbka/priemerná rýchlosť/kanály, metaúdajové značky, 6 akcentovaných tém; nulový prístup k sieti
 
 ## Rýchly začiatok
 
-Zobraziť [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 v README.md) a kliknite dvakrát.
-Odložte súbory → vyberte nastavenie alebo nastavte prezerávače → kliknite ▶ Preview (20 s) → nastaviť výstupný priečink/formát → kliknite na začiatok.
-Bez hlavy samotest: `SoundSmith.exe --selftest` (výstup 0 na úspech; pridať `--report r.json` pre správu JSON).
+Stiahnite [release/SoundSmith.exe]{\fnComic Sans MS} (58.59 MB; SHA256 v README.md) a dvakrát kliknite.
+Odstráňte súbory → vyberte prednastavené nastavenie alebo upravte posuvné prvky → kliknite ▶ Preview (20 sekúnd) → nastavte výstupný priečinok/formát → kliknite Start.
+Samotný test bez hlavy: `SoundSmith.exe --selftest` (v prípade úspechu vyjdite z 0; pre správu JSON pridajte `--report r.json`).
 
 ## Požiadavky
 
-Windows 10 / 11 64-bitový, ~ 250 MB voľný disk; žiadna inštalácia runtime Python, FFmpeg,.NET alebo VC++; žiadny internet nie je potrebný.
+Windows 10 / 11 64-bit, ~ 250 MB voľného disku; žiadna inštalácia v čase spustenia Python, FFmpeg,.NET alebo VC ++, nie je potrebný internet.
 
 ## Poznámky
 
-- Ak sa SmartScreen zobrazí pri prvom spustení, vyberte viac informácií → Vyhodiť aj tak. repo vylučuje 121 MB nástroje/ffmpeg.exe; release exe ho spája.
-- Konfigurácia je zapísaná len v zozname používateľov a aplikácia nevyžaduje žiadne sieťové požiadavky.
+- Ak sa SmartScreen zobrazí pri prvom spustení, vyberte možnosť Viac informácií → Spustiť aj tak. Repo vylučuje 121 MB tools/ffmpeg.exe; release exe ho balíky.
+- Konfigurácia je zapísaná iba pod používateľským adresárom a aplikácia nevykonáva žiadnu sieťovú požiadavku.
 
 ## Licencia a kreditné prostriedky
 
-Pozri zoznam licencií a časť 12 v README.md.
+Pozri katalóg LICENSÍ a časť 12 na stránke README.md.
 
 ---
 

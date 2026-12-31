@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ All-in-One hljóðforming vinnustaður
+# SoundSmith ⁇ All-in-One hljóð mótun vinnuborð
 
-Fullt offline Windows hljóðvinnsli: lætur í einhverja hljóð skrá eða myndband hljóðbraut og móta það með glísi ⁇ rödd breyting, tempo, hóp, timbre, rúm, háttalögðun ⁇ svo flokka-útflutningur. Bundlar staðbundinn FFmpeg og Rubber Band R3; engin Python eða hlauptíma uppsetningu þarf.
+Fullt offline Windows hljómvinnslumaður: slepptu í hvaða hljóðskrá eða vídeóhljómsveiflu og mótaðu það með sveiflum ⁇ röddbreyting, tempó, hæð, timbre, pláss, hávaða normalisering ⁇ þá batch-útflutning.
 
 ## Líkleikar
 
-- Hringur ± 12 hálftónum (± 24 með innleiðingu), sjálfstæð stjórnun formant fyrir tón/hljóðmerki, hraða 0,25× ⁇ 4× án breytinga á hringunni
-- 3 band EQ, hár/látt í gegnumþreytingar, spennandi, stéréóbreidd, röddarþrýstingur, hljóðviðbrögð, kór, afturljóst, svolítið inn/út
-- EBU R128 hávaðaðnormering (-16 LUFS), takmörkunar (-0,95 dBFS), 13 innbyggðar fyrirstillingar auk sérsniðnuðra fyrirstillinga
-- Hlutfallskrá, innflutningur á möppum, hljóðútgreiðsla úr mp4/mov/mkv/webm/avi, bönnuþætting og 20s fyrirsjá
-- 20+ útgáfuformat, stillaðan bitfrekd/daðstýring/samplastyri/kanalum, metadata merkingar, 6 áhersluþema; núll netatengsla
+- Tónmál: ±12 hálftón (±24 með inngangi), óháð formant stjórnun fyrir timbre / rödd karakter, tempo 0.25 × ⁇ 4 × án tónmálsbreytingar
+- 3-band EQ, há- og lágflutningsfilter, spennitæki, hljómmyndarbreidd, röddþjöppun, endurgóður, afturábak, blekking
+- EBU R128 hávaðamæling (-16 LUFS), takmarkandi (-0.95 dBFS), 13 innbyggðir forstillingar auk sérsniðin forstillingar
+- Flokkur biðröð, möppu innflutningur, hljóð útdráttur frá mp4 / mov / mkv / webm / avi, bylgjaform sýning og 20 sekúndur forsýning
+- 20+ útgáfuform, stillt bitrate/dýpt / sýnatölu hraði / rásir, metagögn merkimiða, 6 áherslu þemu; núll net aðgangur
 
 ## Hraða byrjun
 
-Sækja [útgáfa/SoundSmith.exe](../../../release/SoundSmith.exe) (58,59 MB; SHA256 í README.md) og tvöfalt smella á það.
-Drop skrá → velja fyrirsett eða stilla sleifar → smelltu ▶ Formyndatöku (20 s) → sett útgáfu mappur / sniði → smelltu Start.
-Hægt að gera sjálfstætt próf: `SoundSmith.exe --selftest` (útgang 0 á árangri; bæta við `--report r.json` fyrir JSON skýrslu).
+Sæktu [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 í README.md) og smelltu á hann tvisvar.
+Sleppa skrám → veldu fyrirfram stillt eða stilla sveifur → smelltu á ▶ Forskoða (20 sekúndur) → settu útgangs möppu / sniði → smelltu på Start.
+Sjálfpróf án höfuðs: `SoundSmith.exe --selftest` (útskrifa 0 ef árangur er náð; bæta við `--report r.json` fyrir JSON-skýrslu).
 
 ## Þörf
 
-Windows 10 / 11 64-bit, ~ 250 MB frjáls disk; engin Python, FFmpeg,.NET eða VC ++ hlauptíma uppsetningu; enginn internet þarf.
+Windows 10 / 11 64-bit, ~ 250 MB laus diskur; engin Python, FFmpeg,.NET eða VC ++ hlaupa tíma uppsetningu; engin internetið þarf.
 
 ## Viðskiptablaði
 
-- Ef SmartScreen birtist á fyrstu upphafi skaltu velja fleiri upplýsingar → Knúsa samt.
-- Skipulagið er skrifað aðeins undir notendaforriti og forritinu gerir engin netkröfur.
+- Ef SmartScreen birtist við fyrstu upphaf, veldu More info → Run anyway. The repo útilokar 121 MB tools/ffmpeg.exe; útgáfa exe búnt það.
+- Uppstillingar eru skrifaðar aðeins undir notenda skrá og app gerir engar net fyrirspurnir.
 
 ## Leyfingar og lán
 
-Sjá gögnum LIKSEN og 12 deild README.md.
+Sjá heimildaskrá LICENSES og 12. kafla README.md.
 
 ---
 
