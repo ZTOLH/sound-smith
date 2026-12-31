@@ -2,34 +2,34 @@
 
 # SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-Pròiseasar fuaim Windows gu tur dheth: cuir a-steach faidhle claisneachd no trac fuaim bhidio sam bith agus cruth e le slaidaran ⁇ atharrachadh guth, astar, tòir, timbre, àite, àbhaistadh fuaimeachd ⁇ an uairsin às-mhalairt batch. Buntail FFmpeg stàitigeach agus Rubber Band R3; chan eil feum air Python no stàladh ruith-ùine.
+Pròiseasar claisneachd Windows gu tur far-loidhne: leig a-steach faidhle claisneachd no soundtrack bhidio sam bith agus cumadh e le sleamhnagan ⁇ atharrachadh guth, astar, ceum, timbre, àite, àbhachdas fuaim ⁇ an uairsin batch-in-mhalairt.
 
 ## Feartan
 
-- Tòn-làimhe ± 12 semitones (±24 tro inntrigidh), smachd neo-eisimeileach air an cruth airson caractar timbre / guth, tempo 0.25 × ⁇ 4× gun atharrachadh làimhe
-- 3 bann EQ, fòraidhean àrd/lùgh-tilleadh, exciter, leud stereo, cuideam fuaim, echo, chorus, ath-tharraing, fade in / out
-- Normalisation de laudachd EBU R128 (-16 LUFS), limiter (-0.95 dBFS), 13 ro-sheallaidhean a chaidh a thogail ann an plus ro-sheòlaidhean gnàthaichte
-- Rann-sreath batch, toirt a-steach clàr, togail fuaim bho mp4/mov/mkv/webm/avi, taisbeanadh cruth-uill agus ro-shealladh 20 s
-- 20+ cruth-atharrachaidh, bitrate / doimhneachd / ìre samplaid / seanailean a ghabhas rèiteachadh, tagannan meata-dàta, 6 cuspairean cliù; ruigsinneachd lìonra sìor
+- Pitch ±12 semitones (±24 tro inntrigeadh), smachd neo-eisimeileach airson caractar timbre / guth, tempo 0.25 × ⁇ 4 × gun atharrachadh pitch
+- 3-band EQ, sionad àrd / ìosal, exciter, leud stereo, brùthadh fuaimneach, echo, còir, cùl-ais, fade a-steach / a-mach
+- EBU R128 àbhachdas àrd (-16 LUFS), cuingealaiche (-0.95 dBFS), 13 ro-shuidheachadh a chaidh a thogail ann plus ro-shuidheachaidhean gnàthaichte
+- Batch queue, pasgan a thoirt a-steach, èaladh claisneachd bho mp4 / mov / mkv / webm / avi, taisbeanadh cruth tonn agus ro-shealladh 20 s
+- 20+ chruthan toraidh, ìre bitrate / doimhneachd / ìre sampall / seanailean a ghabhas rèiteachadh, tagaichean metadata, 6 cuspairean cuideam; cothrom lìonra neo-eisimeileach
 
 ## Tòisich luath
 
-Luchdaich sìos [lease/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 ann an README.md) agus cliog dùbailte.
-Cuir faidhlichean → tagh réamh-shuidheachadh no rèiteachadh sliders → cliog ▶ Sealladh roimhe (20 s) → suidheachadh toradh clàr / cruth → cliog Tòisich.
-Deuchainn fèin-ghluasadach gun cheann: `SoundSmith.exe --selftest` (tadhal 0 air soirbheachas; cuir `--report r.json` airson aithisg JSON).
+Luchdaich sìos [release/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 ann an README.md) agus cliog dà-bhreac air.
+Cuir a-mach faidhlichean → tagh ro-shuidheachadh no rèiteachadh sleamhnagan → cliog ▶ Ro-shealladh (20 s) → cuir am pasgan / cruth toraidh → cliog Tòisich.
+fèin-dheuchainn gun cheann: `SoundSmith.exe --selftest` (fàgail 0 air soirbheachadh; cuir `--report r.json` a-steach airson aithisg JSON).
 
 ## Riatanasan
 
-Windows 10 / 11 64-bit, ~ 250 MB an-asgaidh diosc; gun Python, FFmpeg,.NET no VC ++ ruith-ùine stàladh; chan eil feum air eadar-lìn.
+Windows 10 / 11 64-bit, ~ 250 MB diosg an-asgaidh; gun stàladh runtime Python, FFmpeg,.NET no VC++; chan eil feum air eadar-lìn.
 
 ## Notaichean
 
-- Ma tha SmartScreen a 'nochdadh aig an toiseach-thòiseachadh, tagh tuilleadh fiosrachaidh → Rathaich mar sin. Tha an repo a' toirt às na h-innealan 121 MB / ffmpeg.exe; bidh an exe sgaoileadh ga bhuidseachadh.
-- Tha an rèiteachadh air a sgrìobhadh a-mhàin fo stiùir luchd-cleachdaidh agus chan eil an aplacaid a 'dèanamh iarrtasan lìonra.
+- Ma tha SmartScreen a' nochdadh aig a' chiad tòiseachaidh, tagh tuilleadh fiosrachaidh → ruith co-dhiù.
+- Tha rèiteachadh air a sgrìobhadh a-mhàin fo stiùir neach-cleachdaidh agus chan eil an aplacaid a 'dèanamh iarrtasan lìonra.
 
 ## Cead & Crìdean
 
-Faic an t-seòrsa README.md agus a ' chlàir LICENSE
+Faic an clàr LICEANSAIDH agus roinn 12 de README.md.
 
 ---
 
