@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# SoundSmith ⁇ Katoa-i-te-kotahi Pūnaha Audio Whakatakotoranga Papamahi
+# SoundSmith ⁇ katoa-i roto i-kotahi Audio Hangaia Workbench
 
-He pūtukatuka oro Windows katoa-kore: tuku i tetahi kōnae ororongo, ataata ranei me te ahua ki nga kaikawe ⁇ huringa reo, tere, taatai, timbre, waahi, ritenga ⁇ ka tukuna atu.
+He pūtukatuka oro Windows ā-tuwhera: tukua mai tētahi kōnae ororongo, waiata ataata rānei, ka whakatakotoria mā ngā nekeneke ⁇ te huri i te reo, te tere, te pitch, te timbre, te wāhi, te whakanoho i te nui o te tangi ⁇ kātahi ka kaweake.
 
 ## Ngā āhuatanga
 
-- Te pitch ±12 semitones (±24 via input), te mana motuhake o te pūhui mo te timbre / reo, tempo 0.25× ⁇ 4× kahore he huringa pitch
-- EQ 3-paepae, hautū / iti-whakaputai, whakaoho, whanui stereo, kōpeke reo, echo, korahi, hoki, ngaro i roto / waho
-- EBU R128 te whakatikatika o te kaha (-16 LUFS), te aukati (-0.95 dBFS), 13 nga whakatakotoranga mua i hangaia me nga whakatakotoria mua
-- Ko te rārangi roopu, ko te kawemai kōpaki, te tango oro mai i te mp4/mov/mkv/webm/avi, te whakaatu puka waves me te tirohanga o mua 20s
-- 20+ ngā hōputu putanga, te bitrate / hohonu / tauira tere / ara, tohu metadata, 6 kaupapa pūtaiao; kore uru whatunga
+- Pitch ±12 semitones (±24 mā te tāuru), mana formant motuhake mō te timbre / pūāhua reo, tempo 0.25 × ⁇ 4 × kahore huringa pitch
+- 3-band EQ, whāriki teitei / iti-haere, whakaongaonga, whanui stereo, te kōpeketanga reo, echo, waiata, whakamuri, whakapohehe i roto / atu
+- EBU R128 te whakawātea nui (-16 LUFS), te whāiti (-0.95 dBFS), 13 nga tautuhinga whakauru me nga tautuhanga ritenga
+- Rārangi puranga, kōpaki kawemai, tangohanga oro i mp4 / mov / mkv / webm / avi, whakaatu āhua ngaru me te 20 s arokite
+- 20+ hōputu putanga, bitrate whirihora / hohonu / auau tauira / hongere, tohu metadata, 6 kaupapa aronga; uru whatunga kore
 
 ## Te Tīmata Tere
 
-Tikiake [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 i README.md) me te pāwhiri rua.
-Whakakōnae → tīpakohia he tāuta i mua, whakatika ranei ngā kōpae → pāwhiri ▶ Tirohia ā-whakatakotoranga (20 s) → whakaturia kōpaki putanga / hōputu → pāwhiri Tīmata.
-Whakamātautau whaiaro kore upoko: `SoundSmith.exe --selftest` ( putanga 0 i runga i te angitu; tāpiri `--report r.json` mo te ripoata JSON).
+Tikiake [release/SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 i roto i te README.md) ka pāwhiri rua.
+Patohia nga konae → kowhiria he tautuhinga kua whakaritea, whakatika ranei i nga nekehanga → pāwhiri ▶ Arokite (20 h) → whakaturia te kōpaki putanga / hōputu → pāwhiri Tīmata.
+Whakamātautau-a-tangata kore upoko: `SoundSmith.exe --selftest` (wehenga 0 i te angitu; tāpirihia te `--report r.json` mo te ripoata JSON).
 
 ## Ngā whakaritenga
 
-Windows 10 / 11 64-bit, ~ 250 MB kōpae koreutu; kahore Python, FFmpeg,.NET ranei VC ++ tāutanga wā rere; kahore ipurangi e hiahiatia ana.
+Windows 10 / 11 64-bit, ~ 250 MB kōpae noa; kahore Python, FFmpeg,.NET ranei VC ++ tāutanga wā rere; kahore ipurangi hiahiatia.
 
 ## Ngā mōhiohio
 
-- Ki te puta SmartScreen i te whakarewatanga tuatahi, tīpakohia More info → Run ahakoa.
-- Kei te tuhi anake te whirihoranga i raro i te rārangi kaiwhakamahi, a kahore e tono te taupānga whatunga.
+- Ki te puta SmartScreen i runga i te tīmatanga tuatahi, whiriwhiri More info → Whakahaere tonu. e kore e te repo te 121 MB tools/ffmpeg.exe; te putanga exe kohikohi reira.
+- Ka tuhia te whirihoranga anake i raro i te rārangi kaiwhakamahi, ā, kāore he tono whatunga a te taupānga.
 
 ## Raihana & Ngā Kaupapa
 
-Tirohia te aratohu LICENSE me te wāhanga 12 o README.md.
+Tirohia te raupapa LICENSES me te waahanga 12 o README.md.
 
 ---
 

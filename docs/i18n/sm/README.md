@@ -2,34 +2,34 @@
 
 # SoundSmith ⁇ All-in-One Audio Shaping Workbench
 
-O se atoatoa offline Windows leo gaosi: lafo i totonu o so o se faila leo po o le vitio soundtrack ma mamanuina ai ma sliders ⁇ leo suiga, tempo, pitch, timbre, avanoa, leo normalization ⁇ ona faaputuga-faatau atu. Bundles static FFmpeg ma Rubber Band R3; leai Python po o taimi tamoe faapipiiina manaomia.
+O se atoatoa offline Pupuni gaosi leo: pau i so o se faila o le leo po o vitio soundtrack ma mamanuina ai ma sliders ⁇ leo suiga, tempo, pitch, timbre, avanoa, loudness normalization ⁇ lea faaputuga-auina atu i fafo.
 
 ## Vaega
 
-- Pitch ±12 semitones (±24 e ala i sao), tutoatasi faatonutonuina o le faatulagaga mo timbre / leo uiga, tempo 0.25 × ⁇ 4× aunoa ma suiga pitch
-- 3-band EQ, maualuga / maualalo pasese faamama, exciter, lautele stereo, leo compression, echo, chorus, tua, fade i / fafo
-- EBU R128 leo normalization (-16 LUFS), limiter (-0.95 dBFS), 13 pre-set fausia i le faaopoopo custom presets
-- Vaega laina, faila faaulufale mai, leo aveesea mai mp4/mov/mkv/webm/avi, faatusa galu faaalia ma 20 s vaaiga muamua
-- 20+ faatulagaga galuega faatino, configurable bitrate/ loloto/ faataitaiga fua faatatau/ auala, metadata pine, 6 autu faamamafa; leai fesootaiga avanoa
+- Pitch ±12 semitones (±24 ala sao), tutoatasi formant pulea mo timbre / leo uiga, tempo 0.25 × ⁇ 4 × e aunoa ma pitch suiga
+- 3-band EQ, maualuga/maualalo-pass faamama, exciter, lautele stereo, compression leo, leo, aufaipese, tua, mou i totonu / fafo
+- EBU R128 leotele normalization (-16 LUFS), limiter (-0.95 dBFS), 13 fausia-i presets faaopoopo presets patino e
+- Faʻasologa o le faʻasologa, faʻaulufaleina mai faila, aveese leo mai mp4/mov/mkv/webm/avi, faʻaali foliga galu ma 20 sekone vaʻaiga muamua
+- 20+ mamanu galuega faatino, configurable bitrate / loloto / fua faatatau faataitaiga / auala, metadata pine, 6 autu faamamafa; avanoa o fesootaiga leai
 
 ## Amata vave
 
-Sii mai [faamatuu / SoundSmith.exe](../../../release/SoundSmith.exe) (58.59 MB; SHA256 i README.md) ma kiliki faalua.
-Tuu faila → filifili se faatulagaga muamua po o le fetuunai sliders → kiliki ▶ Faaaliga muamua (20 s) → seti galuega faatino faila / faatulagaga → kiliki Amata.
-O le a le mea e mafai ona faia e se tagata o loʻo i ai se faʻamatalaga?
+Sii mai [faamatuu/SoundSmith.exe] ((release/SoundSmith.exe) (58.59 MB; SHA256 i README.md) ma faalua-kiliki.
+Fa'apa'ū faila → filifili se preset pe fetuunai le fa'asolo → kiliki ▶ Preview (20 s) → seti le faila/fa'atulaga o galuega faatino → kiliki Start.
+Faʻataʻitaʻiga e aunoa ma le ulu: `SoundSmith.exe --selftest` (faʻamavae 0 pe a manuia; faʻaopopo le `--report r.json` mo se lipoti JSON).
 
 ## Manaoga
 
-Pupuni 10 / 11 64-bit, ~ 250 MB tisiki saoloto; leai Python, FFmpeg,.NET po o VC ++ taimi tamoe faapipiiina; leai se initaneti manaomia.
+Windows 10 / 11 64-bit, ~ 250 MB free disk; leai se Python, FFmpeg,.NET poʻo le VC++ runtime faʻapipiʻiina; leai se initaneti manaʻomia.
 
 ## Faʻamatalaga
 
-- Afai e foliga mai SmartScreen i le faalauiloaina muamua, filifili nisi faamatalaga → Taimi i soo se tulaga.
-- O le faatulagaga e tusia na o i lalo o le tusi faatonu a tagata faaaoga ma e leai se talosaga fesootaiga mai le polokalama.
+- Afai e aliali mai SmartScreen i le taimi muamua o le faalauiloaina, filifili nisi faamatalaga → Faaoso lava. O le repo e le aofia ai le 121 MB tools/ffmpeg.exe; o le faamatuu atu exe bundles ai.
+- E na o le tusi lava i lalo o le lisi o tagata e faaaogāina ma e lē faia e le polokalama ni talosaga mo fesootaʻiga.
 
 ## Laisene & Faaunetupe
 
-Tagaʻi i le tusi faʻasino o laisene ma le vaega 12 o README.md.
+Vaʻai i le lisi o laisene ma le vaega 12 o le README.md.
 
 ---
 
